@@ -7,11 +7,12 @@
 - **99 câu hỏi LMS PTIT gốc** *(từ 100 câu trên hệ thống LMS khóa BAS1153-20261, trong đó câu 16 và câu 25 trùng nội dung nên được gộp tham chiếu)* kèm giải thích chi tiết.
 - **122 câu hỏi mở rộng** *(65 câu từ Giáo trình Bài giảng Lịch sử Đảng CSVN — Khoa Cơ bản I PTIT 2021 + 57 câu từ hệ thống 11 video bài giảng LMS)*.
 
-Phân bố theo chương:
-- **Chương nhập môn**: 25 câu (15 Giáo trình + 10 Ngân hàng 270)
-- **Chương I (1930–1945)**: 134 câu (60 LMS/Giáo trình/Video + 74 Ngân hàng 270)
-- **Chương II (1945–1975)**: 183 câu (65 LMS/Giáo trình/Video + 118 Ngân hàng 270)
-- **Chương III (1975–nay) & Kết luận**: 149 câu (81 LMS/Giáo trình/Video + 68 Ngân hàng 270)
+Phân bố theo chương / mục:
+- **Chương nhập môn**: 15 câu
+- **Chương I (1930–1945)**: 60 câu
+- **Chương II (1945–1975)**: 65 câu
+- **Chương III (1975–nay) & Kết luận**: 81 câu
+- **Ngân hàng đề**: 270 câu *(từ bộ 270 câu hỏi trắc nghiệm ôn tập môn Lịch sử Đảng)*
 
 ## Tính năng chính
 - **Luyện tập tức thì**: Chọn đáp án là kiểm tra đúng/sai ngay, xem giải thích & nguồn tham khảo, bật tắt trộn câu hỏi & đáp án A–D, chọn riêng từng bộ câu hỏi hoặc từng chương/bài LMS.

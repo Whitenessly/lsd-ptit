@@ -636,6 +636,17 @@
           config.unit = 'all';
           $('lmsUnitSelect').value = 'all';
         }
+        if (config.source === 'bank270' && config.chapter !== 'all' && config.chapter !== 'bank270') {
+          config.chapter = 'all';
+          $('chapterFilter').querySelectorAll('.chip').forEach(function (x) {
+            x.classList.toggle('active', x.getAttribute('data-chapter') === 'all');
+          });
+        } else if ((config.source === 'lms' || config.source === 'extended') && config.chapter === 'bank270') {
+          config.chapter = 'all';
+          $('chapterFilter').querySelectorAll('.chip').forEach(function (x) {
+            x.classList.toggle('active', x.getAttribute('data-chapter') === 'all');
+          });
+        }
         updatePoolPreview();
       });
     });
@@ -648,6 +659,17 @@
         config.chapter = chip.getAttribute('data-chapter');
         $('lmsUnitSelect').value = 'all';
         config.unit = 'all';
+        if (config.chapter === 'bank270' && (config.source === 'lms' || config.source === 'extended')) {
+          config.source = 'all';
+          $('sourceFilter').querySelectorAll('.chip').forEach(function (x) {
+            x.classList.toggle('active', x.getAttribute('data-source') === 'all');
+          });
+        } else if (config.chapter !== 'all' && config.chapter !== 'bank270' && config.source === 'bank270') {
+          config.source = 'all';
+          $('sourceFilter').querySelectorAll('.chip').forEach(function (x) {
+            x.classList.toggle('active', x.getAttribute('data-source') === 'all');
+          });
+        }
         updatePoolPreview();
       });
     });

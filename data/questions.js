@@ -27,6 +27,11 @@ window.LSD_META = {
       "id": "ch3",
       "code": "Chương III",
       "title": "Cả nước quá độ lên CNXH, Đổi mới (1975–nay) & Kết luận"
+    },
+    {
+      "id": "bank270",
+      "code": "Ngân hàng đề",
+      "title": "Ngân hàng đề ôn tập môn Lịch sử Đảng (270 câu hỏi)"
     }
   ],
   "lmsUnits": [
@@ -3816,7 +3821,7 @@ window.LSD_QUESTIONS = [
   {
     "id": "bank-001",
     "bankNum": 1,
-    "chapter": "intro",
+    "chapter": "bank270",
     "source": "bank270",
     "topic": "Chương nhập môn · Ngân hàng 270 câu",
     "question": "Điền từ còn thiếu vào chỗ trống: “Đảng Cộng sản Việt Nam là đội tiền phong của giai cấp công nhân, đồng thời là đội tiền phong của nhân dân lao động và của dân tộc Việt Nam, đại biểu trung thành lợi ích của giai cấp công nhân, nhân dân lao động và của dân tộc. Đảng lấy chủ nghĩa Mác - Lênin và Tư tưởng Hồ Chí Minh làm nền tảng tư tưởng, kim chỉ nam cho hành động, lấy …… làm nguyên tắc tổ chức cơ bản” (Văn kiện Đại hội XI của Đảng)",
@@ -3833,7 +3838,7 @@ window.LSD_QUESTIONS = [
   {
     "id": "bank-002",
     "bankNum": 2,
-    "chapter": "intro",
+    "chapter": "bank270",
     "source": "bank270",
     "topic": "Chương nhập môn · Ngân hàng 270 câu",
     "question": "Đối tượng nghiên cứu của khoa học Lịch sử Đảng Cộng sản Việt Nam là:",
@@ -3850,7 +3855,7 @@ window.LSD_QUESTIONS = [
   {
     "id": "bank-003",
     "bankNum": 3,
-    "chapter": "intro",
+    "chapter": "bank270",
     "source": "bank270",
     "topic": "Chương nhập môn · Ngân hàng 270 câu",
     "question": "Là một ngành của khoa học lịch sử, Lịch sử Đảng Cộng sản Việt Nam có các chức năng, nhiệm vụ của khoa học lịch sử, đồng thời còn có thêm các chức năng nổi bật khác là:",
@@ -3867,7 +3872,7 @@ window.LSD_QUESTIONS = [
   {
     "id": "bank-004",
     "bankNum": 4,
-    "chapter": "intro",
+    "chapter": "bank270",
     "source": "bank270",
     "topic": "Chương nhập môn · Ngân hàng 270 câu",
     "question": "Một trong những nhiệm vụ hàng đầu khi nghiên cứu khoa học Lịch sử Đảng Cộng sản Việt Nam là:",
@@ -3884,7 +3889,7 @@ window.LSD_QUESTIONS = [
   {
     "id": "bank-005",
     "bankNum": 5,
-    "chapter": "intro",
+    "chapter": "bank270",
     "source": "bank270",
     "topic": "Chương nhập môn · Ngân hàng 270 câu",
     "question": "Trong phương pháp nghiên cứu, học tập môn học Lịch sử Đảng Cộng sản Việt Nam cần phải dựa trên phương pháp luận khoa học mác-xít, đồng thời phải nắm vững chủ nghĩa nào dưới đây để xem xét và nhận thức lịch sử một cách khách quan, trung thực và đúng quy luật?",
@@ -3901,7 +3906,7 @@ window.LSD_QUESTIONS = [
   {
     "id": "bank-006",
     "bankNum": 6,
-    "chapter": "intro",
+    "chapter": "bank270",
     "source": "bank270",
     "topic": "Chương nhập môn · Ngân hàng 270 câu",
     "question": "Tại sao khi nghiên cứu, học tập Lịch sử Đảng Cộng sản Việt Nam lại cần phải nhận thức và vận dụng chủ nghĩa duy vật lịch sử?",
@@ -3918,7 +3923,7 @@ window.LSD_QUESTIONS = [
   {
     "id": "bank-007",
     "bankNum": 7,
-    "chapter": "intro",
+    "chapter": "bank270",
     "source": "bank270",
     "topic": "Chương nhập môn · Ngân hàng 270 câu",
     "question": "Trong nghiên cứu Lịch sử Đảng Cộng sản Việt Nam, khi xem xét, đối chiếu các hiện tượng lịch sử trong hình thức tổng quát nhằm mục đích vạch ra bản chất, quy luật, khuynh hướng chung trong sự vận động của sự vật thì đó là cách nghiên cứu dựa trên:",
@@ -3935,7 +3940,7 @@ window.LSD_QUESTIONS = [
   {
     "id": "bank-008",
     "bankNum": 8,
-    "chapter": "intro",
+    "chapter": "bank270",
     "source": "bank270",
     "topic": "Chương nhập môn · Ngân hàng 270 câu",
     "question": "Cần phải coi trọng phương pháp tổng kết thực tiễn lịch sử gắn với nghiên cứu lý luận trong nghiên cứu Lịch sử Đảng Cộng sản Việt Nam để:",
@@ -3952,7 +3957,7 @@ window.LSD_QUESTIONS = [
   {
     "id": "bank-009",
     "bankNum": 9,
-    "chapter": "intro",
+    "chapter": "bank270",
     "source": "bank270",
     "topic": "Chương nhập môn · Ngân hàng 270 câu",
     "question": "Việc tiến hành thảo luận, trao đổi các vấn đề do giảng viên đưa ra để có thể hiểu rõ hơn nội dung của môn học Lịch sử Đảng Cộng sản Việt Nam thì được gọi là:",
@@ -3969,7 +3974,7 @@ window.LSD_QUESTIONS = [
   {
     "id": "bank-010",
     "bankNum": 10,
-    "chapter": "intro",
+    "chapter": "bank270",
     "source": "bank270",
     "topic": "Chương nhập môn · Ngân hàng 270 câu",
     "question": "Một trong những ý nghĩa của việc nghiên cứu, học tập môn học Lịch sử Đảng Cộng sản Việt Nam đối với sinh viên là:",
@@ -3986,7 +3991,7 @@ window.LSD_QUESTIONS = [
   {
     "id": "bank-011",
     "bankNum": 11,
-    "chapter": "ch1",
+    "chapter": "bank270",
     "source": "bank270",
     "topic": "Chương I · Thành lập Đảng & Cương lĩnh 1930 (NH 270)",
     "question": "Mâu thuẫn cơ bản của xã hội Việt Nam kể từ khi Pháp xâm lược là gì?",
@@ -4003,7 +4008,7 @@ window.LSD_QUESTIONS = [
   {
     "id": "bank-012",
     "bankNum": 12,
-    "chapter": "ch1",
+    "chapter": "bank270",
     "source": "bank270",
     "topic": "Chương I · Thành lập Đảng & Cương lĩnh 1930 (NH 270)",
     "question": "Ở Việt Nam, giai cấp mới nào đã ra đời dưới tác động của cuộc khai thác thuộc địa lần thứ nhất (1897 - 1914) của thực dân Pháp?",
@@ -4020,7 +4025,7 @@ window.LSD_QUESTIONS = [
   {
     "id": "bank-013",
     "bankNum": 13,
-    "chapter": "ch1",
+    "chapter": "bank270",
     "source": "bank270",
     "topic": "Chương I · Thành lập Đảng & Cương lĩnh 1930 (NH 270)",
     "question": "Trước khi thực dân Pháp nổ súng xâm lược (1858), xã hội Việt Nam có những giai cấp cơ bản nào?",
@@ -4037,7 +4042,7 @@ window.LSD_QUESTIONS = [
   {
     "id": "bank-014",
     "bankNum": 14,
-    "chapter": "ch1",
+    "chapter": "bank270",
     "source": "bank270",
     "topic": "Chương I · Thành lập Đảng & Cương lĩnh 1930 (NH 270)",
     "question": "Các phong trào yêu nước ở Việt Nam trước khi có Đảng Cộng sản lãnh đạo có điểm chung là:",
@@ -4054,7 +4059,7 @@ window.LSD_QUESTIONS = [
   {
     "id": "bank-015",
     "bankNum": 15,
-    "chapter": "ch1",
+    "chapter": "bank270",
     "source": "bank270",
     "topic": "Chương I · Thành lập Đảng & Cương lĩnh 1930 (NH 270)",
     "question": "Thực dân Pháp đã thực hiện chính sách gì về văn hoá xã hội để cai trị nước ta?",
@@ -4071,7 +4076,7 @@ window.LSD_QUESTIONS = [
   {
     "id": "bank-016",
     "bankNum": 16,
-    "chapter": "ch1",
+    "chapter": "bank270",
     "source": "bank270",
     "topic": "Chương I · Thành lập Đảng & Cương lĩnh 1930 (NH 270)",
     "question": "Tầng lớp tư sản mại bản của Việt Nam dưới thời Pháp thuộc có đặc điểm là:",
@@ -4088,7 +4093,7 @@ window.LSD_QUESTIONS = [
   {
     "id": "bank-017",
     "bankNum": 17,
-    "chapter": "ch1",
+    "chapter": "bank270",
     "source": "bank270",
     "topic": "Chương I · Thành lập Đảng & Cương lĩnh 1930 (NH 270)",
     "question": "Vì sao tầng lớp tiểu tư sản lại không thể là lực lượng lãnh đạo cách mạng chống Pháp?",
@@ -4105,7 +4110,7 @@ window.LSD_QUESTIONS = [
   {
     "id": "bank-018",
     "bankNum": 18,
-    "chapter": "ch1",
+    "chapter": "bank270",
     "source": "bank270",
     "topic": "Chương I · Thành lập Đảng & Cương lĩnh 1930 (NH 270)",
     "question": "Cuối thế kỷ XIX - đầu thế kỷ XX, nhiệm vụ hàng đầu cần phải được giải quyết cấp thiết của cách mạng Việt Nam là:",
@@ -4122,7 +4127,7 @@ window.LSD_QUESTIONS = [
   {
     "id": "bank-019",
     "bankNum": 19,
-    "chapter": "ch1",
+    "chapter": "bank270",
     "source": "bank270",
     "topic": "Chương I · Thành lập Đảng & Cương lĩnh 1930 (NH 270)",
     "question": "Sự kiện nào đã đánh dấu phong trào công nhân Việt Nam hoàn toàn trở thành một phong trào tự giác?",
@@ -4139,7 +4144,7 @@ window.LSD_QUESTIONS = [
   {
     "id": "bank-020",
     "bankNum": 20,
-    "chapter": "ch1",
+    "chapter": "bank270",
     "source": "bank270",
     "topic": "Chương I · Thành lập Đảng & Cương lĩnh 1930 (NH 270)",
     "question": "Sự kiện nào được Nguyễn Ái Quốc đánh giá “như chim én nhỏ báo hiệu mùa xuân”?",
@@ -4156,7 +4161,7 @@ window.LSD_QUESTIONS = [
   {
     "id": "bank-021",
     "bankNum": 21,
-    "chapter": "ch1",
+    "chapter": "bank270",
     "source": "bank270",
     "topic": "Chương I · Thành lập Đảng & Cương lĩnh 1930 (NH 270)",
     "question": "Phong trào đình công, bãi công của công nhân Việt Nam trong những năm 1926 - 1929 thuộc khuynh hướng nào?",
@@ -4173,7 +4178,7 @@ window.LSD_QUESTIONS = [
   {
     "id": "bank-022",
     "bankNum": 22,
-    "chapter": "ch1",
+    "chapter": "bank270",
     "source": "bank270",
     "topic": "Chương I · Thành lập Đảng & Cương lĩnh 1930 (NH 270)",
     "question": "Ai là người đại diện cho chủ trương đánh đuổi thực dân Pháp giành độc lập dân tộc, khôi phục chủ quyền quốc gia bằng biện pháp bạo động?",
@@ -4190,7 +4195,7 @@ window.LSD_QUESTIONS = [
   {
     "id": "bank-023",
     "bankNum": 23,
-    "chapter": "ch1",
+    "chapter": "bank270",
     "source": "bank270",
     "topic": "Chương I · Thành lập Đảng & Cương lĩnh 1930 (NH 270)",
     "question": "Sự kiện nào đánh dấu bước ngoặt trong cuộc đời hoạt động cách mạng của Nguyễn Ái Quốc - từ người yêu nước trở thành người cộng sản?",
@@ -4207,7 +4212,7 @@ window.LSD_QUESTIONS = [
   {
     "id": "bank-024",
     "bankNum": 24,
-    "chapter": "ch1",
+    "chapter": "bank270",
     "source": "bank270",
     "topic": "Chương I · Thành lập Đảng & Cương lĩnh 1930 (NH 270)",
     "question": "Hội Liên hiệp các dân tộc thuộc địa có cơ quan ngôn luận là tờ báo nào?",
@@ -4224,7 +4229,7 @@ window.LSD_QUESTIONS = [
   {
     "id": "bank-025",
     "bankNum": 25,
-    "chapter": "ch1",
+    "chapter": "bank270",
     "source": "bank270",
     "topic": "Chương I · Thành lập Đảng & Cương lĩnh 1930 (NH 270)",
     "question": "Nguyễn Ái Quốc đã đọc bản Sơ thảo lần thứ nhất những luận cương về vấn đề dân tộc và vấn đề thuộc địa của Lênin đăng trên báo Nhân đạo vào năm:",
@@ -4241,7 +4246,7 @@ window.LSD_QUESTIONS = [
   {
     "id": "bank-026",
     "bankNum": 26,
-    "chapter": "ch1",
+    "chapter": "bank270",
     "source": "bank270",
     "topic": "Chương I · Thành lập Đảng & Cương lĩnh 1930 (NH 270)",
     "question": "Phong trào cách mạng Việt Nam vào cuối năm 1928, đầu năm 1929 đã hình thành làn sóng cách mạng nào dưới đây?",
@@ -4258,7 +4263,7 @@ window.LSD_QUESTIONS = [
   {
     "id": "bank-027",
     "bankNum": 27,
-    "chapter": "ch1",
+    "chapter": "bank270",
     "source": "bank270",
     "topic": "Chương I · Thành lập Đảng & Cương lĩnh 1930 (NH 270)",
     "question": "Khẩu hiệu “Không thành công thì cũng thành nhân” được sử dụng trong cuộc khởi nghĩa nào dưới đây?",
@@ -4275,7 +4280,7 @@ window.LSD_QUESTIONS = [
   {
     "id": "bank-028",
     "bankNum": 28,
-    "chapter": "ch1",
+    "chapter": "bank270",
     "source": "bank270",
     "topic": "Chương I · Thành lập Đảng & Cương lĩnh 1930 (NH 270)",
     "question": "Tác phẩm nào của Nguyễn Ái Quốc đã vạch rõ âm mưu và thủ đoạn của chủ nghĩa đế quốc che giấu tội ác dưới cái vỏ bọc “khai hoá văn minh”?",
@@ -4292,7 +4297,7 @@ window.LSD_QUESTIONS = [
   {
     "id": "bank-029",
     "bankNum": 29,
-    "chapter": "ch1",
+    "chapter": "bank270",
     "source": "bank270",
     "topic": "Chương I · Thành lập Đảng & Cương lĩnh 1930 (NH 270)",
     "question": "Hoạt động nào dưới đây của Nguyễn Ái Quốc có ý nghĩa là sự chuẩn bị về mặt tổ chức cho việc thành lập Đảng Cộng sản Việt Nam?",
@@ -4309,7 +4314,7 @@ window.LSD_QUESTIONS = [
   {
     "id": "bank-030",
     "bankNum": 30,
-    "chapter": "ch1",
+    "chapter": "bank270",
     "source": "bank270",
     "topic": "Chương I · Thành lập Đảng & Cương lĩnh 1930 (NH 270)",
     "question": "Cơ quan ngôn luận của Hội Việt Nam Cách mạng Thanh niên là tờ báo nào?",
@@ -4326,7 +4331,7 @@ window.LSD_QUESTIONS = [
   {
     "id": "bank-031",
     "bankNum": 31,
-    "chapter": "ch1",
+    "chapter": "bank270",
     "source": "bank270",
     "topic": "Chương I · Thành lập Đảng & Cương lĩnh 1930 (NH 270)",
     "question": "Sự kiện nào đánh dấu giai cấp công nhân Việt Nam đã bước đầu đi vào đấu tranh tự giác?",
@@ -4343,7 +4348,7 @@ window.LSD_QUESTIONS = [
   {
     "id": "bank-032",
     "bankNum": 32,
-    "chapter": "ch1",
+    "chapter": "bank270",
     "source": "bank270",
     "topic": "Chương I · Thành lập Đảng & Cương lĩnh 1930 (NH 270)",
     "question": "Tác phẩm nào dưới đây của Nguyễn Ái Quốc đã đề cập đến những vấn đề cơ bản của một cương lĩnh chính trị, chuẩn bị về tư tưởng, chính trị cho việc thành lập Đảng?",
@@ -4360,7 +4365,7 @@ window.LSD_QUESTIONS = [
   {
     "id": "bank-033",
     "bankNum": 33,
-    "chapter": "ch1",
+    "chapter": "bank270",
     "source": "bank270",
     "topic": "Chương I · Thành lập Đảng & Cương lĩnh 1930 (NH 270)",
     "question": "Tính chất và nhiệm vụ của cách mạng Việt Nam được thể hiện trong tác phẩm “Đường Kách mệnh” của Nguyễn Ái Quốc là:",
@@ -4377,7 +4382,7 @@ window.LSD_QUESTIONS = [
   {
     "id": "bank-034",
     "bankNum": 34,
-    "chapter": "ch1",
+    "chapter": "bank270",
     "source": "bank270",
     "topic": "Chương I · Thành lập Đảng & Cương lĩnh 1930 (NH 270)",
     "question": "Chi bộ Cộng sản thành lập ở Bắc Kỳ tháng 3/1929 nhằm mục đích gì?",
@@ -4394,7 +4399,7 @@ window.LSD_QUESTIONS = [
   {
     "id": "bank-035",
     "bankNum": 35,
-    "chapter": "ch1",
+    "chapter": "bank270",
     "source": "bank270",
     "topic": "Chương I · Thành lập Đảng & Cương lĩnh 1930 (NH 270)",
     "question": "Tổ chức nào được Nguyễn Ái Quốc thành lập tại Quảng Châu (Trung Quốc) vào tháng 6/1925?",
@@ -4411,7 +4416,7 @@ window.LSD_QUESTIONS = [
   {
     "id": "bank-036",
     "bankNum": 36,
-    "chapter": "ch1",
+    "chapter": "bank270",
     "source": "bank270",
     "topic": "Chương I · Thành lập Đảng & Cương lĩnh 1930 (NH 270)",
     "question": "Tổ chức cộng sản nào ra đời đầu tiên ở Việt Nam?",
@@ -4428,7 +4433,7 @@ window.LSD_QUESTIONS = [
   {
     "id": "bank-037",
     "bankNum": 37,
-    "chapter": "ch1",
+    "chapter": "bank270",
     "source": "bank270",
     "topic": "Chương I · Thành lập Đảng & Cương lĩnh 1930 (NH 270)",
     "question": "Đông Dương Cộng sản Đảng và An Nam Cộng sản Đảng được ra đời từ tổ chức tiền thân nào dưới đây?",
@@ -4445,7 +4450,7 @@ window.LSD_QUESTIONS = [
   {
     "id": "bank-038",
     "bankNum": 38,
-    "chapter": "ch1",
+    "chapter": "bank270",
     "source": "bank270",
     "topic": "Chương I · Thành lập Đảng & Cương lĩnh 1930 (NH 270)",
     "question": "Ý nghĩa của phong trào Vô sản hoá do Hội Việt Nam Cách mạng Thanh niên phát động vào năm 1928 là:",
@@ -4462,7 +4467,7 @@ window.LSD_QUESTIONS = [
   {
     "id": "bank-039",
     "bankNum": 39,
-    "chapter": "ch1",
+    "chapter": "bank270",
     "source": "bank270",
     "topic": "Chương I · Thành lập Đảng & Cương lĩnh 1930 (NH 270)",
     "question": "Sự ra đời của ba tổ chức cộng sản diễn ra trong vòng nửa cuối năm 1929 đã khẳng định điều gì?",
@@ -4479,7 +4484,7 @@ window.LSD_QUESTIONS = [
   {
     "id": "bank-040",
     "bankNum": 40,
-    "chapter": "ch1",
+    "chapter": "bank270",
     "source": "bank270",
     "topic": "Chương I · Thành lập Đảng & Cương lĩnh 1930 (NH 270)",
     "question": "Trước tình hình các tổ chức cộng sản hoạt động biệt lập, bài xích lẫn nhau đã dẫn đến một yêu cầu bức thiết cho cách mạng Việt Nam lúc đó là:",
@@ -4496,7 +4501,7 @@ window.LSD_QUESTIONS = [
   {
     "id": "bank-041",
     "bankNum": 41,
-    "chapter": "ch1",
+    "chapter": "bank270",
     "source": "bank270",
     "topic": "Chương I · Thành lập Đảng & Cương lĩnh 1930 (NH 270)",
     "question": "Trong Cương lĩnh chính trị đầu tiên, Đảng xác định “mục tiêu chiến lược của cách mạng Việt Nam là …… và thổ địa cách mạng để đi tới xã hội cộng sản.” Từ còn thiếu trong chỗ trống là:",
@@ -4513,7 +4518,7 @@ window.LSD_QUESTIONS = [
   {
     "id": "bank-042",
     "bankNum": 42,
-    "chapter": "ch1",
+    "chapter": "bank270",
     "source": "bank270",
     "topic": "Chương I · Thành lập Đảng & Cương lĩnh 1930 (NH 270)",
     "question": "Cương lĩnh chính trị đầu tiên của Đảng được thông qua tại Hội nghị thành lập Đảng Cộng sản Việt Nam ngày 3/2/1930 đã xác định giai cấp nào là lực lượng lãnh đạo cách mạng?",
@@ -4530,7 +4535,7 @@ window.LSD_QUESTIONS = [
   {
     "id": "bank-043",
     "bankNum": 43,
-    "chapter": "ch1",
+    "chapter": "bank270",
     "source": "bank270",
     "topic": "Chương I · Thành lập Đảng & Cương lĩnh 1930 (NH 270)",
     "question": "Sự kiện nào được Nguyễn Ái Quốc đánh giá “giai cấp vô sản ta đã trưởng thành và đủ sức lãnh đạo cách mạng”?",
@@ -4547,7 +4552,7 @@ window.LSD_QUESTIONS = [
   {
     "id": "bank-044",
     "bankNum": 44,
-    "chapter": "ch1",
+    "chapter": "bank270",
     "source": "bank270",
     "topic": "Chương I · Thành lập Đảng & Cương lĩnh 1930 (NH 270)",
     "question": "Hai văn kiện nào dưới đây được coi như là Cương lĩnh chính trị đầu tiên của Đảng Cộng sản Việt Nam?",
@@ -4564,7 +4569,7 @@ window.LSD_QUESTIONS = [
   {
     "id": "bank-045",
     "bankNum": 45,
-    "chapter": "ch1",
+    "chapter": "bank270",
     "source": "bank270",
     "topic": "Chương I · Thành lập Đảng & Cương lĩnh 1930 (NH 270)",
     "question": "Nội dung nào sau đây nằm trong Cương lĩnh chính trị đầu tiên của Đảng?",
@@ -4581,7 +4586,7 @@ window.LSD_QUESTIONS = [
   {
     "id": "bank-046",
     "bankNum": 46,
-    "chapter": "ch1",
+    "chapter": "bank270",
     "source": "bank270",
     "topic": "Chương I · Phong trào dân chủ 1936–1939 (NH 270)",
     "question": "Đại hội VII của Quốc tế Cộng sản (7/1935) đã vạch ra nhiệm vụ trước mắt của giai cấp công nhân và nhân dân lao động thế giới là:",
@@ -4598,7 +4603,7 @@ window.LSD_QUESTIONS = [
   {
     "id": "bank-047",
     "bankNum": 47,
-    "chapter": "ch1",
+    "chapter": "bank270",
     "source": "bank270",
     "topic": "Chương I · Phong trào dân chủ 1936–1939 (NH 270)",
     "question": "Trong Văn kiện “Chung quanh vấn đề chính sách mới” (10/1936), Đảng nêu quan điểm: “Cuộc dân tộc giải phóng không nhất thiết phải kết hợp chặt chẽ với …… Nghĩa là không thể nói rằng muốn đánh đổ đế quốc cần phải phát triển…… Lý thuyết ấy có chỗ chưa xác đáng.” Từ còn thiếu trong các chỗ trống trên là:",
@@ -4615,7 +4620,7 @@ window.LSD_QUESTIONS = [
   {
     "id": "bank-048",
     "bankNum": 48,
-    "chapter": "ch1",
+    "chapter": "bank270",
     "source": "bank270",
     "topic": "Chương I · Phong trào dân chủ 1936–1939 (NH 270)",
     "question": "Điều kiện nào tạo ra khả năng đấu tranh công khai, hợp pháp cho phong trào cách mạng Đông Dương giai đoạn 1936 - 1939?",
@@ -4632,7 +4637,7 @@ window.LSD_QUESTIONS = [
   {
     "id": "bank-049",
     "bankNum": 49,
-    "chapter": "ch1",
+    "chapter": "bank270",
     "source": "bank270",
     "topic": "Chương I · Phong trào dân chủ 1936–1939 (NH 270)",
     "question": "Nhiệm vụ của cách mạng Việt Nam được Đảng ta xác định trong thời kỳ 1936 - 1939 là:",
@@ -4649,7 +4654,7 @@ window.LSD_QUESTIONS = [
   {
     "id": "bank-050",
     "bankNum": 50,
-    "chapter": "ch1",
+    "chapter": "bank270",
     "source": "bank270",
     "topic": "Chương I · Phong trào dân chủ 1936–1939 (NH 270)",
     "question": "Hình thức đấu tranh mới xuất hiện trong phong trào dân chủ 1936 - 1939 ở Việt Nam là:",
@@ -4666,7 +4671,7 @@ window.LSD_QUESTIONS = [
   {
     "id": "bank-051",
     "bankNum": 51,
-    "chapter": "ch1",
+    "chapter": "bank270",
     "source": "bank270",
     "topic": "Chương I · Phong trào dân chủ 1936–1939 (NH 270)",
     "question": "Chủ trương và nhận thức mới của Đảng trong những năm 1936 - 1939 đã xác định kẻ thù nguy hại trước mắt của nhân dân Đông Dương là:",
@@ -4683,7 +4688,7 @@ window.LSD_QUESTIONS = [
   {
     "id": "bank-052",
     "bankNum": 52,
-    "chapter": "ch1",
+    "chapter": "bank270",
     "source": "bank270",
     "topic": "Chương I · Phong trào dân chủ 1936–1939 (NH 270)",
     "question": "Một trong những ý nghĩa của phong trào vận động dân chủ 1936 - 1939 là:",
@@ -4700,7 +4705,7 @@ window.LSD_QUESTIONS = [
   {
     "id": "bank-053",
     "bankNum": 53,
-    "chapter": "ch1",
+    "chapter": "bank270",
     "source": "bank270",
     "topic": "Chương I · Phong trào dân chủ 1936–1939 (NH 270)",
     "question": "Tháng 3/1938, Đảng quyết định thành lập tổ chức nào để tập hợp rộng rãi lực lượng đông đảo nhân dân chống phát-xít và tay sai phản động?",
@@ -4717,7 +4722,7 @@ window.LSD_QUESTIONS = [
   {
     "id": "bank-054",
     "bankNum": 54,
-    "chapter": "ch1",
+    "chapter": "bank270",
     "source": "bank270",
     "topic": "Chương I · Phong trào dân chủ 1936–1939 (NH 270)",
     "question": "Đâu được coi là cuộc diễn tập lần thứ hai chuẩn bị cho Cách mạng Tháng Tám năm 1945 ở Việt Nam?",
@@ -4734,7 +4739,7 @@ window.LSD_QUESTIONS = [
   {
     "id": "bank-055",
     "bankNum": 55,
-    "chapter": "ch1",
+    "chapter": "bank270",
     "source": "bank270",
     "topic": "Chương I · Giải phóng dân tộc & CMT8 (1939–1945) (NH 270)",
     "question": "Từ việc theo dõi diễn biến của cuộc Chiến tranh Thế giới thứ hai và căn cứ vào tình hình trong nước, Ban Chấp hành Trung ương Đảng xác định nhiệm vụ trung tâm cách mạng Việt Nam trong giai đoạn 1939 - 1945 là:",
@@ -4751,7 +4756,7 @@ window.LSD_QUESTIONS = [
   {
     "id": "bank-056",
     "bankNum": 56,
-    "chapter": "ch1",
+    "chapter": "bank270",
     "source": "bank270",
     "topic": "Chương I · Giải phóng dân tộc & CMT8 (1939–1945) (NH 270)",
     "question": "Trong giai đoạn 1939 - 1945, nhiệm vụ của cách mạng Việt Nam được Đảng ta đưa lên hàng đầu là gì?",
@@ -4768,7 +4773,7 @@ window.LSD_QUESTIONS = [
   {
     "id": "bank-057",
     "bankNum": 57,
-    "chapter": "ch1",
+    "chapter": "bank270",
     "source": "bank270",
     "topic": "Chương I · Giải phóng dân tộc & CMT8 (1939–1945) (NH 270)",
     "question": "Khi Chiến tranh Thế giới Thứ hai bùng nổ, Đảng đã tiến hành hoạt động gì để thích ứng với tình hình mới?",
@@ -4785,7 +4790,7 @@ window.LSD_QUESTIONS = [
   {
     "id": "bank-058",
     "bankNum": 58,
-    "chapter": "ch1",
+    "chapter": "bank270",
     "source": "bank270",
     "topic": "Chương I · Giải phóng dân tộc & CMT8 (1939–1945) (NH 270)",
     "question": "Khi chiến tranh Thế giới Thứ hai bùng nổ, thực dân Pháp đã thi hành chính sách gì ở Việt Nam?",
@@ -4802,7 +4807,7 @@ window.LSD_QUESTIONS = [
   {
     "id": "bank-059",
     "bankNum": 59,
-    "chapter": "ch1",
+    "chapter": "bank270",
     "source": "bank270",
     "topic": "Chương I · Giải phóng dân tộc & CMT8 (1939–1945) (NH 270)",
     "question": "Chính sách nào của Nhật - Pháp đã gây ra nạn đói lớn ở Việt Nam cuối năm 1944 - đầu năm 1945?",
@@ -4819,7 +4824,7 @@ window.LSD_QUESTIONS = [
   {
     "id": "bank-060",
     "bankNum": 60,
-    "chapter": "ch1",
+    "chapter": "bank270",
     "source": "bank270",
     "topic": "Chương I · Giải phóng dân tộc & CMT8 (1939–1945) (NH 270)",
     "question": "Điền từ còn thiếu vào chỗ trống về nhận định của Đảng ta tại Hội nghị Trung ương 5/1941: “Cuộc cách mạng Đông Dương trong giai đoạn hiện tại là một cuộc cách mạng ……”",
@@ -4836,7 +4841,7 @@ window.LSD_QUESTIONS = [
   {
     "id": "bank-061",
     "bankNum": 61,
-    "chapter": "ch1",
+    "chapter": "bank270",
     "source": "bank270",
     "topic": "Chương I · Giải phóng dân tộc & CMT8 (1939–1945) (NH 270)",
     "question": "Nguyễn Ái Quốc về nước trực tiếp lãnh đạo cách mạng Việt Nam vào năm nào?",
@@ -4853,7 +4858,7 @@ window.LSD_QUESTIONS = [
   {
     "id": "bank-062",
     "bankNum": 62,
-    "chapter": "ch1",
+    "chapter": "bank270",
     "source": "bank270",
     "topic": "Chương I · Giải phóng dân tộc & CMT8 (1939–1945) (NH 270)",
     "question": "Tại Hội Nghị Trung ương Đảng lần thứ VIII (5/1941), Nguyễn Ái Quốc đã chủ trương thành lập mặt trận nào?",
@@ -4870,7 +4875,7 @@ window.LSD_QUESTIONS = [
   {
     "id": "bank-063",
     "bankNum": 63,
-    "chapter": "ch1",
+    "chapter": "bank270",
     "source": "bank270",
     "topic": "Chương I · Giải phóng dân tộc & CMT8 (1939–1945) (NH 270)",
     "question": "Để làm tiền đề cho cuộc Tổng khởi nghĩa Tháng 8/1945, chỉ thị “Nhật - Pháp bắn nhau và hành động của chúng ta” đã đề ra chủ trương nào dưới đây?",
@@ -4887,7 +4892,7 @@ window.LSD_QUESTIONS = [
   {
     "id": "bank-064",
     "bankNum": 64,
-    "chapter": "ch1",
+    "chapter": "bank270",
     "source": "bank270",
     "topic": "Chương I · Giải phóng dân tộc & CMT8 (1939–1945) (NH 270)",
     "question": "Điểm mới của Hội nghị lần thứ VIII (5/1941) so với Hội nghị lần thứ VI (11/1939) của ban Chấp hành Trung ương Đảng là:",
@@ -4904,7 +4909,7 @@ window.LSD_QUESTIONS = [
   {
     "id": "bank-065",
     "bankNum": 65,
-    "chapter": "ch1",
+    "chapter": "bank270",
     "source": "bank270",
     "topic": "Chương I · Giải phóng dân tộc & CMT8 (1939–1945) (NH 270)",
     "question": "Đội Việt Nam tuyên truyền giải phóng quân ra đời vào thời gian nào?",
@@ -4921,7 +4926,7 @@ window.LSD_QUESTIONS = [
   {
     "id": "bank-066",
     "bankNum": 66,
-    "chapter": "ch1",
+    "chapter": "bank270",
     "source": "bank270",
     "topic": "Chương I · Giải phóng dân tộc & CMT8 (1939–1945) (NH 270)",
     "question": "Các cuộc khởi nghĩa Bắc Sơn, Nam Kì (1940) và binh biến Đô Lương (1941) đã để lại bài học kinh nghiệm gì cho cách mạng Việt Nam?",
@@ -4938,7 +4943,7 @@ window.LSD_QUESTIONS = [
   {
     "id": "bank-067",
     "bankNum": 67,
-    "chapter": "ch1",
+    "chapter": "bank270",
     "source": "bank270",
     "topic": "Chương I · Giải phóng dân tộc & CMT8 (1939–1945) (NH 270)",
     "question": "Lá cờ đỏ sao vàng lần đầu tiên xuất hiện trong cuộc khởi nghĩa nào sau đây?",
@@ -4955,7 +4960,7 @@ window.LSD_QUESTIONS = [
   {
     "id": "bank-068",
     "bankNum": 68,
-    "chapter": "ch1",
+    "chapter": "bank270",
     "source": "bank270",
     "topic": "Chương I · Giải phóng dân tộc & CMT8 (1939–1945) (NH 270)",
     "question": "Hội nghị Quân sự cách mạng Bắc Kỳ (4/1945) đã xác định nhiệm vụ quan trọng, cần kíp của cách mạng Việt Nam là:",
@@ -4972,7 +4977,7 @@ window.LSD_QUESTIONS = [
   {
     "id": "bank-069",
     "bankNum": 69,
-    "chapter": "ch1",
+    "chapter": "bank270",
     "source": "bank270",
     "topic": "Chương I · Giải phóng dân tộc & CMT8 (1939–1945) (NH 270)",
     "question": "Chỉ thị Nhật - Pháp bắn nhau và hành động của chúng ta (3/1945) đã xác định kẻ thù cụ thể trước mắt, duy nhất của nhân dân Đông Dương là:",
@@ -4989,7 +4994,7 @@ window.LSD_QUESTIONS = [
   {
     "id": "bank-070",
     "bankNum": 70,
-    "chapter": "ch1",
+    "chapter": "bank270",
     "source": "bank270",
     "topic": "Chương I · Giải phóng dân tộc & CMT8 (1939–1945) (NH 270)",
     "question": "Khẩu hiệu “Đánh đuổi Nhật - Pháp” được thay bằng khẩu hiệu “Đánh đuổi phát-xít Nhật” được nêu trong:",
@@ -5006,7 +5011,7 @@ window.LSD_QUESTIONS = [
   {
     "id": "bank-071",
     "bankNum": 71,
-    "chapter": "ch1",
+    "chapter": "bank270",
     "source": "bank270",
     "topic": "Chương I · Giải phóng dân tộc & CMT8 (1939–1945) (NH 270)",
     "question": "Sự kiện nào dưới đây đã tạo ra thời cơ thuận lợi cho nhân dân ta giành lại độc lập vào tháng 8/1945?",
@@ -5023,7 +5028,7 @@ window.LSD_QUESTIONS = [
   {
     "id": "bank-072",
     "bankNum": 72,
-    "chapter": "ch1",
+    "chapter": "bank270",
     "source": "bank270",
     "topic": "Chương I · Giải phóng dân tộc & CMT8 (1939–1945) (NH 270)",
     "question": "Ở Châu Á, quân phiệt Nhật đã đầu hàng Đồng minh vô điều kiện vào năm nào?",
@@ -5040,7 +5045,7 @@ window.LSD_QUESTIONS = [
   {
     "id": "bank-073",
     "bankNum": 73,
-    "chapter": "ch1",
+    "chapter": "bank270",
     "source": "bank270",
     "topic": "Chương I · Giải phóng dân tộc & CMT8 (1939–1945) (NH 270)",
     "question": "Chủ trương phát động Tổng khởi nghĩa giành chính quyền năm 1945 được Đảng ta đưa ra trong:",
@@ -5057,7 +5062,7 @@ window.LSD_QUESTIONS = [
   {
     "id": "bank-074",
     "bankNum": 74,
-    "chapter": "ch1",
+    "chapter": "bank270",
     "source": "bank270",
     "topic": "Chương I · Giải phóng dân tộc & CMT8 (1939–1945) (NH 270)",
     "question": "Hội nghị toàn quốc của Đảng (từ 14 đến 15/8/1945) đã xác định nguyên tắc để chỉ đạo khởi nghĩa là:",
@@ -5074,7 +5079,7 @@ window.LSD_QUESTIONS = [
   {
     "id": "bank-075",
     "bankNum": 75,
-    "chapter": "ch1",
+    "chapter": "bank270",
     "source": "bank270",
     "topic": "Chương I · Giải phóng dân tộc & CMT8 (1939–1945) (NH 270)",
     "question": "Đại hội Quốc dân họp tại Tân Trào (16/8/1945) của Đảng đã quyết định những vấn đề gì?",
@@ -5091,7 +5096,7 @@ window.LSD_QUESTIONS = [
   {
     "id": "bank-076",
     "bankNum": 76,
-    "chapter": "ch1",
+    "chapter": "bank270",
     "source": "bank270",
     "topic": "Chương I · Giải phóng dân tộc & CMT8 (1939–1945) (NH 270)",
     "question": "Đảng đã xác định thời cơ “ngàn năm có một” của Cách mạng Tháng Tám năm 1945 tồn tại trong khoảng thời gian nào?",
@@ -5108,7 +5113,7 @@ window.LSD_QUESTIONS = [
   {
     "id": "bank-077",
     "bankNum": 77,
-    "chapter": "ch1",
+    "chapter": "bank270",
     "source": "bank270",
     "topic": "Chương I · Giải phóng dân tộc & CMT8 (1939–1945) (NH 270)",
     "question": "Ngày 16/8/1945, Đại hội quốc dân họp tại Tân Trào (Tuyên Quang) đã quyết định thành lập tổ chức nào?",
@@ -5125,7 +5130,7 @@ window.LSD_QUESTIONS = [
   {
     "id": "bank-078",
     "bankNum": 78,
-    "chapter": "ch1",
+    "chapter": "bank270",
     "source": "bank270",
     "topic": "Chương I · Giải phóng dân tộc & CMT8 (1939–1945) (NH 270)",
     "question": "Trước Cách mạng Tháng Tám 1945, tổ chức nào đã thực hiện nhiệm vụ của một Chính phủ lâm thời?",
@@ -5142,7 +5147,7 @@ window.LSD_QUESTIONS = [
   {
     "id": "bank-079",
     "bankNum": 79,
-    "chapter": "ch1",
+    "chapter": "bank270",
     "source": "bank270",
     "topic": "Chương I · Giải phóng dân tộc & CMT8 (1939–1945) (NH 270)",
     "question": "Cách mạng giành chính quyền ở Hà Nội trong Cách mạng Tháng Tám nổ ra vào thời gian nào?",
@@ -5159,7 +5164,7 @@ window.LSD_QUESTIONS = [
   {
     "id": "bank-080",
     "bankNum": 80,
-    "chapter": "ch1",
+    "chapter": "bank270",
     "source": "bank270",
     "topic": "Chương I · Giải phóng dân tộc & CMT8 (1939–1945) (NH 270)",
     "question": "Phương pháp đấu tranh cơ bản trong Cách mạng Tháng Tám năm 1945 là:",
@@ -5176,7 +5181,7 @@ window.LSD_QUESTIONS = [
   {
     "id": "bank-081",
     "bankNum": 81,
-    "chapter": "ch1",
+    "chapter": "bank270",
     "source": "bank270",
     "topic": "Chương I · Giải phóng dân tộc & CMT8 (1939–1945) (NH 270)",
     "question": "Theo giáo trình môn Lịch sử Đảng Cộng sản Việt Nam, nhân tố nào được xem là nhân tố chủ yếu, quyết định thắng lợi của Cách mạng Tháng Tám năm 1945?",
@@ -5193,7 +5198,7 @@ window.LSD_QUESTIONS = [
   {
     "id": "bank-082",
     "bankNum": 82,
-    "chapter": "ch1",
+    "chapter": "bank270",
     "source": "bank270",
     "topic": "Chương I · Giải phóng dân tộc & CMT8 (1939–1945) (NH 270)",
     "question": "Trong các bài học kinh nghiệm được rút ra từ Cách mạng Tháng Tám năm 1945, bài học nào có ý nghĩa hàng đầu trong đường lối cách mạng của Đảng?",
@@ -5210,7 +5215,7 @@ window.LSD_QUESTIONS = [
   {
     "id": "bank-083",
     "bankNum": 83,
-    "chapter": "ch1",
+    "chapter": "bank270",
     "source": "bank270",
     "topic": "Chương I · Giải phóng dân tộc & CMT8 (1939–1945) (NH 270)",
     "question": "Tính chất của cuộc Cách mạng Tháng Tám năm 1945 là:",
@@ -5227,7 +5232,7 @@ window.LSD_QUESTIONS = [
   {
     "id": "bank-084",
     "bankNum": 84,
-    "chapter": "ch1",
+    "chapter": "bank270",
     "source": "bank270",
     "topic": "Chương I · Giải phóng dân tộc & CMT8 (1939–1945) (NH 270)",
     "question": "Về ý nghĩa lịch sử, Cách mạng Tháng Tám năm 1945 đã mở ra cho cách mạng Việt Nam kỷ nguyên mới, đó là:",
@@ -5244,7 +5249,7 @@ window.LSD_QUESTIONS = [
   {
     "id": "bank-085",
     "bankNum": 85,
-    "chapter": "ch2",
+    "chapter": "bank270",
     "source": "bank270",
     "topic": "Chương II · Kháng chiến chống Pháp (1945–1954) (NH 270)",
     "question": "Sau Cách mạng Tháng Tám năm 1945, Nhà nước Việt Nam Dân chủ Cộng hoà đã gặp khó khăn gì trong lĩnh vực đối ngoại?",
@@ -5261,7 +5266,7 @@ window.LSD_QUESTIONS = [
   {
     "id": "bank-086",
     "bankNum": 86,
-    "chapter": "ch2",
+    "chapter": "bank270",
     "source": "bank270",
     "topic": "Chương II · Kháng chiến chống Pháp (1945–1954) (NH 270)",
     "question": "Sau Cách mạng Tháng Tám năm 1945, kẻ thù nguy hiểm nhất của nước ta là:",
@@ -5278,7 +5283,7 @@ window.LSD_QUESTIONS = [
   {
     "id": "bank-087",
     "bankNum": 87,
-    "chapter": "ch2",
+    "chapter": "bank270",
     "source": "bank270",
     "topic": "Chương II · Kháng chiến chống Pháp (1945–1954) (NH 270)",
     "question": "Đâu là âm mưu của quân đội Tưởng Giới Thạch và lực lượng tay sai khi kéo quân vào miền Bắc Việt Nam dưới danh nghĩa giải giáp quân Nhật?",
@@ -5295,7 +5300,7 @@ window.LSD_QUESTIONS = [
   {
     "id": "bank-088",
     "bankNum": 88,
-    "chapter": "ch2",
+    "chapter": "bank270",
     "source": "bank270",
     "topic": "Chương II · Kháng chiến chống Pháp (1945–1954) (NH 270)",
     "question": "Tình hình tài chính của nước ta sau Cách mạng Tháng Tám có đặc điểm nổi bật là:",
@@ -5312,7 +5317,7 @@ window.LSD_QUESTIONS = [
   {
     "id": "bank-089",
     "bankNum": 89,
-    "chapter": "ch2",
+    "chapter": "bank270",
     "source": "bank270",
     "topic": "Chương II · Kháng chiến chống Pháp (1945–1954) (NH 270)",
     "question": "Tình hình kinh tế của nước ta sau Cách mạng Tháng Tám có đặc điểm là:",
@@ -5329,7 +5334,7 @@ window.LSD_QUESTIONS = [
   {
     "id": "bank-090",
     "bankNum": 90,
-    "chapter": "ch2",
+    "chapter": "bank270",
     "source": "bank270",
     "topic": "Chương II · Kháng chiến chống Pháp (1945–1954) (NH 270)",
     "question": "Nhà nước Việt Nam Dân chủ Cộng hoà được thành lập năm 1945 là nhà nước …… đầu tiên ở Đông Nam Á. Từ còn thiếu trong chỗ trống là:",
@@ -5346,7 +5351,7 @@ window.LSD_QUESTIONS = [
   {
     "id": "bank-091",
     "bankNum": 91,
-    "chapter": "ch2",
+    "chapter": "bank270",
     "source": "bank270",
     "topic": "Chương II · Kháng chiến chống Pháp (1945–1954) (NH 270)",
     "question": "Ý nào dưới đây không phải là biện pháp giải quyết nạn đói do Chính phủ đề ra?",
@@ -5363,7 +5368,7 @@ window.LSD_QUESTIONS = [
   {
     "id": "bank-092",
     "bankNum": 92,
-    "chapter": "ch2",
+    "chapter": "bank270",
     "source": "bank270",
     "topic": "Chương II · Kháng chiến chống Pháp (1945–1954) (NH 270)",
     "question": "Chính phủ nước Việt Nam Dân chủ Cộng hoà làm gì để khẳng định quyền về kinh tế - tài chính?",
@@ -5380,7 +5385,7 @@ window.LSD_QUESTIONS = [
   {
     "id": "bank-093",
     "bankNum": 93,
-    "chapter": "ch2",
+    "chapter": "bank270",
     "source": "bank270",
     "topic": "Chương II · Kháng chiến chống Pháp (1945–1954) (NH 270)",
     "question": "Điền từ còn thiếu vào chỗ trống: “Một dân tộc dốt là một dân tộc …… Vì vậy tôi đề nghị mở một chiến dịch chống nạn mù chữ.” (Trích phát biểu của Chủ tịch Hồ Chí Minh tại buổi họp đầu tiên của Hội đồng Chính phủ ngày 3/9/1945)",
@@ -5397,7 +5402,7 @@ window.LSD_QUESTIONS = [
   {
     "id": "bank-094",
     "bankNum": 94,
-    "chapter": "ch2",
+    "chapter": "bank270",
     "source": "bank270",
     "topic": "Chương II · Kháng chiến chống Pháp (1945–1954) (NH 270)",
     "question": "Để diệt giặc dốt, Chủ tịch Hồ Chí Minh đã ký sắc lệnh thông qua việc thành lập tổ chức nào dưới đây?",
@@ -5414,7 +5419,7 @@ window.LSD_QUESTIONS = [
   {
     "id": "bank-095",
     "bankNum": 95,
-    "chapter": "ch2",
+    "chapter": "bank270",
     "source": "bank270",
     "topic": "Chương II · Kháng chiến chống Pháp (1945–1954) (NH 270)",
     "question": "Nha Bình dân học vụ được thành lập vào năm nào?",
@@ -5431,7 +5436,7 @@ window.LSD_QUESTIONS = [
   {
     "id": "bank-096",
     "bankNum": 96,
-    "chapter": "ch2",
+    "chapter": "bank270",
     "source": "bank270",
     "topic": "Chương II · Kháng chiến chống Pháp (1945–1954) (NH 270)",
     "question": "Điền vào chỗ trống từ còn thiếu để hoàn thành câu nói sau của Chủ tịch Hồ Chí Minh: “Ngày nay chúng ta đã xây dựng nên nước Việt Nam Dân chủ Cộng hoà. Nhưng nếu nước độc lập mà dân không được hưởng …… thì độc lập cũng chẳng có ý nghĩa gì.” (Trích Thư gửi Uỷ ban nhân dân các kỳ, tỉnh, huyện và làng ngày 17/10/1945)",
@@ -5448,7 +5453,7 @@ window.LSD_QUESTIONS = [
   {
     "id": "bank-097",
     "bankNum": 97,
-    "chapter": "ch2",
+    "chapter": "bank270",
     "source": "bank270",
     "topic": "Chương II · Kháng chiến chống Pháp (1945–1954) (NH 270)",
     "question": "Tính đến cuối năm 1946, nước ta có khoảng bao nhiêu người biết đọc, biết viết chữ Quốc ngữ?",
@@ -5465,7 +5470,7 @@ window.LSD_QUESTIONS = [
   {
     "id": "bank-098",
     "bankNum": 98,
-    "chapter": "ch2",
+    "chapter": "bank270",
     "source": "bank270",
     "topic": "Chương II · Kháng chiến chống Pháp (1945–1954) (NH 270)",
     "question": "Hoạt động nào dưới đây được Chủ tịch Hồ Chí Minh đặc biệt coi trọng, thể hiện tính ưu việt của chế độ mới, góp phần tích cực xây dựng hệ thống chính quyền cách mạng, phát huy quyền làm chủ của nhân dân?",
@@ -5482,7 +5487,7 @@ window.LSD_QUESTIONS = [
   {
     "id": "bank-099",
     "bankNum": 99,
-    "chapter": "ch2",
+    "chapter": "bank270",
     "source": "bank270",
     "topic": "Chương II · Kháng chiến chống Pháp (1945–1954) (NH 270)",
     "question": "Sau Cách mạng Tháng Tám, Đảng và Chính phủ lâm thời đã phát động toàn dân xây dựng nếp sống văn hóa mới nhằm:",
@@ -5499,7 +5504,7 @@ window.LSD_QUESTIONS = [
   {
     "id": "bank-100",
     "bankNum": 100,
-    "chapter": "ch2",
+    "chapter": "bank270",
     "source": "bank270",
     "topic": "Chương II · Kháng chiến chống Pháp (1945–1954) (NH 270)",
     "question": "Để khẳng định địa vị pháp lý của Nhà nước Việt Nam Dân chủ Cộng hoà, Đảng đã chủ trương tổ chức hoạt động nào dưới đây?",
@@ -5516,7 +5521,7 @@ window.LSD_QUESTIONS = [
   {
     "id": "bank-101",
     "bankNum": 101,
-    "chapter": "ch2",
+    "chapter": "bank270",
     "source": "bank270",
     "topic": "Chương II · Kháng chiến chống Pháp (1945–1954) (NH 270)",
     "question": "Cuộc Tổng tuyển cử toàn quốc đầu tiên của nước Việt Nam Dân chủ Cộng hoà được diễn ra vào thời gian nào?",
@@ -5533,7 +5538,7 @@ window.LSD_QUESTIONS = [
   {
     "id": "bank-102",
     "bankNum": 102,
-    "chapter": "ch2",
+    "chapter": "bank270",
     "source": "bank270",
     "topic": "Chương II · Kháng chiến chống Pháp (1945–1954) (NH 270)",
     "question": "Hình thức bầu cử nào dưới đây được Đảng đề ra để người dân bầu Quốc hội và thành lập Chính phủ chính thức vào ngày 6/1/1946?",
@@ -5550,7 +5555,7 @@ window.LSD_QUESTIONS = [
   {
     "id": "bank-103",
     "bankNum": 103,
-    "chapter": "ch2",
+    "chapter": "bank270",
     "source": "bank270",
     "topic": "Chương II · Kháng chiến chống Pháp (1945–1954) (NH 270)",
     "question": "Điền từ còn thiếu vào chỗ trống để hoàn thành câu nói sau đây của Chủ tịch Hồ Chí Minh: “Các cơ quan của Chính phủ từ toàn quốc đến các làng, đều là …… của dân, nghĩa là để gánh việc chung cho dân, chứ không phải đè đầu dân như trong thời kỳ dưới quyền thống trị của Pháp, Nhật.” (Trích Thư gửi Uỷ ban nhân dân các kỳ, tỉnh, huyện và làng 17/10/1945)",
@@ -5567,7 +5572,7 @@ window.LSD_QUESTIONS = [
   {
     "id": "bank-104",
     "bankNum": 104,
-    "chapter": "ch2",
+    "chapter": "bank270",
     "source": "bank270",
     "topic": "Chương II · Kháng chiến chống Pháp (1945–1954) (NH 270)",
     "question": "Quốc hội thông qua bản Hiến pháp đầu tiên của nước Việt Nam Dân chủ Cộng hoà vào năm:",
@@ -5584,7 +5589,7 @@ window.LSD_QUESTIONS = [
   {
     "id": "bank-105",
     "bankNum": 105,
-    "chapter": "ch2",
+    "chapter": "bank270",
     "source": "bank270",
     "topic": "Chương II · Kháng chiến chống Pháp (1945–1954) (NH 270)",
     "question": "Bản Hiến pháp đầu tiên của nước Việt Nam Dân chủ Cộng hoà do ai chủ trì soạn thảo?",
@@ -5601,7 +5606,7 @@ window.LSD_QUESTIONS = [
   {
     "id": "bank-106",
     "bankNum": 106,
-    "chapter": "ch2",
+    "chapter": "bank270",
     "source": "bank270",
     "topic": "Chương II · Kháng chiến chống Pháp (1945–1954) (NH 270)",
     "question": "Trước yêu cầu tăng cường lực lượng cho cách mạng và tập trung chống Pháp ở Nam Bộ đã dẫn đến sự ra đời của tổ chức:",
@@ -5618,7 +5623,7 @@ window.LSD_QUESTIONS = [
   {
     "id": "bank-107",
     "bankNum": 107,
-    "chapter": "ch2",
+    "chapter": "bank270",
     "source": "bank270",
     "topic": "Chương II · Kháng chiến chống Pháp (1945–1954) (NH 270)",
     "question": "Sau ngày bầu cử Quốc hội (1/1946), nước ta đã làm gì để xây dựng chính quyền địa phương?",
@@ -5635,7 +5640,7 @@ window.LSD_QUESTIONS = [
   {
     "id": "bank-108",
     "bankNum": 108,
-    "chapter": "ch2",
+    "chapter": "bank270",
     "source": "bank270",
     "topic": "Chương II · Kháng chiến chống Pháp (1945–1954) (NH 270)",
     "question": "Phiên họp đầu tiên của Quốc hội khóa I nước Việt Nam Dân chủ Cộng hoà (2/3/1946) đã được diễn ra tại:",
@@ -5652,7 +5657,7 @@ window.LSD_QUESTIONS = [
   {
     "id": "bank-109",
     "bankNum": 109,
-    "chapter": "ch2",
+    "chapter": "bank270",
     "source": "bank270",
     "topic": "Chương II · Kháng chiến chống Pháp (1945–1954) (NH 270)",
     "question": "Một trong những biện pháp củng cố lực lượng vũ trang cách mạng được Chính phủ lâm thời đề ra sau ngày bầu cử Quốc hội là:",
@@ -5669,7 +5674,7 @@ window.LSD_QUESTIONS = [
   {
     "id": "bank-110",
     "bankNum": 110,
-    "chapter": "ch2",
+    "chapter": "bank270",
     "source": "bank270",
     "topic": "Chương II · Kháng chiến chống Pháp (1945–1954) (NH 270)",
     "question": "Để xây dựng chính quyền thực sự trong sạch, vững mạnh, Chủ tịch Hồ Chí Minh yêu cầu cán bộ các cấp chính quyền phải:",
@@ -5686,7 +5691,7 @@ window.LSD_QUESTIONS = [
   {
     "id": "bank-111",
     "bankNum": 111,
-    "chapter": "ch2",
+    "chapter": "bank270",
     "source": "bank270",
     "topic": "Chương II · Kháng chiến chống Pháp (1945–1954) (NH 270)",
     "question": "Sau ngày bầu cử (6/1/1946), Quốc hội mới đã tập trung vào công việc quan trọng nhất lúc bấy giờ là:",
@@ -5703,7 +5708,7 @@ window.LSD_QUESTIONS = [
   {
     "id": "bank-112",
     "bankNum": 112,
-    "chapter": "ch2",
+    "chapter": "bank270",
     "source": "bank270",
     "topic": "Chương II · Kháng chiến chống Pháp (1945–1954) (NH 270)",
     "question": "Hội đồng cố vấn Chính phủ Cách mạng lâm thời được thành lập năm 1945 do ai đứng đầu?",
@@ -5720,7 +5725,7 @@ window.LSD_QUESTIONS = [
   {
     "id": "bank-113",
     "bankNum": 113,
-    "chapter": "ch2",
+    "chapter": "bank270",
     "source": "bank270",
     "topic": "Chương II · Kháng chiến chống Pháp (1945–1954) (NH 270)",
     "question": "Cuộc kháng chiến chống Pháp xâm lược lần thứ hai của nhân dân ta được diễn ra vào thời gian nào?",
@@ -5737,7 +5742,7 @@ window.LSD_QUESTIONS = [
   {
     "id": "bank-114",
     "bankNum": 114,
-    "chapter": "ch2",
+    "chapter": "bank270",
     "source": "bank270",
     "topic": "Chương II · Kháng chiến chống Pháp (1945–1954) (NH 270)",
     "question": "Hội nghị toàn xứ Đảng bộ Nam Kỳ (ngày 25/10/1945) được tổ chức tại đâu?",
@@ -5754,7 +5759,7 @@ window.LSD_QUESTIONS = [
   {
     "id": "bank-115",
     "bankNum": 115,
-    "chapter": "ch2",
+    "chapter": "bank270",
     "source": "bank270",
     "topic": "Chương II · Kháng chiến chống Pháp (1945–1954) (NH 270)",
     "question": "Hội nghị toàn xứ Đảng bộ Nam Kỳ (ngày 25/10/1945) đã quyết định:",
@@ -5771,7 +5776,7 @@ window.LSD_QUESTIONS = [
   {
     "id": "bank-116",
     "bankNum": 116,
-    "chapter": "ch2",
+    "chapter": "bank270",
     "source": "bank270",
     "topic": "Chương II · Kháng chiến chống Pháp (1945–1954) (NH 270)",
     "question": "“Thành đồng Tổ quốc” là danh hiệu Chủ tịch Hồ Chí Minh tặng nhân dân vùng nào?",
@@ -5788,7 +5793,7 @@ window.LSD_QUESTIONS = [
   {
     "id": "bank-117",
     "bankNum": 117,
-    "chapter": "ch2",
+    "chapter": "bank270",
     "source": "bank270",
     "topic": "Chương II · Kháng chiến chống Pháp (1945–1954) (NH 270)",
     "question": "Để làm thất bại âm mưu “Diệt Cộng, cầm Hồ, phá Việt Minh” của quân Tưởng và tay sai, Đảng và Chính phủ ta đã thực hiện sách lược:",
@@ -5805,7 +5810,7 @@ window.LSD_QUESTIONS = [
   {
     "id": "bank-118",
     "bankNum": 118,
-    "chapter": "ch2",
+    "chapter": "bank270",
     "source": "bank270",
     "topic": "Chương II · Kháng chiến chống Pháp (1945–1954) (NH 270)",
     "question": "Đâu là chính sách được Đảng và Chủ tịch Hồ Chí Minh dùng để đối phó với quân Tưởng?",
@@ -5822,7 +5827,7 @@ window.LSD_QUESTIONS = [
   {
     "id": "bank-119",
     "bankNum": 119,
-    "chapter": "ch2",
+    "chapter": "bank270",
     "source": "bank270",
     "topic": "Chương II · Kháng chiến chống Pháp (1945–1954) (NH 270)",
     "question": "Ngày 11/11/1945, Đảng chủ trương rút vào hoạt động bí mật bằng thông cáo tự giải tán, mục đích là để:",
@@ -5839,7 +5844,7 @@ window.LSD_QUESTIONS = [
   {
     "id": "bank-120",
     "bankNum": 120,
-    "chapter": "ch2",
+    "chapter": "bank270",
     "source": "bank270",
     "topic": "Chương II · Kháng chiến chống Pháp (1945–1954) (NH 270)",
     "question": "Đảng chủ trương rút vào hoạt động bí mật năm 1945, chỉ để lại một bộ phận hoạt động công khai với danh nghĩa là:",
@@ -5856,7 +5861,7 @@ window.LSD_QUESTIONS = [
   {
     "id": "bank-121",
     "bankNum": 121,
-    "chapter": "ch2",
+    "chapter": "bank270",
     "source": "bank270",
     "topic": "Chương II · Kháng chiến chống Pháp (1945–1954) (NH 270)",
     "question": "Khẩu hiệu được nhân dân các tỉnh Nam Bộ dùng để nâng cao tinh thần chiến đấu trong những ngày đầu chống thực dân Pháp xâm lược lần thứ hai là:",
@@ -5873,7 +5878,7 @@ window.LSD_QUESTIONS = [
   {
     "id": "bank-122",
     "bankNum": 122,
-    "chapter": "ch2",
+    "chapter": "bank270",
     "source": "bank270",
     "topic": "Chương II · Kháng chiến chống Pháp (1945–1954) (NH 270)",
     "question": "Để hạn chế sự chống phá của các tổ chức chính trị tay sai thân Tưởng là Việt Quốc, Việt Cách, Đảng đã thực hiện chủ trương nào dưới đây?",
@@ -5890,7 +5895,7 @@ window.LSD_QUESTIONS = [
   {
     "id": "bank-123",
     "bankNum": 123,
-    "chapter": "ch2",
+    "chapter": "bank270",
     "source": "bank270",
     "topic": "Chương II · Kháng chiến chống Pháp (1945–1954) (NH 270)",
     "question": "Hiệp ước Trùng Khánh (Hiệp ước Hoa - Pháp) đã được ký kết vào năm nào?",
@@ -5907,7 +5912,7 @@ window.LSD_QUESTIONS = [
   {
     "id": "bank-124",
     "bankNum": 124,
-    "chapter": "ch2",
+    "chapter": "bank270",
     "source": "bank270",
     "topic": "Chương II · Kháng chiến chống Pháp (1945–1954) (NH 270)",
     "question": "Bản chất của Hiệp ước Hoa - Pháp (28/2/1946) đã chà đạp lên nền độc lập của Việt Nam và hợp pháp hoá hành động xâm lược của:",
@@ -5924,7 +5929,7 @@ window.LSD_QUESTIONS = [
   {
     "id": "bank-125",
     "bankNum": 125,
-    "chapter": "ch2",
+    "chapter": "bank270",
     "source": "bank270",
     "topic": "Chương II · Kháng chiến chống Pháp (1945–1954) (NH 270)",
     "question": "Đảng chủ trương hòa hoãn với Pháp nhằm:",
@@ -5941,7 +5946,7 @@ window.LSD_QUESTIONS = [
   {
     "id": "bank-126",
     "bankNum": 126,
-    "chapter": "ch2",
+    "chapter": "bank270",
     "source": "bank270",
     "topic": "Chương II · Kháng chiến chống Pháp (1945–1954) (NH 270)",
     "question": "Ngày 6/3/1946, Chủ tịch Hồ Chí Minh đã ký với Pháp văn bản nào?",
@@ -5958,7 +5963,7 @@ window.LSD_QUESTIONS = [
   {
     "id": "bank-127",
     "bankNum": 127,
-    "chapter": "ch2",
+    "chapter": "bank270",
     "source": "bank270",
     "topic": "Chương II · Kháng chiến chống Pháp (1945–1954) (NH 270)",
     "question": "Hiệp ước Hoa - Pháp được ký kết ngày 28/2/1946 đã đẩy cách mạng Việt Nam vào tình thế:",
@@ -5975,7 +5980,7 @@ window.LSD_QUESTIONS = [
   {
     "id": "bank-128",
     "bankNum": 128,
-    "chapter": "ch2",
+    "chapter": "bank270",
     "source": "bank270",
     "topic": "Chương II · Kháng chiến chống Pháp (1945–1954) (NH 270)",
     "question": "Một trong những nội dung của bản Hiệp định Sơ bộ được Hồ Chí Minh ký kết với Pháp ngày 6/3/1946 là:",
@@ -5992,7 +5997,7 @@ window.LSD_QUESTIONS = [
   {
     "id": "bank-129",
     "bankNum": 129,
-    "chapter": "ch2",
+    "chapter": "bank270",
     "source": "bank270",
     "topic": "Chương II · Kháng chiến chống Pháp (1945–1954) (NH 270)",
     "question": "Bản Hiệp định Sơ bộ được ký ngày 6/3/1946 có ý nghĩa to lớn với cách mạng Việt Nam bởi vì sẽ giúp chúng ta có thêm thời gian:",
@@ -6009,7 +6014,7 @@ window.LSD_QUESTIONS = [
   {
     "id": "bank-130",
     "bankNum": 130,
-    "chapter": "ch2",
+    "chapter": "bank270",
     "source": "bank270",
     "topic": "Chương II · Kháng chiến chống Pháp (1945–1954) (NH 270)",
     "question": "Chủ trương hoà hoãn, nhân nhượng với Pháp để kéo dài thời gian hoà bình xây dựng đất nước được thể hiện rõ trong bản Chỉ thị nào dưới đây?",
@@ -6026,7 +6031,7 @@ window.LSD_QUESTIONS = [
   {
     "id": "bank-131",
     "bankNum": 131,
-    "chapter": "ch2",
+    "chapter": "bank270",
     "source": "bank270",
     "topic": "Chương II · Kháng chiến chống Pháp (1945–1954) (NH 270)",
     "question": "Nguyên nhân sâu xa nào dẫn đến sự kiện Toàn quốc kháng chiến vào cuối năm 1946 của cách mạng Việt Nam?",
@@ -6043,7 +6048,7 @@ window.LSD_QUESTIONS = [
   {
     "id": "bank-132",
     "bankNum": 132,
-    "chapter": "ch2",
+    "chapter": "bank270",
     "source": "bank270",
     "topic": "Chương II · Kháng chiến chống Pháp (1945–1954) (NH 270)",
     "question": "Tại Hà Nội, cuộc kháng chiến toàn quốc bắt đầu bằng sự kiện nào?",
@@ -6060,7 +6065,7 @@ window.LSD_QUESTIONS = [
   {
     "id": "bank-133",
     "bankNum": 133,
-    "chapter": "ch2",
+    "chapter": "bank270",
     "source": "bank270",
     "topic": "Chương II · Kháng chiến chống Pháp (1945–1954) (NH 270)",
     "question": "Cuộc kháng chiến toàn quốc tại mặt trận Hà Nội (1946) kéo dài trong bao nhiêu ngày đêm?",
@@ -6077,7 +6082,7 @@ window.LSD_QUESTIONS = [
   {
     "id": "bank-134",
     "bankNum": 134,
-    "chapter": "ch2",
+    "chapter": "bank270",
     "source": "bank270",
     "topic": "Chương II · Kháng chiến chống Pháp (1945–1954) (NH 270)",
     "question": "Đâu là phương châm kháng chiến được Đảng đề ra trong cuộc kháng chiến chống Pháp, giai đoạn 1945 - 1947?",
@@ -6094,7 +6099,7 @@ window.LSD_QUESTIONS = [
   {
     "id": "bank-135",
     "bankNum": 135,
-    "chapter": "ch2",
+    "chapter": "bank270",
     "source": "bank270",
     "topic": "Chương II · Kháng chiến chống Pháp (1945–1954) (NH 270)",
     "question": "Tác phẩm “Kháng chiến nhất định thắng lợi” là do ai viết?",
@@ -6111,7 +6116,7 @@ window.LSD_QUESTIONS = [
   {
     "id": "bank-136",
     "bankNum": 136,
-    "chapter": "ch2",
+    "chapter": "bank270",
     "source": "bank270",
     "topic": "Chương II · Kháng chiến chống Pháp (1945–1954) (NH 270)",
     "question": "Tính đến năm 1950, những nhà nước nào đã công nhận và đặt quan hệ ngoại giao với Nhà nước Việt Nam Dân chủ Cộng hoà?",
@@ -6128,7 +6133,7 @@ window.LSD_QUESTIONS = [
   {
     "id": "bank-137",
     "bankNum": 137,
-    "chapter": "ch2",
+    "chapter": "bank270",
     "source": "bank270",
     "topic": "Chương II · Kháng chiến chống Pháp (1945–1954) (NH 270)",
     "question": "Một trong những mục đích của Trung ương Đảng khi chủ động mở Chiến dịch Biên giới Thu Đông 1950 là:",
@@ -6145,7 +6150,7 @@ window.LSD_QUESTIONS = [
   {
     "id": "bank-138",
     "bankNum": 138,
-    "chapter": "ch2",
+    "chapter": "bank270",
     "source": "bank270",
     "topic": "Chương II · Kháng chiến chống Pháp (1945–1954) (NH 270)",
     "question": "Trong Sắc lệnh về nghĩa vụ quân sự được Hồ Chí Minh ký ban hành tháng 11/1949 đã đề cập đến việc ưu tiên phát triển lực lượng ba thứ quân. Ba thứ quân đó gồm:",
@@ -6162,7 +6167,7 @@ window.LSD_QUESTIONS = [
   {
     "id": "bank-139",
     "bankNum": 139,
-    "chapter": "ch2",
+    "chapter": "bank270",
     "source": "bank270",
     "topic": "Chương II · Kháng chiến chống Pháp (1945–1954) (NH 270)",
     "question": "Chiến thắng trong Chiến dịch Biên giới Thu Đông năm 1950 có ý nghĩa lớn với cách mạng Việt Nam bởi vì:",
@@ -6179,7 +6184,7 @@ window.LSD_QUESTIONS = [
   {
     "id": "bank-140",
     "bankNum": 140,
-    "chapter": "ch2",
+    "chapter": "bank270",
     "source": "bank270",
     "topic": "Chương II · Kháng chiến chống Pháp (1945–1954) (NH 270)",
     "question": "Đại hội đại biểu toàn quốc lần thứ II của Đảng (2/1951) đã diễn ra ở đâu?",
@@ -6196,7 +6201,7 @@ window.LSD_QUESTIONS = [
   {
     "id": "bank-141",
     "bankNum": 141,
-    "chapter": "ch2",
+    "chapter": "bank270",
     "source": "bank270",
     "topic": "Chương II · Kháng chiến chống Pháp (1945–1954) (NH 270)",
     "question": "Đại hội đại biểu toàn quốc lần thứ II của Đảng (2/1951) đã quyết định việc Đảng ra hoạt động công khai và lấy tên là:",
@@ -6213,7 +6218,7 @@ window.LSD_QUESTIONS = [
   {
     "id": "bank-142",
     "bankNum": 142,
-    "chapter": "ch2",
+    "chapter": "bank270",
     "source": "bank270",
     "topic": "Chương II · Kháng chiến chống Pháp (1945–1954) (NH 270)",
     "question": "Từ cuối năm 1950, Đảng quyết định tạm thời ngừng phát triển Đảng bởi vì:",
@@ -6230,7 +6235,7 @@ window.LSD_QUESTIONS = [
   {
     "id": "bank-143",
     "bankNum": 143,
-    "chapter": "ch2",
+    "chapter": "bank270",
     "source": "bank270",
     "topic": "Chương II · Kháng chiến chống Pháp (1945–1954) (NH 270)",
     "question": "Chiến dịch nào đã được Đảng phát động từ năm 1951?",
@@ -6247,7 +6252,7 @@ window.LSD_QUESTIONS = [
   {
     "id": "bank-144",
     "bankNum": 144,
-    "chapter": "ch2",
+    "chapter": "bank270",
     "source": "bank270",
     "topic": "Chương II · Kháng chiến chống Pháp (1945–1954) (NH 270)",
     "question": "Động lực của cách mạng Việt Nam được xác định trong Đại hội đại biểu toàn quốc lần thứ II của Đảng (2/1951) gồm các giai cấp và tầng lớp nào?",
@@ -6264,7 +6269,7 @@ window.LSD_QUESTIONS = [
   {
     "id": "bank-145",
     "bankNum": 145,
-    "chapter": "ch2",
+    "chapter": "bank270",
     "source": "bank270",
     "topic": "Chương II · Kháng chiến chống Pháp (1945–1954) (NH 270)",
     "question": "Đâu là mặt hạn chế của cuộc cải cách ruộng đất (1957) do Đảng phát động?",
@@ -6281,7 +6286,7 @@ window.LSD_QUESTIONS = [
   {
     "id": "bank-146",
     "bankNum": 146,
-    "chapter": "ch2",
+    "chapter": "bank270",
     "source": "bank270",
     "topic": "Chương II · Kháng chiến chống Pháp (1945–1954) (NH 270)",
     "question": "Tính chất của xã hội Việt Nam được xác định trong Đại hội đại biểu toàn quốc lần thứ II của Đảng (2/1951) là:",
@@ -6298,7 +6303,7 @@ window.LSD_QUESTIONS = [
   {
     "id": "bank-147",
     "bankNum": 147,
-    "chapter": "ch2",
+    "chapter": "bank270",
     "source": "bank270",
     "topic": "Chương II · Kháng chiến chống Pháp (1945–1954) (NH 270)",
     "question": "Thực dân Pháp dưới sự hỗ trợ tài chính của Mỹ, đã xây dựng Điện Biên Phủ trở thành một căn cứ quân sự khổng lồ và được giới quân sự, chính trị thế giới ca ngợi là một:",
@@ -6315,7 +6320,7 @@ window.LSD_QUESTIONS = [
   {
     "id": "bank-148",
     "bankNum": 148,
-    "chapter": "ch2",
+    "chapter": "bank270",
     "source": "bank270",
     "topic": "Chương II · Kháng chiến chống Pháp (1945–1954) (NH 270)",
     "question": "Ai đã được Bộ Chính trị giao chức vụ Tư lệnh kiêm Bí thư Đảng uỷ chiến dịch Điện Biên Phủ?",
@@ -6332,7 +6337,7 @@ window.LSD_QUESTIONS = [
   {
     "id": "bank-149",
     "bankNum": 149,
-    "chapter": "ch2",
+    "chapter": "bank270",
     "source": "bank270",
     "topic": "Chương II · Kháng chiến chống Pháp (1945–1954) (NH 270)",
     "question": "Chủ tịch Hồ Chí Minh đã nói: “Chiến dịch này là một chiến dịch rất quan trọng, không những về quân sự mà cả về chính trị, không những đối với trong nước mà đối với quốc tế. Vì vậy, toàn quân, toàn dân, toàn Đảng phải tập trung hoàn thành cho kỳ được”. Chiến dịch được Hồ Chí Minh nhắc đến trong câu nói trên là:",
@@ -6349,7 +6354,7 @@ window.LSD_QUESTIONS = [
   {
     "id": "bank-150",
     "bankNum": 150,
-    "chapter": "ch2",
+    "chapter": "bank270",
     "source": "bank270",
     "topic": "Chương II · Kháng chiến chống Pháp (1945–1954) (NH 270)",
     "question": "Phương châm kháng chiến của quân đội Việt Minh trong chiến dịch Điện Biên Phủ là:",
@@ -6366,7 +6371,7 @@ window.LSD_QUESTIONS = [
   {
     "id": "bank-151",
     "bankNum": 151,
-    "chapter": "ch2",
+    "chapter": "bank270",
     "source": "bank270",
     "topic": "Chương II · Kháng chiến chống Pháp (1945–1954) (NH 270)",
     "question": "Trận Điện Biên Phủ (7/1954) thắng lợi đã mang lại ý nghĩa rất lớn không chỉ đối với cách mạng Việt Nam, mà còn cả đối với cách mạng thế giới vì:",
@@ -6383,7 +6388,7 @@ window.LSD_QUESTIONS = [
   {
     "id": "bank-152",
     "bankNum": 152,
-    "chapter": "ch2",
+    "chapter": "bank270",
     "source": "bank270",
     "topic": "Chương II · Kháng chiến chống Pháp (1945–1954) (NH 270)",
     "question": "Một trong những ý nghĩa quan trọng của Hiệp định Giơ-ne-vơ (21/7/1954) đối với cách mạng Việt Nam là:",
@@ -6400,7 +6405,7 @@ window.LSD_QUESTIONS = [
   {
     "id": "bank-153",
     "bankNum": 153,
-    "chapter": "ch2",
+    "chapter": "bank270",
     "source": "bank270",
     "topic": "Chương II · Kháng chiến chống Pháp (1945–1954) (NH 270)",
     "question": "Bản Hiệp định đình chỉ chiến sự ở Việt Nam (Hiệp định Giơ-ne-vơ) đã được các bên đồng ý kí kết vào thời gian nào?",
@@ -6417,7 +6422,7 @@ window.LSD_QUESTIONS = [
   {
     "id": "bank-154",
     "bankNum": 154,
-    "chapter": "ch2",
+    "chapter": "bank270",
     "source": "bank270",
     "topic": "Chương II · Kháng chiến chống Pháp (1945–1954) (NH 270)",
     "question": "Sau ngày Hiệp định Giơ-ne-vơ được ký kết (7/1954), cách mạng miền Bắc có đặc điểm là:",
@@ -6434,7 +6439,7 @@ window.LSD_QUESTIONS = [
   {
     "id": "bank-155",
     "bankNum": 155,
-    "chapter": "ch2",
+    "chapter": "bank270",
     "source": "bank270",
     "topic": "Chương II · Kháng chiến chống Pháp (1945–1954) (NH 270)",
     "question": "Yếu tố nào dưới đây được xem như là kinh nghiệm của Đảng trong lãnh đạo kháng chiến chống Pháp và can thiệp Mỹ giai đoạn 1945 - 1954?",
@@ -6451,7 +6456,7 @@ window.LSD_QUESTIONS = [
   {
     "id": "bank-156",
     "bankNum": 156,
-    "chapter": "ch2",
+    "chapter": "bank270",
     "source": "bank270",
     "topic": "Chương II · Kháng chiến chống Mỹ (1954–1975) (NH 270)",
     "question": "Trong giai đoạn 1954 - 1965, Đảng đã gặp khó khăn gì trong lãnh đạo cách mạng ở hai miền Nam Bắc?",
@@ -6468,7 +6473,7 @@ window.LSD_QUESTIONS = [
   {
     "id": "bank-157",
     "bankNum": 157,
-    "chapter": "ch2",
+    "chapter": "bank270",
     "source": "bank270",
     "topic": "Chương II · Kháng chiến chống Mỹ (1954–1975) (NH 270)",
     "question": "Nguyên nhân nào dưới đây được xem là nguyên nhân gây ra một số sai lầm trong cải cách ruộng đất ở miền Bắc?",
@@ -6485,7 +6490,7 @@ window.LSD_QUESTIONS = [
   {
     "id": "bank-158",
     "bankNum": 158,
-    "chapter": "ch2",
+    "chapter": "bank270",
     "source": "bank270",
     "topic": "Chương II · Kháng chiến chống Mỹ (1954–1975) (NH 270)",
     "question": "Một trong những kết quả nổi bật trong phát triển kinh tế - văn hoá và cải tạo xã hội chủ nghĩa ở miền Bắc trong ba năm (1958 - 1960) là:",
@@ -6502,7 +6507,7 @@ window.LSD_QUESTIONS = [
   {
     "id": "bank-159",
     "bankNum": 159,
-    "chapter": "ch2",
+    "chapter": "bank270",
     "source": "bank270",
     "topic": "Chương II · Kháng chiến chống Mỹ (1954–1975) (NH 270)",
     "question": "Bản dự thảo “Đề cương cách mạng miền Nam” do đồng chí Lê Duẩn soạn thảo vào tháng 8/1956 được xem là một trong những văn kiện quan trọng bởi vì:",
@@ -6519,7 +6524,7 @@ window.LSD_QUESTIONS = [
   {
     "id": "bank-160",
     "bankNum": 160,
-    "chapter": "ch2",
+    "chapter": "bank270",
     "source": "bank270",
     "topic": "Chương II · Kháng chiến chống Mỹ (1954–1975) (NH 270)",
     "question": "Điền cụm từ còn thiếu vào chỗ trống: Hội nghị lần thứ 6 Ban Chấp hành Trung ương Đảng (từ ngày 15 đến 17/7/1954) đã chỉ rõ: “Hiện nay …… là kẻ thù chính của nhân dân thế giới, và nó đang trở thành kẻ thù chính và trực tiếp của nhân dân Đông Dương, cho nên mọi việc của ta đều nhằm chống ……”",
@@ -6536,7 +6541,7 @@ window.LSD_QUESTIONS = [
   {
     "id": "bank-161",
     "bankNum": 161,
-    "chapter": "ch2",
+    "chapter": "bank270",
     "source": "bank270",
     "topic": "Chương II · Kháng chiến chống Mỹ (1954–1975) (NH 270)",
     "question": "Nghị quyết Bộ Chính trị tháng 9/1954 đã đề ra nhiệm vụ cụ thể, trước mắt cho cách mạng miền Nam là:",
@@ -6553,7 +6558,7 @@ window.LSD_QUESTIONS = [
   {
     "id": "bank-162",
     "bankNum": 162,
-    "chapter": "ch2",
+    "chapter": "bank270",
     "source": "bank270",
     "topic": "Chương II · Kháng chiến chống Mỹ (1954–1975) (NH 270)",
     "question": "Tháng 3/1959, chính quyền Ngô Đình Diệm đã:",
@@ -6570,7 +6575,7 @@ window.LSD_QUESTIONS = [
   {
     "id": "bank-163",
     "bankNum": 163,
-    "chapter": "ch2",
+    "chapter": "bank270",
     "source": "bank270",
     "topic": "Chương II · Kháng chiến chống Mỹ (1954–1975) (NH 270)",
     "question": "Ngày 6/5/1959 chính quyền tay sai Ngô Đình Diệm đã ký ban hành Luật 10/59 nhằm mục đích:",
@@ -6587,7 +6592,7 @@ window.LSD_QUESTIONS = [
   {
     "id": "bank-164",
     "bankNum": 164,
-    "chapter": "ch2",
+    "chapter": "bank270",
     "source": "bank270",
     "topic": "Chương II · Kháng chiến chống Mỹ (1954–1975) (NH 270)",
     "question": "Dưới tác động của các chính sách khủng bố của chính quyền tay sai Ngô Đình Diệm, Hội nghị Trung ương lần thứ 15 của Đảng (1/1959) đã ra nghị quyết về cách mạng miền Nam với tinh thần cơ bản là:",
@@ -6604,7 +6609,7 @@ window.LSD_QUESTIONS = [
   {
     "id": "bank-165",
     "bankNum": 165,
-    "chapter": "ch2",
+    "chapter": "bank270",
     "source": "bank270",
     "topic": "Chương II · Kháng chiến chống Mỹ (1954–1975) (NH 270)",
     "question": "Hình thức “Đồng Khởi” của nhân dân miền Nam (1960) lần đầu tiên diễn ra ở tỉnh:",
@@ -6621,7 +6626,7 @@ window.LSD_QUESTIONS = [
   {
     "id": "bank-166",
     "bankNum": 166,
-    "chapter": "ch2",
+    "chapter": "bank270",
     "source": "bank270",
     "topic": "Chương II · Kháng chiến chống Mỹ (1954–1975) (NH 270)",
     "question": "Một trong những thủ đoạn được chính quyền tay sai Ngô Đình Diệm sử dụng để thi hành chính sách thực dân mới của Mỹ ở miền Nam Việt Nam là:",
@@ -6638,7 +6643,7 @@ window.LSD_QUESTIONS = [
   {
     "id": "bank-167",
     "bankNum": 167,
-    "chapter": "ch2",
+    "chapter": "bank270",
     "source": "bank270",
     "topic": "Chương II · Kháng chiến chống Mỹ (1954–1975) (NH 270)",
     "question": "Mặt trận Dân tộc giải phóng miền Nam Việt Nam được thành lập ngày 20/12/1960 có ý nghĩa như là:",
@@ -6655,7 +6660,7 @@ window.LSD_QUESTIONS = [
   {
     "id": "bank-168",
     "bankNum": 168,
-    "chapter": "ch2",
+    "chapter": "bank270",
     "source": "bank270",
     "topic": "Chương II · Kháng chiến chống Mỹ (1954–1975) (NH 270)",
     "question": "Phong trào nào dưới đây đã được phát triển mạnh và nhận được sự ủng hộ của hàng triệu người dân miền Nam trong giai đoạn đầu của cuộc kháng chiến chống Mỹ?",
@@ -6672,7 +6677,7 @@ window.LSD_QUESTIONS = [
   {
     "id": "bank-169",
     "bankNum": 169,
-    "chapter": "ch2",
+    "chapter": "bank270",
     "source": "bank270",
     "topic": "Chương II · Kháng chiến chống Mỹ (1954–1975) (NH 270)",
     "question": "Thắng lợi của phong trào Đồng khởi (1960) có ý nghĩa như thế nào đối với cách mạng miền Nam?",
@@ -6689,7 +6694,7 @@ window.LSD_QUESTIONS = [
   {
     "id": "bank-170",
     "bankNum": 170,
-    "chapter": "ch2",
+    "chapter": "bank270",
     "source": "bank270",
     "topic": "Chương II · Kháng chiến chống Mỹ (1954–1975) (NH 270)",
     "question": "Đại hội đại biểu toàn quốc lần thứ III (9/1960) của Đảng họp ở đâu?",
@@ -6706,7 +6711,7 @@ window.LSD_QUESTIONS = [
   {
     "id": "bank-171",
     "bankNum": 171,
-    "chapter": "ch2",
+    "chapter": "bank270",
     "source": "bank270",
     "topic": "Chương II · Kháng chiến chống Mỹ (1954–1975) (NH 270)",
     "question": "Chủ đề của Đại hội đại biểu toàn quốc lần thứ III của Đảng (9/1960) là:",
@@ -6723,7 +6728,7 @@ window.LSD_QUESTIONS = [
   {
     "id": "bank-172",
     "bankNum": 172,
-    "chapter": "ch2",
+    "chapter": "bank270",
     "source": "bank270",
     "topic": "Chương II · Kháng chiến chống Mỹ (1954–1975) (NH 270)",
     "question": "Đại Hội III của Đảng (9/1960) đã xác định nhiệm vụ của cách mạng Việt Nam trong giai đoạn mới là:",
@@ -6740,7 +6745,7 @@ window.LSD_QUESTIONS = [
   {
     "id": "bank-173",
     "bankNum": 173,
-    "chapter": "ch2",
+    "chapter": "bank270",
     "source": "bank270",
     "topic": "Chương II · Kháng chiến chống Mỹ (1954–1975) (NH 270)",
     "question": "Đặc điểm nào dưới đây được Đại hội III của Đảng (9/1960) xem như là nổi bật nhất trong quá trình xây dựng chủ nghĩa xã hội ở miền Bắc thời kỳ 1961 - 1965?",
@@ -6757,7 +6762,7 @@ window.LSD_QUESTIONS = [
   {
     "id": "bank-174",
     "bankNum": 174,
-    "chapter": "ch2",
+    "chapter": "bank270",
     "source": "bank270",
     "topic": "Chương II · Kháng chiến chống Mỹ (1954–1975) (NH 270)",
     "question": "Thành công to lớn nhất của Đại hội lần thứ III của Đảng (9/1960) là:",
@@ -6774,7 +6779,7 @@ window.LSD_QUESTIONS = [
   {
     "id": "bank-175",
     "bankNum": 175,
-    "chapter": "ch2",
+    "chapter": "bank270",
     "source": "bank270",
     "topic": "Chương II · Kháng chiến chống Mỹ (1954–1975) (NH 270)",
     "question": "Kế hoạch 5 năm lần thứ nhất được Đại hội III của Đảng (9/1960) đề ra cho cách mạng miền Bắc được thực hiện vào thời gian nào?",
@@ -6791,7 +6796,7 @@ window.LSD_QUESTIONS = [
   {
     "id": "bank-176",
     "bankNum": 176,
-    "chapter": "ch2",
+    "chapter": "bank270",
     "source": "bank270",
     "topic": "Chương II · Kháng chiến chống Mỹ (1954–1975) (NH 270)",
     "question": "“Tàu không số” là khái niệm dùng để chỉ:",
@@ -6808,7 +6813,7 @@ window.LSD_QUESTIONS = [
   {
     "id": "bank-177",
     "bankNum": 177,
-    "chapter": "ch2",
+    "chapter": "bank270",
     "source": "bank270",
     "topic": "Chương II · Kháng chiến chống Mỹ (1954–1975) (NH 270)",
     "question": "Chiến lược “Chiến tranh đặc biệt” của đế quốc Mỹ ở miền Nam đã diễn ra trong thời gian nào?",
@@ -6825,7 +6830,7 @@ window.LSD_QUESTIONS = [
   {
     "id": "bank-178",
     "bankNum": 178,
-    "chapter": "ch2",
+    "chapter": "bank270",
     "source": "bank270",
     "topic": "Chương II · Kháng chiến chống Mỹ (1954–1975) (NH 270)",
     "question": "Chiến thuật quân sự “trực thăng vận” và “thiết xa vận” được Mỹ áp dụng trong chiến lược chiến tranh nào ở miền Nam Việt Nam?",
@@ -6842,7 +6847,7 @@ window.LSD_QUESTIONS = [
   {
     "id": "bank-179",
     "bankNum": 179,
-    "chapter": "ch2",
+    "chapter": "bank270",
     "source": "bank270",
     "topic": "Chương II · Kháng chiến chống Mỹ (1954–1975) (NH 270)",
     "question": "Một trong những kết quả miền Bắc đạt được sau 10 năm thực hiện khôi phục, cải tạo và xây dựng chế độ mới (1954 - 1964) là:",
@@ -6859,7 +6864,7 @@ window.LSD_QUESTIONS = [
   {
     "id": "bank-180",
     "bankNum": 180,
-    "chapter": "ch2",
+    "chapter": "bank270",
     "source": "bank270",
     "topic": "Chương II · Kháng chiến chống Mỹ (1954–1975) (NH 270)",
     "question": "Ngày 15/2/1961, các lực lượng vũ trang ở miền Nam được thống nhất với tên gọi mới là:",
@@ -6876,7 +6881,7 @@ window.LSD_QUESTIONS = [
   {
     "id": "bank-181",
     "bankNum": 181,
-    "chapter": "ch2",
+    "chapter": "bank270",
     "source": "bank270",
     "topic": "Chương II · Kháng chiến chống Mỹ (1954–1975) (NH 270)",
     "question": "“Thóc không thiếu một cân, quân không thiếu một người” là khẩu hiệu dùng để chỉ:",
@@ -6893,7 +6898,7 @@ window.LSD_QUESTIONS = [
   {
     "id": "bank-182",
     "bankNum": 182,
-    "chapter": "ch2",
+    "chapter": "bank270",
     "source": "bank270",
     "topic": "Chương II · Kháng chiến chống Mỹ (1954–1975) (NH 270)",
     "question": "Tháng 12/1967, Bộ Chính trị đã ra một nghị quyết lịch sử, chuyển cuộc chiến tranh cách mạng miền Nam sang thời kỳ mới, thời kỳ tiến lên giành thắng lợi quyết định bằng phương pháp:",
@@ -6910,7 +6915,7 @@ window.LSD_QUESTIONS = [
   {
     "id": "bank-183",
     "bankNum": 183,
-    "chapter": "ch2",
+    "chapter": "bank270",
     "source": "bank270",
     "topic": "Chương II · Kháng chiến chống Mỹ (1954–1975) (NH 270)",
     "question": "Cuộc tập kích chiến lược bằng máy bay B52 của Mỹ vào Hà Nội, Hải Phòng và một số tỉnh ở miền Bắc cuối năm 1972 đã diễn ra trong bao nhiêu ngày đêm?",
@@ -6927,7 +6932,7 @@ window.LSD_QUESTIONS = [
   {
     "id": "bank-184",
     "bankNum": 184,
-    "chapter": "ch2",
+    "chapter": "bank270",
     "source": "bank270",
     "topic": "Chương II · Kháng chiến chống Mỹ (1954–1975) (NH 270)",
     "question": "Sau thất bại của chiến lược “Chiến tranh cục bộ”, Mỹ đã dùng chiến lược nào thay thế để tiếp tục cuộc chiến tranh xâm lược thực dân mới của Mỹ ở miền Nam?",
@@ -6944,7 +6949,7 @@ window.LSD_QUESTIONS = [
   {
     "id": "bank-185",
     "bankNum": 185,
-    "chapter": "ch2",
+    "chapter": "bank270",
     "source": "bank270",
     "topic": "Chương II · Kháng chiến chống Mỹ (1954–1975) (NH 270)",
     "question": "Đâu là điểm nổi bật của chiến lược Việt Nam hoá chiến tranh mà Mỹ thực hiện ở miền Nam Việt Nam (1969 - 1973)?",
@@ -6961,7 +6966,7 @@ window.LSD_QUESTIONS = [
   {
     "id": "bank-186",
     "bankNum": 186,
-    "chapter": "ch2",
+    "chapter": "bank270",
     "source": "bank270",
     "topic": "Chương II · Kháng chiến chống Mỹ (1954–1975) (NH 270)",
     "question": "Điền từ thích hợp vào chỗ trống để hoàn thành đoạn thơ chúc tết năm 1969 của Chủ tịch Hồ Chí Minh: “Năm qua thắng lợi vẻ vang Năm nay tiền tuyến chắc càng thắng to Vì độc lập, vì tự do Đánh cho …… cút, đánh cho …… nhào.”",
@@ -6978,7 +6983,7 @@ window.LSD_QUESTIONS = [
   {
     "id": "bank-187",
     "bankNum": 187,
-    "chapter": "ch2",
+    "chapter": "bank270",
     "source": "bank270",
     "topic": "Chương II · Kháng chiến chống Mỹ (1954–1975) (NH 270)",
     "question": "Năm 1971, quân và dân Việt Nam đã phối hợp với quân và dân Lào chủ động đánh bại cuộc hành quân quy mô lớn nào của Mỹ?",
@@ -6995,7 +7000,7 @@ window.LSD_QUESTIONS = [
   {
     "id": "bank-188",
     "bankNum": 188,
-    "chapter": "ch2",
+    "chapter": "bank270",
     "source": "bank270",
     "topic": "Chương II · Kháng chiến chống Mỹ (1954–1975) (NH 270)",
     "question": "Hiệp định về chấm dứt chiến tranh, lập lại hoà bình ở Việt Nam (Hiệp định Pa-ri) đã được kí kết vào thời gian nào?",
@@ -7012,7 +7017,7 @@ window.LSD_QUESTIONS = [
   {
     "id": "bank-189",
     "bankNum": 189,
-    "chapter": "ch2",
+    "chapter": "bank270",
     "source": "bank270",
     "topic": "Chương II · Kháng chiến chống Mỹ (1954–1975) (NH 270)",
     "question": "Cuộc tổng tiến công và nổi dậy mùa Xuân năm 1975 bắt đầu bằng chiến dịch nào?",
@@ -7029,7 +7034,7 @@ window.LSD_QUESTIONS = [
   {
     "id": "bank-190",
     "bankNum": 190,
-    "chapter": "ch2",
+    "chapter": "bank270",
     "source": "bank270",
     "topic": "Chương II · Kháng chiến chống Mỹ (1954–1975) (NH 270)",
     "question": "Cuộc họp của Bộ chính trị ngày 18/3/1975 đã quyết định điều gì?",
@@ -7046,7 +7051,7 @@ window.LSD_QUESTIONS = [
   {
     "id": "bank-191",
     "bankNum": 191,
-    "chapter": "ch2",
+    "chapter": "bank270",
     "source": "bank270",
     "topic": "Chương II · Kháng chiến chống Mỹ (1954–1975) (NH 270)",
     "question": "“Thần tốc, táo bạo, bất ngờ, chắc thắng” là tinh thần và khí thế của ta trong chiến dịch:",
@@ -7063,7 +7068,7 @@ window.LSD_QUESTIONS = [
   {
     "id": "bank-192",
     "bankNum": 192,
-    "chapter": "ch2",
+    "chapter": "bank270",
     "source": "bank270",
     "topic": "Chương II · Kháng chiến chống Mỹ (1954–1975) (NH 270)",
     "question": "Ai là Tổng tư lệnh của cuộc Tổng tiến công và nổi dậy mùa Xuân 1975?",
@@ -7080,7 +7085,7 @@ window.LSD_QUESTIONS = [
   {
     "id": "bank-193",
     "bankNum": 193,
-    "chapter": "ch2",
+    "chapter": "bank270",
     "source": "bank270",
     "topic": "Chương II · Kháng chiến chống Mỹ (1954–1975) (NH 270)",
     "question": "Hiệp định Pa-ri về chấm dứt chiến tranh, lập lại hoà bình ở Việt Nam đã tạo ra bước ngoặt mới trong cuộc kháng chiến chống Mỹ cứu nước của dân tộc Việt Nam vì từ Hiệp định này, quân Mỹ đã phải:",
@@ -7097,7 +7102,7 @@ window.LSD_QUESTIONS = [
   {
     "id": "bank-194",
     "bankNum": 194,
-    "chapter": "ch2",
+    "chapter": "bank270",
     "source": "bank270",
     "topic": "Chương II · Kháng chiến chống Mỹ (1954–1975) (NH 270)",
     "question": "Ngày 2/5/1975, những địa phương cuối cùng ở miền Nam được giải phóng là:",
@@ -7114,7 +7119,7 @@ window.LSD_QUESTIONS = [
   {
     "id": "bank-195",
     "bankNum": 195,
-    "chapter": "ch2",
+    "chapter": "bank270",
     "source": "bank270",
     "topic": "Chương II · Kháng chiến chống Mỹ (1954–1975) (NH 270)",
     "question": "Yếu tố nào được xem là kinh nghiệm quý giá được rút ra từ sự lãnh đạo của Đảng trong cuộc kháng chiến chống Mỹ cứu nước giai đoạn 1954 - 1975?",
@@ -7131,7 +7136,7 @@ window.LSD_QUESTIONS = [
   {
     "id": "bank-196",
     "bankNum": 196,
-    "chapter": "ch2",
+    "chapter": "bank270",
     "source": "bank270",
     "topic": "Chương II · Kháng chiến chống Mỹ (1954–1975) (NH 270)",
     "question": "Ý nghĩa to lớn nhất về sự thắng lợi của cuộc kháng chiến chống Mỹ cứu nước (1954 - 1975) đối với cách mạng Việt Nam là:",
@@ -7148,7 +7153,7 @@ window.LSD_QUESTIONS = [
   {
     "id": "bank-197",
     "bankNum": 197,
-    "chapter": "ch2",
+    "chapter": "bank270",
     "source": "bank270",
     "topic": "Chương II · Kháng chiến chống Mỹ (1954–1975) (NH 270)",
     "question": "Nguyên nhân mang tính quyết định tới sự thắng lợi của cuộc kháng chiến chống Mỹ cứu nước của nhân dân ta (1954 - 1975) là:",
@@ -7165,7 +7170,7 @@ window.LSD_QUESTIONS = [
   {
     "id": "bank-198",
     "bankNum": 198,
-    "chapter": "ch2",
+    "chapter": "bank270",
     "source": "bank270",
     "topic": "Chương II · Kháng chiến chống Mỹ (1954–1975) (NH 270)",
     "question": "Điền cụm từ còn thiếu vào chỗ trống: “Năm tháng sẽ trôi qua nhưng thắng lợi của nhân dân ta trong sự nghiệp kháng chiến chống Mỹ cứu nước mãi mãi được ghi vào lịch sử dân tộc ta như một trong những trang chói lọi nhất, một biểu tượng sáng ngời về sự toàn thắng của …… và trí tuệ con người và đi vào lịch sử thế giới như một chiến công vĩ đại của thế kỉ XX, một sự kiện có tầm quan trọng quốc tế to lớn và có tính thời đại sâu sắc.” (Trích Bài diễn văn tại lễ khai mạc Đại hội IV của Đảng)",
@@ -7182,7 +7187,7 @@ window.LSD_QUESTIONS = [
   {
     "id": "bank-199",
     "bankNum": 199,
-    "chapter": "ch3",
+    "chapter": "bank270",
     "source": "bank270",
     "topic": "Chương III · Quá độ & Bảo vệ Tổ quốc (1975–1986) (NH 270)",
     "question": "Hoàn cảnh lịch sử nổi bật của đất nước ta sau năm 1975 là:",
@@ -7199,7 +7204,7 @@ window.LSD_QUESTIONS = [
   {
     "id": "bank-200",
     "bankNum": 200,
-    "chapter": "ch3",
+    "chapter": "bank270",
     "source": "bank270",
     "topic": "Chương III · Quá độ & Bảo vệ Tổ quốc (1975–1986) (NH 270)",
     "question": "Một trong những hoạt động cấp bách của cách mạng Việt Nam phải được xúc tiến ngay sau cuộc kháng chiến chống Mỹ kết thúc thắng lợi là:",
@@ -7216,7 +7221,7 @@ window.LSD_QUESTIONS = [
   {
     "id": "bank-201",
     "bankNum": 201,
-    "chapter": "ch3",
+    "chapter": "bank270",
     "source": "bank270",
     "topic": "Chương III · Quá độ & Bảo vệ Tổ quốc (1975–1986) (NH 270)",
     "question": "Để hoàn thành chủ trương thống nhất đất nước về mặt nhà nước, cách mạng miền Nam phải:",
@@ -7233,7 +7238,7 @@ window.LSD_QUESTIONS = [
   {
     "id": "bank-202",
     "bankNum": 202,
-    "chapter": "ch3",
+    "chapter": "bank270",
     "source": "bank270",
     "topic": "Chương III · Quá độ & Bảo vệ Tổ quốc (1975–1986) (NH 270)",
     "question": "Thành phố Sài Gòn được đổi tên là Thành phố Hồ Chí Minh vào năm nào?",
@@ -7250,7 +7255,7 @@ window.LSD_QUESTIONS = [
   {
     "id": "bank-203",
     "bankNum": 203,
-    "chapter": "ch3",
+    "chapter": "bank270",
     "source": "bank270",
     "topic": "Chương III · Quá độ & Bảo vệ Tổ quốc (1975–1986) (NH 270)",
     "question": "Vì sao việc thống nhất đất nước về mặt nhà nước lại cần phải được xúc tiến một cách khẩn trương, càng sớm càng tốt?",
@@ -7267,7 +7272,7 @@ window.LSD_QUESTIONS = [
   {
     "id": "bank-204",
     "bankNum": 204,
-    "chapter": "ch3",
+    "chapter": "bank270",
     "source": "bank270",
     "topic": "Chương III · Quá độ & Bảo vệ Tổ quốc (1975–1986) (NH 270)",
     "question": "Quốc hội đã quyết định đặt tên nước ta là nước Cộng hoà xã hội chủ nghĩa Việt Nam vào năm:",
@@ -7284,7 +7289,7 @@ window.LSD_QUESTIONS = [
   {
     "id": "bank-205",
     "bankNum": 205,
-    "chapter": "ch3",
+    "chapter": "bank270",
     "source": "bank270",
     "topic": "Chương III · Quá độ & Bảo vệ Tổ quốc (1975–1986) (NH 270)",
     "question": "Ai là tác giả của bài hát “Tiến quân ca”?",
@@ -7301,7 +7306,7 @@ window.LSD_QUESTIONS = [
   {
     "id": "bank-206",
     "bankNum": 206,
-    "chapter": "ch3",
+    "chapter": "bank270",
     "source": "bank270",
     "topic": "Chương III · Quá độ & Bảo vệ Tổ quốc (1975–1986) (NH 270)",
     "question": "Đại hội IV của Đảng (12/1976) đã nêu ra đặc điểm nổi bật của cách mạng Việt Nam trong giai đoạn mới là:",
@@ -7318,7 +7323,7 @@ window.LSD_QUESTIONS = [
   {
     "id": "bank-207",
     "bankNum": 207,
-    "chapter": "ch3",
+    "chapter": "bank270",
     "source": "bank270",
     "topic": "Chương III · Quá độ & Bảo vệ Tổ quốc (1975–1986) (NH 270)",
     "question": "Điền từ thích hợp vào chỗ trống: Đại hội IV của Đảng đã xác định đường lối chung của cách mạng xã hội chủ nghĩa trong giai đoạn mới là: “Nắm vững ……, phát huy quyền làm chủ của nhân dân và tiến hành đồng thời ba cuộc cách mạng: cách mạng về quan hệ sản xuất, cách mạng khoa học - kỹ thuật và cách mạng tư tưởng, văn hoá.”",
@@ -7335,7 +7340,7 @@ window.LSD_QUESTIONS = [
   {
     "id": "bank-208",
     "bankNum": 208,
-    "chapter": "ch3",
+    "chapter": "bank270",
     "source": "bank270",
     "topic": "Chương III · Quá độ & Bảo vệ Tổ quốc (1975–1986) (NH 270)",
     "question": "Vào thập niên 70 của thế kỉ XX, Việt Nam buộc phải tiến hành cuộc chiến tranh bảo vệ biên giới phía Tây Nam để chống lại:",
@@ -7352,7 +7357,7 @@ window.LSD_QUESTIONS = [
   {
     "id": "bank-209",
     "bankNum": 209,
-    "chapter": "ch3",
+    "chapter": "bank270",
     "source": "bank270",
     "topic": "Chương III · Quá độ & Bảo vệ Tổ quốc (1975–1986) (NH 270)",
     "question": "Đại hội V của Đảng được tổ chức ở Hà Nội vào năm nào?",
@@ -7369,7 +7374,7 @@ window.LSD_QUESTIONS = [
   {
     "id": "bank-210",
     "bankNum": 210,
-    "chapter": "ch3",
+    "chapter": "bank270",
     "source": "bank270",
     "topic": "Chương III · Quá độ & Bảo vệ Tổ quốc (1975–1986) (NH 270)",
     "question": "Điền từ thích hợp vào chỗ trống: Đại hội V của Đảng (1982) đã xác định nội dung, bước đi, cách làm thực hiện công nghiệp hoá xã hội chủ nghĩa trong chặng đường đầu tiên là: “Tập trung phát triển mạnh ……, coi …… là mặt trận hàng đầu, đưa …… một bước lên sản xuất lớn xã hội chủ nghĩa, ra sức đẩy mạnh phát triển hàng tiêu dùng và hàng xuất khẩu.”",
@@ -7386,7 +7391,7 @@ window.LSD_QUESTIONS = [
   {
     "id": "bank-211",
     "bankNum": 211,
-    "chapter": "ch3",
+    "chapter": "bank270",
     "source": "bank270",
     "topic": "Chương III · Quá độ & Bảo vệ Tổ quốc (1975–1986) (NH 270)",
     "question": "Hội nghị Trung ương 8 (6/1985) được coi là bước đột phá thứ hai trong quá trình tìm tòi, đổi mới kinh tế của Đảng vì tại Hội nghị này, Trung ương đã quyết định:",
@@ -7403,7 +7408,7 @@ window.LSD_QUESTIONS = [
   {
     "id": "bank-212",
     "bankNum": 212,
-    "chapter": "ch3",
+    "chapter": "bank270",
     "source": "bank270",
     "topic": "Chương III · Quá độ & Bảo vệ Tổ quốc (1975–1986) (NH 270)",
     "question": "Đại hội V của Đảng (3/1982) đã xác định cách mạng Việt Nam có hai nhiệm vụ chiến lược là:",
@@ -7420,7 +7425,7 @@ window.LSD_QUESTIONS = [
   {
     "id": "bank-213",
     "bankNum": 213,
-    "chapter": "ch3",
+    "chapter": "bank270",
     "source": "bank270",
     "topic": "Chương III · Quá độ & Bảo vệ Tổ quốc (1975–1986) (NH 270)",
     "question": "Hội nghị Bộ Chính trị khoá V (8/1986) đã nhận định đặc trưng của thời kỳ quá độ lên chủ nghĩa xã hội ở nước ta là:",
@@ -7437,7 +7442,7 @@ window.LSD_QUESTIONS = [
   {
     "id": "bank-214",
     "bankNum": 214,
-    "chapter": "ch3",
+    "chapter": "bank270",
     "source": "bank270",
     "topic": "Chương III · Quá độ & Bảo vệ Tổ quốc (1975–1986) (NH 270)",
     "question": "Tổng kết thời kỳ 10 năm (1976 - 1986), cách mạng Việt Nam đã đạt được một số thành tựu nổi bật. Một trong số đó là:",
@@ -7454,7 +7459,7 @@ window.LSD_QUESTIONS = [
   {
     "id": "bank-215",
     "bankNum": 215,
-    "chapter": "ch3",
+    "chapter": "bank270",
     "source": "bank270",
     "topic": "Chương III · Công cuộc Đổi mới (1986–nay) (NH 270)",
     "question": "Đại hội VI của Đảng (12/1986) diễn ra trong bối cảnh lịch sử nào?",
@@ -7471,7 +7476,7 @@ window.LSD_QUESTIONS = [
   {
     "id": "bank-216",
     "bankNum": 216,
-    "chapter": "ch3",
+    "chapter": "bank270",
     "source": "bank270",
     "topic": "Chương III · Công cuộc Đổi mới (1986–nay) (NH 270)",
     "question": "Điền từ thích hợp vào chỗ trống: Đại hội VI của Đảng đã nhìn thẳng vào ……, đánh giá đúng ..…, nói rõ ….., đánh giá thành tựu, nghiêm túc kiểm điểm, chỉ rõ những sai lầm, khuyết điểm của Đảng trong thời kì 1975 - 1986",
@@ -7488,7 +7493,7 @@ window.LSD_QUESTIONS = [
   {
     "id": "bank-217",
     "bankNum": 217,
-    "chapter": "ch3",
+    "chapter": "bank270",
     "source": "bank270",
     "topic": "Chương III · Công cuộc Đổi mới (1986–nay) (NH 270)",
     "question": "Đại hội VI của Đảng (12/1986) đã nghiêm túc nhìn nhận những hạn chế, sai lầm và khuyết điểm của thời kì 1975 - 1986 là do:",
@@ -7505,7 +7510,7 @@ window.LSD_QUESTIONS = [
   {
     "id": "bank-218",
     "bankNum": 218,
-    "chapter": "ch3",
+    "chapter": "bank270",
     "source": "bank270",
     "topic": "Chương III · Công cuộc Đổi mới (1986–nay) (NH 270)",
     "question": "Ba chương trình kinh tế lớn được Đại hội VI (12/1986) đề ra bao gồm:",
@@ -7522,7 +7527,7 @@ window.LSD_QUESTIONS = [
   {
     "id": "bank-219",
     "bankNum": 219,
-    "chapter": "ch3",
+    "chapter": "bank270",
     "source": "bank270",
     "topic": "Chương III · Công cuộc Đổi mới (1986–nay) (NH 270)",
     "question": "Đại hội VI của Đảng (12/1986) đã xác định cần phải tăng cường tình hữu nghị và hợp tác toàn diện với:",
@@ -7539,7 +7544,7 @@ window.LSD_QUESTIONS = [
   {
     "id": "bank-220",
     "bankNum": 220,
-    "chapter": "ch3",
+    "chapter": "bank270",
     "source": "bank270",
     "topic": "Chương III · Công cuộc Đổi mới (1986–nay) (NH 270)",
     "question": "Đại hội VI của Đảng (1986) đã rút ra bài học quý báu, đó là trong toàn bộ hoạt động của mình, Đảng phải quán triệt tư tưởng:",
@@ -7556,7 +7561,7 @@ window.LSD_QUESTIONS = [
   {
     "id": "bank-221",
     "bankNum": 221,
-    "chapter": "ch3",
+    "chapter": "bank270",
     "source": "bank270",
     "topic": "Chương III · Công cuộc Đổi mới (1986–nay) (NH 270)",
     "question": "Ưu điểm nổi bật của Nghị quyết 10 (về khoán sản phẩm cuối cùng đến nhóm hộ và hộ xã viên) đã được Bộ Chính trị (4/1988) thông qua là:",
@@ -7573,7 +7578,7 @@ window.LSD_QUESTIONS = [
   {
     "id": "bank-222",
     "bankNum": 222,
-    "chapter": "ch3",
+    "chapter": "bank270",
     "source": "bank270",
     "topic": "Chương III · Công cuộc Đổi mới (1986–nay) (NH 270)",
     "question": "Việt Nam đã bình thường hoá quan hệ với Mỹ vào năm nào?",
@@ -7590,7 +7595,7 @@ window.LSD_QUESTIONS = [
   {
     "id": "bank-223",
     "bankNum": 223,
-    "chapter": "ch3",
+    "chapter": "bank270",
     "source": "bank270",
     "topic": "Chương III · Công cuộc Đổi mới (1986–nay) (NH 270)",
     "question": "Điền từ còn thiếu vào chỗ trống: “Trong hệ thống chính trị, …… là một bộ phận và là tổ chức lãnh đạo hệ thống đó, lấy Chủ nghĩa Mác - Lênin và Tư tưởng Hồ Chí Minh làm nền tảng tư tưởng, kim chỉ nam cho hành động, lấy …… làm nguyên tắc tổ chức cơ bản.”",
@@ -7607,7 +7612,7 @@ window.LSD_QUESTIONS = [
   {
     "id": "bank-224",
     "bankNum": 224,
-    "chapter": "ch3",
+    "chapter": "bank270",
     "source": "bank270",
     "topic": "Chương III · Công cuộc Đổi mới (1986–nay) (NH 270)",
     "question": "Về phương diện kinh tế, thời kỳ quá độ từ chủ nghĩa tư bản lên chủ nghĩa xã hội ở Việt Nam có đặc điểm gì?",
@@ -7624,7 +7629,7 @@ window.LSD_QUESTIONS = [
   {
     "id": "bank-225",
     "bankNum": 225,
-    "chapter": "ch3",
+    "chapter": "bank270",
     "source": "bank270",
     "topic": "Chương III · Công cuộc Đổi mới (1986–nay) (NH 270)",
     "question": "Tại hội nghị Trung ương 6 (3/1989) Đảng xác định yếu tố nào là nền tảng tư tưởng của Đảng, chỉ đạo toàn bộ sự nghiệp cách mạng của nhân dân ta?",
@@ -7641,7 +7646,7 @@ window.LSD_QUESTIONS = [
   {
     "id": "bank-226",
     "bankNum": 226,
-    "chapter": "ch3",
+    "chapter": "bank270",
     "source": "bank270",
     "topic": "Chương III · Công cuộc Đổi mới (1986–nay) (NH 270)",
     "question": "Điền từ còn thiếu vào chỗ trống: Nghị quyết Đại hội VII của Đảng đã đưa ra quan điểm coi …… là nhân tố quyết định, là động lực to lớn, là chủ thể sáng tạo mọi nguồn của cải, vật chất là tinh thần của xã hội, là mục tiêu phấn đấu cao nhất của Đảng",
@@ -7658,7 +7663,7 @@ window.LSD_QUESTIONS = [
   {
     "id": "bank-227",
     "bankNum": 227,
-    "chapter": "ch3",
+    "chapter": "bank270",
     "source": "bank270",
     "topic": "Chương III · Công cuộc Đổi mới (1986–nay) (NH 270)",
     "question": "Lần đầu tiên Đảng tổ chức Hội nghị đột xuất giữa nhiệm kì (1/1994) để chỉ ra những nguy cơ to lớn mà cách mạng Việt Nam đang phải đối mặt. Đó là:",
@@ -7675,7 +7680,7 @@ window.LSD_QUESTIONS = [
   {
     "id": "bank-228",
     "bankNum": 228,
-    "chapter": "ch3",
+    "chapter": "bank270",
     "source": "bank270",
     "topic": "Chương III · Công cuộc Đổi mới (1986–nay) (NH 270)",
     "question": "Báo cáo chính trị của ban Chấp hành Trung ương tại Đại hội VIII (1996) đã bổ sung đặc trưng tổng quát về mục tiêu xây dựng chủ nghĩa xã hội ở Việt Nam là:",
@@ -7692,7 +7697,7 @@ window.LSD_QUESTIONS = [
   {
     "id": "bank-229",
     "bankNum": 229,
-    "chapter": "ch3",
+    "chapter": "bank270",
     "source": "bank270",
     "topic": "Chương III · Công cuộc Đổi mới (1986–nay) (NH 270)",
     "question": "Quan điểm về công nghiệp hoá trong thời kỳ mới được Đại hội VIII thông qua đã xác định công nghiệp hoá, hiện đại hoá là sự nghiệp của toàn dân, của mọi thành phần kinh tế, trong đó thành phần kinh tế giữ vai trò chủ đạo là:",
@@ -7709,7 +7714,7 @@ window.LSD_QUESTIONS = [
   {
     "id": "bank-230",
     "bankNum": 230,
-    "chapter": "ch3",
+    "chapter": "bank270",
     "source": "bank270",
     "topic": "Chương III · Công cuộc Đổi mới (1986–nay) (NH 270)",
     "question": "Hội nghị Trung ương 2 khoá VIII (12/1996) đã ban hành hai nghị quyết quan trọng, nhấn mạnh coi những yếu tố nào dưới đây là quốc sách hàng đầu, là nhân tố quyết định tăng trưởng kinh tế và phát triển xã hội?",
@@ -7726,7 +7731,7 @@ window.LSD_QUESTIONS = [
   {
     "id": "bank-231",
     "bankNum": 231,
-    "chapter": "ch3",
+    "chapter": "bank270",
     "source": "bank270",
     "topic": "Chương III · Công cuộc Đổi mới (1986–nay) (NH 270)",
     "question": "Đại hội IX của Đảng đã đề ra Chiến lược phát triển kinh tế - xã hội 10 năm tiếp theo (2001 - 2010) với mục tiêu tổng quát là:",
@@ -7743,7 +7748,7 @@ window.LSD_QUESTIONS = [
   {
     "id": "bank-232",
     "bankNum": 232,
-    "chapter": "ch3",
+    "chapter": "bank270",
     "source": "bank270",
     "topic": "Chương III · Công cuộc Đổi mới (1986–nay) (NH 270)",
     "question": "Hội nghị Trung ương 5 (3/2002) đã thảo luận và thống nhất nhận thức coi yếu tố nào dưới đây là bộ phận cấu thành quan trọng của nền kinh tế quốc dân?",
@@ -7760,7 +7765,7 @@ window.LSD_QUESTIONS = [
   {
     "id": "bank-233",
     "bankNum": 233,
-    "chapter": "ch3",
+    "chapter": "bank270",
     "source": "bank270",
     "topic": "Chương III · Công cuộc Đổi mới (1986–nay) (NH 270)",
     "question": "Chủ đề của Đại hội X của Đảng (2006) là: “Nâng cao năng lực lãnh đạo và sức chiến đấu của Đảng, phát huy sức mạnh toàn dân tộc, đẩy mạnh toàn diện công cuộc đổi mới, sớm đưa nước ta .……” . Từ còn thiếu trong chỗ trống là:",
@@ -7777,7 +7782,7 @@ window.LSD_QUESTIONS = [
   {
     "id": "bank-234",
     "bankNum": 234,
-    "chapter": "ch3",
+    "chapter": "bank270",
     "source": "bank270",
     "topic": "Chương III · Công cuộc Đổi mới (1986–nay) (NH 270)",
     "question": "Tại Đại hội X, Đảng đã lần đầu tiên đặt chú trọng đến nhiệm vụ:",
@@ -7794,7 +7799,7 @@ window.LSD_QUESTIONS = [
   {
     "id": "bank-235",
     "bankNum": 235,
-    "chapter": "ch3",
+    "chapter": "bank270",
     "source": "bank270",
     "topic": "Chương III · Công cuộc Đổi mới (1986–nay) (NH 270)",
     "question": "Hội nghị Trung ương 7 (3/2003) đã thống nhất nhận thức coi yếu tố nào dưới đây là tài nguyên quốc gia vô cùng quý giá, là tư liệu sản xuất đặc biệt, là nguồn nội lực và nguồn vốn to lớn của đất nước?",
@@ -7811,7 +7816,7 @@ window.LSD_QUESTIONS = [
   {
     "id": "bank-236",
     "bankNum": 236,
-    "chapter": "ch3",
+    "chapter": "bank270",
     "source": "bank270",
     "topic": "Chương III · Công cuộc Đổi mới (1986–nay) (NH 270)",
     "question": "Quan điểm của Đảng và Nhà nước ta trong vấn đề tôn giáo là:",
@@ -7828,7 +7833,7 @@ window.LSD_QUESTIONS = [
   {
     "id": "bank-237",
     "bankNum": 237,
-    "chapter": "ch3",
+    "chapter": "bank270",
     "source": "bank270",
     "topic": "Chương III · Công cuộc Đổi mới (1986–nay) (NH 270)",
     "question": "Quan điểm mới nổi bật Đại hội X trong vấn đề Đảng viên là:",
@@ -7845,7 +7850,7 @@ window.LSD_QUESTIONS = [
   {
     "id": "bank-238",
     "bankNum": 238,
-    "chapter": "ch3",
+    "chapter": "bank270",
     "source": "bank270",
     "topic": "Chương III · Công cuộc Đổi mới (1986–nay) (NH 270)",
     "question": "Theo số liệu từ Ngân hàng Thế giới, Việt Nam đã ra khỏi tình trạng nước nghèo vào năm nào?",
@@ -7862,7 +7867,7 @@ window.LSD_QUESTIONS = [
   {
     "id": "bank-239",
     "bankNum": 239,
-    "chapter": "ch3",
+    "chapter": "bank270",
     "source": "bank270",
     "topic": "Chương III · Công cuộc Đổi mới (1986–nay) (NH 270)",
     "question": "Hội nghị Trung ương 8 của Đảng (1995) đã đề ra các biện pháp tăng cường pháp chế xã hội chủ nghĩa, theo đó Nhà nước sẽ quản lý xã hội bằng:",
@@ -7879,7 +7884,7 @@ window.LSD_QUESTIONS = [
   {
     "id": "bank-240",
     "bankNum": 240,
-    "chapter": "ch3",
+    "chapter": "bank270",
     "source": "bank270",
     "topic": "Chương III · Công cuộc Đổi mới (1986–nay) (NH 270)",
     "question": "Theo Nghị quyết Trung ương 4 khoá X (4 /2007), Chính phủ Việt Nam có bao nhiêu bộ và cơ quan ngang bộ?",
@@ -7896,7 +7901,7 @@ window.LSD_QUESTIONS = [
   {
     "id": "bank-241",
     "bankNum": 241,
-    "chapter": "ch3",
+    "chapter": "bank270",
     "source": "bank270",
     "topic": "Chương III · Công cuộc Đổi mới (1986–nay) (NH 270)",
     "question": "Lực lượng nào trong xã hội được Đảng ta xem như là rường cột của nước nhà và là một trong những nhân tố quyết định sự thành bại của sự nghiệp công nghiệp hoá, hiện đại hoá đất nước?",
@@ -7913,7 +7918,7 @@ window.LSD_QUESTIONS = [
   {
     "id": "bank-242",
     "bankNum": 242,
-    "chapter": "ch3",
+    "chapter": "bank270",
     "source": "bank270",
     "topic": "Chương III · Công cuộc Đổi mới (1986–nay) (NH 270)",
     "question": "Việt Nam chính thức trở thành thành viên thứ 150 của Tổ chức thương mại thế giới (WTO) vào năm nào?",
@@ -7930,7 +7935,7 @@ window.LSD_QUESTIONS = [
   {
     "id": "bank-243",
     "bankNum": 243,
-    "chapter": "ch3",
+    "chapter": "bank270",
     "source": "bank270",
     "topic": "Chương III · Công cuộc Đổi mới (1986–nay) (NH 270)",
     "question": "Đến năm 2010, Việt Nam có quan hệ thương mại đầu tư với bao nhiêu quốc gia và vùng lãnh thổ?",
@@ -7947,7 +7952,7 @@ window.LSD_QUESTIONS = [
   {
     "id": "bank-244",
     "bankNum": 244,
-    "chapter": "ch3",
+    "chapter": "bank270",
     "source": "bank270",
     "topic": "Chương III · Công cuộc Đổi mới (1986–nay) (NH 270)",
     "question": "Trong giai đoạn 2006 - 2010, quốc gia nào là đối tác thương mại lớn nhất của Việt Nam?",
@@ -7964,7 +7969,7 @@ window.LSD_QUESTIONS = [
   {
     "id": "bank-245",
     "bankNum": 245,
-    "chapter": "ch3",
+    "chapter": "bank270",
     "source": "bank270",
     "topic": "Chương III · Công cuộc Đổi mới (1986–nay) (NH 270)",
     "question": "“Hiệp ước về biên giới trên đất liền Việt Nam - Trung Quốc” được ký kết vào năm nào?",
@@ -7981,7 +7986,7 @@ window.LSD_QUESTIONS = [
   {
     "id": "bank-246",
     "bankNum": 246,
-    "chapter": "ch3",
+    "chapter": "bank270",
     "source": "bank270",
     "topic": "Chương III · Công cuộc Đổi mới (1986–nay) (NH 270)",
     "question": "Điền từ thích hợp vào chỗ trống: “Trong công tác tư tưởng, lý luận, ……. là lĩnh vực trọng yếu để xây dựng, bồi đắp nền tảng chính trị của chế độ, là tiếng nói của Đảng, Nhà nước, của các tổ chức chính trị - xã hội và là diễn đàn của nhân dân, đặt dưới sự lãnh đạo trực tiếp của Đảng, sự quản lý của Nhà nước và hoạt động trong khuôn khổ của pháp luật.”",
@@ -7998,7 +8003,7 @@ window.LSD_QUESTIONS = [
   {
     "id": "bank-247",
     "bankNum": 247,
-    "chapter": "ch3",
+    "chapter": "bank270",
     "source": "bank270",
     "topic": "Chương III · Công cuộc Đổi mới (1986–nay) (NH 270)",
     "question": "Nghị quyết “Về đổi mới căn bản, toàn diện giáo dục đào tạo” đã được thông qua vào năm nào?",
@@ -8015,7 +8020,7 @@ window.LSD_QUESTIONS = [
   {
     "id": "bank-248",
     "bankNum": 248,
-    "chapter": "ch3",
+    "chapter": "bank270",
     "source": "bank270",
     "topic": "Chương III · Công cuộc Đổi mới (1986–nay) (NH 270)",
     "question": "Trong Cương lĩnh 2011, Đảng đã xác định yếu tố nào dưới đây nếu không kịp thời ngăn chặn sẽ dẫn đến những tổn thất khôn lường đối với vận mệnh của đất nước, của chế độ xã hội chủ nghĩa và của Đảng?",
@@ -8032,7 +8037,7 @@ window.LSD_QUESTIONS = [
   {
     "id": "bank-249",
     "bankNum": 249,
-    "chapter": "ch3",
+    "chapter": "bank270",
     "source": "bank270",
     "topic": "Chương III · Công cuộc Đổi mới (1986–nay) (NH 270)",
     "question": "Điền từ còn thiếu vào chỗ trống: Chủ đề của Đại hội XII của Đảng (2016) là: “Tăng cường xây dựng Đảng trong sạch, vững mạnh; phát huy sức mạnh toàn dân tộc, dân chủ xã hội chủ nghĩa, đẩy mạnh toàn diện, đồng bộ công cuộc đổi mới; bảo vệ vững chắc Tổ quốc, giữ vững môi trường hoà bình, ổn định; phấn đấu sớm đưa nước ta cơ bản trở thành: …….”",
@@ -8049,7 +8054,7 @@ window.LSD_QUESTIONS = [
   {
     "id": "bank-250",
     "bankNum": 250,
-    "chapter": "ch3",
+    "chapter": "bank270",
     "source": "bank270",
     "topic": "Chương III · Công cuộc Đổi mới (1986–nay) (NH 270)",
     "question": "Điền từ thích hợp vào chỗ trống: “…… là tổ chức liên minh chính trị, tổ chức xã hội và các cá nhân tiêu biểu trong các giai cấp, tầng lớp xã hội, các dân tộc, các tôn giáo và người Việt Nam định cư ở nước ngoài, là một bộ phận của hệ thống chính trị, là cơ sở chính trị của chính quyền nhân dân.”",
@@ -8066,7 +8071,7 @@ window.LSD_QUESTIONS = [
   {
     "id": "bank-251",
     "bankNum": 251,
-    "chapter": "ch3",
+    "chapter": "bank270",
     "source": "bank270",
     "topic": "Chương III · Công cuộc Đổi mới (1986–nay) (NH 270)",
     "question": "Trong năm 2012, ASEAN và Trung Quốc đã xây dựng Tuyên bố chung về điều gì?",
@@ -8083,7 +8088,7 @@ window.LSD_QUESTIONS = [
   {
     "id": "bank-252",
     "bankNum": 252,
-    "chapter": "ch3",
+    "chapter": "bank270",
     "source": "bank270",
     "topic": "Chương III · Công cuộc Đổi mới (1986–nay) (NH 270)",
     "question": "Trong Hội nghị nhìn lại mười năm thực hiện Chiến lược phát triển kinh tế - xã hội 2001 - 2010, Đảng đã rút ra bài học kinh nghiệm sâu sắc. Đó là:",
@@ -8100,7 +8105,7 @@ window.LSD_QUESTIONS = [
   {
     "id": "bank-253",
     "bankNum": 253,
-    "chapter": "ch3",
+    "chapter": "bank270",
     "source": "bank270",
     "topic": "Chương III · Công cuộc Đổi mới (1986–nay) (NH 270)",
     "question": "Theo số liệu từ Tổng cục Thống kê, GDP bình quân đầu người năm 2010 của Việt Nam đạt:",
@@ -8117,7 +8122,7 @@ window.LSD_QUESTIONS = [
   {
     "id": "bank-254",
     "bankNum": 254,
-    "chapter": "ch3",
+    "chapter": "bank270",
     "source": "bank270",
     "topic": "Chương III · Công cuộc Đổi mới (1986–nay) (NH 270)",
     "question": "Quan điểm chủ đạo của Hội nghị Trung ương 9 khoá XI đã coi văn hoá phải được đặt ngang hàng với:",
@@ -8134,7 +8139,7 @@ window.LSD_QUESTIONS = [
   {
     "id": "bank-255",
     "bankNum": 255,
-    "chapter": "ch3",
+    "chapter": "bank270",
     "source": "bank270",
     "topic": "Chương III · Công cuộc Đổi mới (1986–nay) (NH 270)",
     "question": "Trong xây dựng văn hoá, trọng tâm là:",
@@ -8151,7 +8156,7 @@ window.LSD_QUESTIONS = [
   {
     "id": "bank-256",
     "bankNum": 256,
-    "chapter": "ch3",
+    "chapter": "bank270",
     "source": "bank270",
     "topic": "Chương III · Công cuộc Đổi mới (1986–nay) (NH 270)",
     "question": "Đâu là mục tiêu Thiên niên kỷ mà Việt Nam đã hoàn thành trước năm 2015?",
@@ -8168,7 +8173,7 @@ window.LSD_QUESTIONS = [
   {
     "id": "bank-257",
     "bankNum": 257,
-    "chapter": "ch3",
+    "chapter": "bank270",
     "source": "bank270",
     "topic": "Chương III · Công cuộc Đổi mới (1986–nay) (NH 270)",
     "question": "Quan điểm chỉ đạo của Đảng trong Nghị quyết Trung ương 4 khoá X đã chỉ rõ yếu tố nào dưới đây là bộ phận cấu thành chủ quyền thiêng liêng của Tổ quốc, là không gian sinh tồn, cửa ngõ giao lưu quốc tế?",
@@ -8185,7 +8190,7 @@ window.LSD_QUESTIONS = [
   {
     "id": "bank-258",
     "bankNum": 258,
-    "chapter": "ch3",
+    "chapter": "bank270",
     "source": "bank270",
     "topic": "Chương III · Công cuộc Đổi mới (1986–nay) (NH 270)",
     "question": "Đâu là vấn đề được hội nghị Trung ương 4 khoá XI (1/2012) coi là nhiệm vụ cơ bản, lâu dài, phải thực hiện thường xuyên, có hiệu quả?",
@@ -8202,7 +8207,7 @@ window.LSD_QUESTIONS = [
   {
     "id": "bank-259",
     "bankNum": 259,
-    "chapter": "ch3",
+    "chapter": "bank270",
     "source": "bank270",
     "topic": "Chương III · Công cuộc Đổi mới (1986–nay) (NH 270)",
     "question": "Tổ chức nào dưới đây là cơ quan thường trực của Ban Chỉ đạo Trung ương về phòng, chống tham nhũng?",
@@ -8219,7 +8224,7 @@ window.LSD_QUESTIONS = [
   {
     "id": "bank-260",
     "bankNum": 260,
-    "chapter": "ch3",
+    "chapter": "bank270",
     "source": "bank270",
     "topic": "Chương III · Công cuộc Đổi mới (1986–nay) (NH 270)",
     "question": "Một trong những thành tựu quan trọng nhất mà Đảng và nước ta đã đạt được trong hơn 30 năm tiến hành công cuộc đổi mới là:",
@@ -8236,7 +8241,7 @@ window.LSD_QUESTIONS = [
   {
     "id": "bank-261",
     "bankNum": 261,
-    "chapter": "ch3",
+    "chapter": "bank270",
     "source": "bank270",
     "topic": "Chương III · Công cuộc Đổi mới (1986–nay) (NH 270)",
     "question": "Thành tựu nào dưới đây của Việt Nam trong những năm vừa qua đã được Liên Hợp Quốc và cộng đồng quốc tế công nhận, đánh giá cao?",
@@ -8253,7 +8258,7 @@ window.LSD_QUESTIONS = [
   {
     "id": "bank-262",
     "bankNum": 262,
-    "chapter": "ch3",
+    "chapter": "bank270",
     "source": "bank270",
     "topic": "Chương III · Công cuộc Đổi mới (1986–nay) (NH 270)",
     "question": "Một trong những kinh nghiệm mà Đảng đã nhận thức sâu sắc trong quá trình hơn 30 năm lãnh đạo công cuộc đổi mới là:",
@@ -8270,7 +8275,7 @@ window.LSD_QUESTIONS = [
   {
     "id": "bank-263",
     "bankNum": 263,
-    "chapter": "ch3",
+    "chapter": "bank270",
     "source": "bank270",
     "topic": "Chương III · Công cuộc Đổi mới (1986–nay) (NH 270)",
     "question": "Trong xây dựng Đảng, nhân tố nào được xem là mang tính quyết định sự thành bại của cách mạng, là khâu then chốt?",
@@ -8287,7 +8292,7 @@ window.LSD_QUESTIONS = [
   {
     "id": "bank-264",
     "bankNum": 264,
-    "chapter": "ch3",
+    "chapter": "bank270",
     "source": "bank270",
     "topic": "Chương III · Công cuộc Đổi mới (1986–nay) (NH 270)",
     "question": "Cơ chế vận hành của hệ thống chính trị ở nước ta hiện nay là:",
@@ -8304,7 +8309,7 @@ window.LSD_QUESTIONS = [
   {
     "id": "bank-265",
     "bankNum": 265,
-    "chapter": "ch3",
+    "chapter": "bank270",
     "source": "bank270",
     "topic": "Chương III · Công cuộc Đổi mới (1986–nay) (NH 270)",
     "question": "Điền từ còn thiếu vào chỗ trống: “Đảng ta xứng đáng là lực lượng lãnh đạo Nhà nước và xã hội. Đất nước ta chưa bao giờ có được cơ đồ và vị thế như ngày nay. Đó là kết quả sự nỗ lực phấn đấu không ngừng của toàn Đảng, toàn dân, toàn quân, trong đó có sự hy sinh quên mình của ……. Chúng ta có quyền tự hào về bản chất tốt đẹp, truyền thống anh hùng và lịch sử vẻ vang của Đảng ta - Đảng của Chủ tịch Hồ Chí Minh vĩ đại, đại biểu của dân tộc Việt Nam anh hùng.” (Trích Nghị quyết Hội nghị lần thứ tư Ban Chấp hành Trung ương Đảng khoá XII)",
@@ -8321,7 +8326,7 @@ window.LSD_QUESTIONS = [
   {
     "id": "bank-266",
     "bankNum": 266,
-    "chapter": "ch3",
+    "chapter": "bank270",
     "source": "bank270",
     "topic": "Chương III · Quá độ & Bảo vệ Tổ quốc (1975–1986) (NH 270)",
     "question": "Tính đến năm 1986, Đảng ta có bao nhiêu bản cương lĩnh?",
@@ -8338,7 +8343,7 @@ window.LSD_QUESTIONS = [
   {
     "id": "bank-267",
     "bankNum": 267,
-    "chapter": "ch2",
+    "chapter": "bank270",
     "source": "bank270",
     "topic": "Chương II · Kháng chiến chống Mỹ (1954–1975) (NH 270)",
     "question": "Cuộc hành quân Lam Sơn 719 của Mỹ - Ngụy bị đánh bại vào năm nào?",
@@ -8355,7 +8360,7 @@ window.LSD_QUESTIONS = [
   {
     "id": "bank-268",
     "bankNum": 268,
-    "chapter": "ch2",
+    "chapter": "bank270",
     "source": "bank270",
     "topic": "Chương II · Kháng chiến chống Mỹ (1954–1975) (NH 270)",
     "question": "Trong cuộc tiến công chiến lược mùa khô 1966 - 1967, Mỹ đã tiến hành bao nhiêu cuộc hành quân chiến lược?",
@@ -8372,7 +8377,7 @@ window.LSD_QUESTIONS = [
   {
     "id": "bank-269",
     "bankNum": 269,
-    "chapter": "ch2",
+    "chapter": "bank270",
     "source": "bank270",
     "topic": "Chương II · Kháng chiến chống Mỹ (1954–1975) (NH 270)",
     "question": "Hướng tiến công chủ yếu của quân ta trong cuộc Tiến công năm 1972 là:",
@@ -8389,7 +8394,7 @@ window.LSD_QUESTIONS = [
   {
     "id": "bank-270",
     "bankNum": 270,
-    "chapter": "ch2",
+    "chapter": "bank270",
     "source": "bank270",
     "topic": "Chương II · Kháng chiến chống Mỹ (1954–1975) (NH 270)",
     "question": "Chiến tranh phá hoại miền Bắc lần thứ hai của đế quốc Mỹ diễn ra trong khoảng thời gian nào?",
