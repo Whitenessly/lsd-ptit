@@ -3,13 +3,13 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Ôn thi Lịch sử Đảng CSVN (BAS1153) — PTIT Quiz Bank</title>
-  <meta name="description" content="Hệ thống luyện tập trắc nghiệm môn Lịch sử Đảng Cộng sản Việt Nam (BAS1153 - PTIT): tổng hợp 491 câu hỏi từ LMS PTIT, Giáo trình, Video bài giảng và Ngân hàng 270 câu ôn tập." />
+  <title>Ôn Luyện Trắc Nghiệm Lịch Sử Đảng CSVN (BAS1153) — PTIT</title>
+  <meta name="description" content="Hệ thống ôn luyện trắc nghiệm môn Lịch sử Đảng Cộng sản Việt Nam (BAS1153 - PTIT): 491 câu hỏi từ LMS PTIT, Giáo trình, Video bài giảng và Ngân hàng đề 270 câu." />
   <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%23b91c1c'/%3E%3Cpolygon points='32,12 37.9,24.6 51.8,26.3 41.5,35.9 44.2,49.6 32,42.8 19.8,49.6 22.5,35.9 12.2,26.3 26.1,24.6' fill='%23fde047'/%3E%3C/svg%3E" />
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:ital,wght@0,400;0,500;0,600;0,700;0,800;1,400&display=swap" rel="stylesheet" />
-  <link rel="stylesheet" href="./css/styles.css?v=2" />
+  <link rel="stylesheet" href="./css/styles.css?v=3" />
   <script>
     (function () {
       try {
@@ -22,263 +22,185 @@
   </script>
 </head>
 <body>
+  <!-- TOP STICKY HEADER -->
   <header class="topbar">
     <div class="container topbar-inner">
-      <button type="button" class="brand" id="brandHomeBtn" aria-label="Về trang chủ">
-        <span class="brand-badge" aria-hidden="true">★</span>
-        <span class="brand-text">
-          <strong>Lịch sử Đảng CSVN</strong>
-          <small>PTIT · BAS1153 · 491 câu hỏi</small>
-        </span>
-      </button>
+      <div class="brand">
+        <div class="brand-badge" aria-hidden="true">★</div>
+        <div class="brand-text">
+          <div class="brand-meta">
+            <span class="course-pill">PTIT · BAS1153</span>
+            <span class="brand-sub">491 câu hỏi trắc nghiệm</span>
+          </div>
+          <h1 class="brand-title">Hệ Thống Ôn Luyện Lịch Sử Đảng Cộng Sản Việt Nam</h1>
+        </div>
+      </div>
 
-      <nav class="nav-tabs" aria-label="Điều hướng chính">
-        <button type="button" class="nav-tab active" data-view="home">Trang chủ &amp; Luyện tập</button>
-        <button type="button" class="nav-tab" data-view="bank">Tra cứu 491 câu</button>
-      </nav>
+      <div class="topbar-controls">
+        <!-- View Switcher -->
+        <div class="view-switcher" role="group" aria-label="Chế độ hiển thị câu hỏi">
+          <button type="button" id="viewPagedBtn" class="switcher-btn active">Từng câu</button>
+          <button type="button" id="viewListBtn" class="switcher-btn">Tất cả</button>
+        </div>
 
-      <div class="topbar-actions">
-        <button type="button" class="icon-btn" id="themeToggle" title="Chuyển chế độ Sáng/Tối" aria-label="Chuyển chế độ Sáng/Tối">
-          <span class="theme-icon-light">🌙</span>
-          <span class="theme-icon-dark">☀️</span>
+        <!-- Shuffle Toggle -->
+        <button type="button" id="shuffleToggle" class="icon-btn" title="Đang TẮT đảo ngẫu nhiên câu hỏi &amp; đáp án (nhấn để bật)" aria-label="Đảo ngẫu nhiên câu hỏi và đáp án">
+          <svg width="19" height="19" fill="none" stroke="currentColor" viewBox="0 0 24 24" aria-hidden="true">
+            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 4v5h.582m15.356 2A8.001 8.001 0 004.582 9m0 0H9m11 11v-5h-.581m0 0a8.003 8.003 0 01-15.357-2m15.357 2H15" />
+          </svg>
+        </button>
+
+        <!-- Reset Answers -->
+        <button type="button" id="resetBtn" class="icon-btn icon-btn-danger" title="Làm lại từ đầu (xóa toàn bộ câu đã chọn)" aria-label="Làm lại từ đầu">
+          <svg width="19" height="19" fill="none" stroke="currentColor" viewBox="0 0 24 24" aria-hidden="true">
+            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 7l-.867 12.142A2 2 0 0116.138 21H7.862a2 2 0 01-1.995-1.858L5 7m5 4v6m4-6v6m1-10V4a1 1 0 00-1-1h-4a1 1 0 00-1 1v3M4 7h16" />
+          </svg>
+        </button>
+
+        <!-- Theme Toggle -->
+        <button type="button" id="themeToggle" class="icon-btn" title="Chuyển chế độ Sáng / Tối" aria-label="Chuyển chế độ Sáng / Tối">
+          <span class="theme-icon-light" aria-hidden="true">
+            <svg width="19" height="19" fill="currentColor" viewBox="0 0 20 20"><path d="M17.293 13.293A8 8 0 016.707 2.707a8.001 8.001 0 1010.586 10.586z" /></svg>
+          </span>
+          <span class="theme-icon-dark" aria-hidden="true">
+            <svg width="19" height="19" fill="currentColor" viewBox="0 0 20 20"><path fill-rule="evenodd" d="M10 2a1 1 0 011 1v1a1 1 0 11-2 0V3a1 1 0 011-1zm4 8a4 4 0 11-8 0 4 4 0 018 0zm-.464 4.95l.707.707a1 1 0 001.414-1.414l-.707-.707a1 1 0 00-1.414 1.414zm2.12-10.607a1 1 0 010 1.414l-.706.707a1 1 0 11-1.414-1.414l.707-.707a1 1 0 011.414 0zM17 11a1 1 0 100-2h-1a1 1 0 100 2h1zm-7 4a1 1 0 011 1v1a1 1 0 11-2 0v-1a1 1 0 011-1zM5.05 6.464A1 1 0 106.465 5.05l-.708-.707a1 1 0 00-1.414 1.414l.707.707zm1.414 8.486l-.707.707a1 1 0 01-1.414-1.414l.707-.707a1 1 0 011.414 1.414zM4 11a1 1 0 100-2H3a1 1 0 000 2h1z" clip-rule="evenodd" /></svg>
+          </span>
         </button>
       </div>
     </div>
   </header>
 
-  <main class="container main-shell">
-    <!-- VIEW 1: HOME & SETUP -->
-    <section id="view-home" class="view active">
-      <div class="hero-card">
-        <div class="hero-copy">
-          <div class="hero-pill">Hệ thống luyện tập trắc nghiệm · Học kỳ PTIT</div>
-          <h1>Ngân hàng Trắc nghiệm <span>Lịch sử Đảng Cộng sản Việt Nam</span></h1>
-          <p>
-            Tổng hợp <strong>99 câu LMS PTIT gốc</strong>, <strong>122 câu Giáo trình PTIT &amp; 11 video bài giảng</strong>,
-            cùng bộ <strong>270 câu Ngân hàng đề ôn tập</strong> — kiểm tra đáp án &amp; xem giải thích tức thì trên <strong>491 câu hỏi</strong>.
-          </p>
-          <div class="hero-quick-actions">
-            <button type="button" class="btn btn-primary btn-lg" id="quickPracticeBank270Btn">
-              Luyện 270 câu Ngân hàng đề
-            </button>
-            <button type="button" class="btn btn-secondary btn-lg" id="quickPracticeLmsBtn">
-              Luyện 99 câu LMS gốc
-            </button>
-            <button type="button" class="btn btn-secondary btn-lg" id="quickPractice40Btn">
-              Luyện nhanh 40 câu
-            </button>
-            <button type="button" class="btn btn-ghost btn-lg" id="quickWrongBtn" disabled>
-              Ôn câu sai (0)
-            </button>
-          </div>
+  <!-- 4-COLUMN FILTER & SEARCH TOOLBAR -->
+  <section class="filter-bar" aria-label="Bộ lọc và tìm kiếm câu hỏi">
+    <div class="container">
+      <div class="filter-grid">
+        <!-- 1. Select Group / Source -->
+        <div class="filter-field">
+          <label class="filter-label" for="groupSelect">1. CHỌN MỤC / BỘ ĐỀ</label>
+          <select id="groupSelect" class="filter-select">
+            <option value="all">🌐 Tất cả bộ đề (491 câu)</option>
+            <option value="lms">📜 LMS PTIT gốc (99 câu)</option>
+            <option value="extended">📚 Giáo trình &amp; Video (122 câu)</option>
+            <option value="bank270">📝 Ngân hàng đề ôn tập (270 câu)</option>
+            <option value="saved">⭐ Các câu đã đánh dấu xem lại</option>
+            <option value="wrong">❌ Các câu làm sai cần luyện lại</option>
+          </select>
         </div>
 
-        <div class="hero-stats-grid">
-          <div class="stat-tile">
-            <span class="stat-label">Đã làm đúng</span>
-            <strong class="stat-value" id="statMastered">0 / 491</strong>
-            <div class="mini-progress"><div class="mini-progress-fill" id="statMasteredBar" style="width:0%"></div></div>
-          </div>
-          <div class="stat-tile">
-            <span class="stat-label">Độ chính xác</span>
-            <strong class="stat-value" id="statAccuracy">—</strong>
-            <small class="stat-sub" id="statAttempts">Chưa có lượt làm</small>
-          </div>
-          <div class="stat-tile">
-            <span class="stat-label">Cần ôn lại (Sai)</span>
-            <strong class="stat-value text-danger" id="statWrongCount">0</strong>
-            <small class="stat-sub">Tự động cập nhật</small>
-          </div>
-          <div class="stat-tile">
-            <span class="stat-label">Đánh dấu câu khó</span>
-            <strong class="stat-value text-warn" id="statFlaggedCount">0</strong>
-            <small class="stat-sub">Nhấn ⭐ khi ôn bài</small>
+        <!-- 2. Select Chapter / Module -->
+        <div class="filter-field">
+          <label class="filter-label" for="chapterSelect">2. HỌC PHẦN / CHƯƠNG</label>
+          <select id="chapterSelect" class="filter-select">
+            <option value="all">Tất cả học phần / chương</option>
+          </select>
+        </div>
+
+        <!-- 3. Select Subtopic / Category -->
+        <div class="filter-field">
+          <label class="filter-label" for="categoryFilter">3. CHUYÊN ĐỀ KIẾN THỨC</label>
+          <select id="categoryFilter" class="filter-select">
+            <option value="all">Tất cả chuyên đề kiến thức</option>
+          </select>
+        </div>
+
+        <!-- 4. Search Bar -->
+        <div class="filter-field">
+          <label class="filter-label" for="searchInput">4. TÌM KIẾM CÂU HỎI</label>
+          <div class="search-wrap">
+            <svg class="search-icon" width="16" height="16" fill="none" stroke="currentColor" viewBox="0 0 24 24" aria-hidden="true">
+              <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M21 21l-6-6m2-5a7 7 0 11-14 0 7 7 0 0114 0z" />
+            </svg>
+            <input type="search" id="searchInput" class="filter-input" placeholder="Tìm theo từ khóa (Khoán 10, WTO, 1930...)" />
           </div>
         </div>
       </div>
+    </div>
+  </section>
 
-      <div class="home-grid">
-        <!-- CONFIGURATOR -->
-        <div class="panel config-panel">
-          <div class="panel-header">
-            <h2>Thiết lập phiên luyện tập</h2>
-            <span class="panel-badge">Kiểm tra đáp án tức thì</span>
+  <!-- MAIN 2-COLUMN PRACTICE WORKSPACE -->
+  <main class="container main-quiz-area">
+    <div class="workspace-grid">
+      <!-- LEFT / CENTER: PROGRESS + QUESTION CARD(S) + PAGED NAV -->
+      <div class="quiz-column">
+        <!-- Progress Bar & Score -->
+        <div class="card progress-card">
+          <div class="progress-head">
+            <span id="progressText" class="progress-text">0 / 491 câu đã làm (0%)</span>
+            <span id="scoreBadge" class="score-badge">Điểm: 0.0/10 (0/491 câu đúng)</span>
           </div>
-
-          <div class="config-group">
-            <span class="config-label">1. Bộ câu hỏi / Nguồn</span>
-            <div class="chip-row" id="sourceFilter">
-              <button type="button" class="chip active" data-source="all">Tất cả (491)</button>
-              <button type="button" class="chip" data-source="bank270">Ngân hàng đề 270 (270)</button>
-              <button type="button" class="chip" data-source="lms">LMS gốc (99)</button>
-              <button type="button" class="chip" data-source="extended">Giáo trình &amp; Video (122)</button>
-              <button type="button" class="chip" data-source="wrong">Câu từng sai (<span id="chipWrongNum">0</span>)</button>
-              <button type="button" class="chip" data-source="flagged">Đánh dấu ⭐ (<span id="chipFlagNum">0</span>)</button>
-            </div>
-          </div>
-
-          <div class="config-group">
-            <span class="config-label">2. Phạm vi chương / mục</span>
-            <div class="chip-row" id="chapterFilter">
-              <button type="button" class="chip active" data-chapter="all">Tất cả</button>
-              <button type="button" class="chip" data-chapter="intro">Nhập môn (15)</button>
-              <button type="button" class="chip" data-chapter="ch1">Chương I · 1930–1945 (60)</button>
-              <button type="button" class="chip" data-chapter="ch2">Chương II · 1945–1975 (65)</button>
-              <button type="button" class="chip" data-chapter="ch3">Chương III · 1975–nay (81)</button>
-              <button type="button" class="chip" data-chapter="bank270">Ngân hàng đề (270)</button>
-            </div>
-          </div>
-
-          <div class="config-group" id="lmsUnitGroup">
-            <label class="config-label" for="lmsUnitSelect">Hoặc chọn đúng từng bài ôn tập LMS (tùy chọn)</label>
-            <select id="lmsUnitSelect" class="select-input">
-              <option value="all">— Không giới hạn theo bài LMS cụ thể —</option>
-            </select>
-          </div>
-
-          <div class="config-row-split">
-            <div class="config-group">
-              <label class="config-label" for="countSelect">3. Số lượng câu</label>
-              <select id="countSelect" class="select-input">
-                <option value="15">15 câu</option>
-                <option value="30">30 câu</option>
-                <option value="40" selected>40 câu</option>
-                <option value="60">60 câu</option>
-                <option value="all">Toàn bộ câu khớp bộ lọc</option>
-              </select>
-            </div>
-
-            <div class="config-group">
-              <span class="config-label">Tùy chọn trộn câu</span>
-              <div class="toggle-stack">
-                <label class="switch-row" for="shuffleQuestionsToggle">
-                  <input type="checkbox" id="shuffleQuestionsToggle" checked />
-                  <span>Trộn thứ tự câu hỏi</span>
-                </label>
-                <label class="switch-row" for="shuffleOptionsToggle">
-                  <input type="checkbox" id="shuffleOptionsToggle" checked />
-                  <span>Trộn thứ tự đáp án A–D</span>
-                </label>
-              </div>
-            </div>
-          </div>
-
-          <div class="config-footer">
-            <div class="pool-preview">
-              Có <strong id="matchingPoolCount">491</strong> câu phù hợp bộ lọc hiện tại
-            </div>
-            <button type="button" class="btn btn-primary btn-lg" id="startCustomSessionBtn">
-              Bắt đầu luyện tập →
-            </button>
+          <div class="progress-track">
+            <div id="progressBar" class="progress-fill" style="width: 0%"></div>
           </div>
         </div>
 
-        <!-- CHAPTER BREAKDOWN & PROGRESS -->
-        <aside class="panel chapters-panel">
-          <div class="panel-header">
-            <h2>Tiến độ theo Chương</h2>
-            <button type="button" class="btn-link danger" id="resetProgressBtn">Đặt lại dữ liệu</button>
-          </div>
+        <!-- Dynamic Question Card(s) -->
+        <div id="mainQuizContainer"></div>
 
-          <div class="chapter-cards" id="chapterProgressList"></div>
+        <!-- Paged Navigation Bar (Prev / Flag / Next) -->
+        <div id="pagedControls" class="card paged-controls">
+          <button type="button" id="prevBtn" class="nav-btn">
+            <svg width="16" height="16" fill="none" stroke="currentColor" viewBox="0 0 24 24" aria-hidden="true"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M15 19l-7-7 7-7" /></svg>
+            <span>Câu trước</span>
+          </button>
 
-          <div class="info-callout">
-            <strong>Mẹo ôn thi PTIT hiệu quả</strong>
-            <ul>
-              <li>Làm hết <strong>99 câu LMS gốc</strong> để nắm chắc form đề điểm quá trình, sau đó luyện tiếp bộ <strong>270 câu Ngân hàng đề</strong> để phủ rộng kiến thức trắc nghiệm.</li>
-              <li>Chú ý câu <strong>WTO</strong> (LMS Q89 &amp; NH 270 Câu 242): đáp án chấm là <code>2006</code> (năm ký kết nạp 11/2006), còn chính thức có hiệu lực từ <code>11/1/2007</code>.</li>
-              <li>Ôn kỹ <strong>Chương nhập môn</strong> và <strong>ĐH IX–XIII</strong> trong phần Giáo trình &amp; Video vì đề cuối kỳ thường hỏi thêm khái niệm Cương lĩnh, 3 bước đột phá, NQ 04/XII (27 biểu hiện), NQ 36/XII (kinh tế biển).</li>
-            </ul>
-          </div>
-        </aside>
-      </div>
-    </section>
+          <button type="button" id="flagBtn" class="nav-btn nav-btn-flag">
+            <svg width="16" height="16" fill="none" stroke="currentColor" viewBox="0 0 24 24" aria-hidden="true"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M5 5a2 2 0 012-2h10a2 2 0 012 2v16l-7-3.5L5 21V5z" /></svg>
+            <span id="flagBtnText">Đánh dấu xem lại</span>
+          </button>
 
-    <!-- VIEW 2: PRACTICE SESSION -->
-    <section id="view-session" class="view">
-      <div class="session-topbar">
-        <button type="button" class="btn btn-ghost btn-sm" id="exitSessionBtn">← Thoát phiên</button>
-        <div class="session-meta">
-          <span class="session-mode-badge" id="sessionModeBadge">Luyện tập</span>
-          <span class="session-counter" id="sessionCounter">Câu 1 / 40</span>
-        </div>
-        <div class="session-right">
-          <div class="timer-pill" id="sessionTimer">00:00</div>
-          <button type="button" class="btn btn-primary btn-sm" id="finishSessionBtn">Kết thúc &amp; Tổng kết</button>
+          <button type="button" id="nextBtn" class="nav-btn nav-btn-primary">
+            <span>Câu tiếp</span>
+            <svg width="16" height="16" fill="none" stroke="currentColor" viewBox="0 0 24 24" aria-hidden="true"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 5l7 7-7 7" /></svg>
+          </button>
         </div>
       </div>
 
-      <div class="session-progress-bar">
-        <div class="session-progress-fill" id="sessionProgressFill" style="width: 0%"></div>
-      </div>
-
-      <div class="session-layout" id="quizLayout">
-        <div class="question-stage" id="questionStage"></div>
-
-        <aside class="palette-panel" id="palettePanel">
+      <!-- RIGHT STICKY SIDEBAR: PALETTE + SUBJECT OVERVIEW -->
+      <aside class="sidebar-column">
+        <div class="card palette-card">
           <div class="palette-head">
-            <h3>Bảng câu hỏi</h3>
-            <span class="palette-stats" id="paletteAnsweredStats">0 / 0 đã làm</span>
+            <h3>Bảng danh sách câu hỏi</h3>
+            <span class="palette-hint">Chọn câu để nhảy tới</span>
           </div>
+
+          <div id="paletteContainer" class="palette-grid"></div>
+
           <div class="palette-legend">
-            <span><i class="dot dot-current"></i> Đang xem</span>
-            <span><i class="dot dot-correct"></i> Đúng</span>
-            <span><i class="dot dot-wrong"></i> Sai</span>
-            <span><i class="dot dot-flag"></i> Đánh dấu</span>
+            <div class="legend-item"><span class="legend-box lb-correct"></span> Đúng</div>
+            <div class="legend-item"><span class="legend-box lb-wrong"></span> Sai</div>
+            <div class="legend-item"><span class="legend-box lb-empty"></span> Chưa làm</div>
+            <div class="legend-item"><span class="legend-box lb-marked"></span> Đã đánh dấu</div>
+            <div class="legend-item"><span class="legend-box lb-active"></span> Đang xem</div>
           </div>
-          <div class="palette-grid" id="paletteGrid"></div>
-        </aside>
-      </div>
-    </section>
 
-    <!-- VIEW 3: RESULTS -->
-    <section id="view-result" class="view">
-      <div id="resultContainer"></div>
-    </section>
+          <button type="button" id="filterWrongBtn" class="sidebar-wrong-btn hidden">
+            ❌ Luyện lại <span id="wrongBtnCount">0</span> câu làm sai
+          </button>
+        </div>
 
-    <!-- VIEW 4: QUESTION BANK EXPLORER -->
-    <section id="view-bank" class="view">
-      <div class="panel bank-toolbar">
-        <div class="bank-search-row">
-          <input type="search" id="bankSearchInput" aria-label="Tìm kiếm câu hỏi trong ngân hàng" class="search-input" placeholder="Tìm nhanh câu hỏi, năm, sự kiện (vd: Khoán 10, WTO, 1930, 27 biểu hiện, Pháo đài Láng)..." />
-          <label class="switch-row compact" for="bankShowAnswersToggle">
-            <input type="checkbox" id="bankShowAnswersToggle" checked />
-            <span>Hiện đáp án &amp; giải thích</span>
-          </label>
+        <div class="overview-card">
+          <h4>
+            <svg width="16" height="16" fill="currentColor" viewBox="0 0 20 20" aria-hidden="true"><path fill-rule="evenodd" d="M18 10a8 8 0 11-16 0 8 8 0 0116 0zm-7-4a1 1 0 11-2 0 1 1 0 012 0zM9 9a1 1 0 000 2v3a1 1 0 001 1h1a1 1 0 100-2v-3a1 1 0 00-1-1H9z" clip-rule="evenodd" /></svg>
+            Tài liệu ôn thi LSĐ PTIT (491 câu)
+          </h4>
+          <p>
+            Bao gồm <strong>15 câu Nhập môn</strong>, <strong>60 câu Chương I</strong>, <strong>65 câu Chương II</strong>, <strong>81 câu Chương III &amp; Kết luận</strong> (LMS PTIT + Giáo trình 2021 + 11 Video) và mục riêng <strong>270 câu Ngân hàng đề ôn tập</strong>.
+          </p>
+          <p class="overview-tip">
+            Phím tắt khi xem <em>Từng câu</em>: <code>1–4</code> / <code>A–D</code> chọn đáp án · <code>←</code> / <code>→</code> chuyển câu · <code>F</code> đánh dấu xem lại.
+          </p>
         </div>
-        <div class="bank-filters-row">
-          <select id="bankChapterSelect" aria-label="Lọc theo chương" class="select-input">
-            <option value="all">Tất cả chương / mục (491)</option>
-            <option value="intro">Chương nhập môn (15)</option>
-            <option value="ch1">Chương I · 1930–1945 (60)</option>
-            <option value="ch2">Chương II · 1945–1975 (65)</option>
-            <option value="ch3">Chương III &amp; Kết luận · 1975–nay (81)</option>
-            <option value="bank270">Ngân hàng đề (270)</option>
-          </select>
-          <select id="bankSourceSelect" aria-label="Lọc theo nguồn câu hỏi" class="select-input">
-            <option value="all">Mọi nguồn (491 câu)</option>
-            <option value="bank270">Chỉ Ngân hàng đề 270 câu (270)</option>
-            <option value="lms">Chỉ câu LMS gốc (99)</option>
-            <option value="textbook">Chỉ Giáo trình PTIT (65)</option>
-            <option value="video">Chỉ Slide Video LMS (57)</option>
-            <option value="flagged">Chỉ câu đã đánh dấu ⭐</option>
-            <option value="wrong">Chỉ câu từng làm sai</option>
-          </select>
-          <div class="bank-count-pill" id="bankCountLabel">Hiển thị 491 câu</div>
-        </div>
-      </div>
-      <div class="bank-list" id="bankList"></div>
-    </section>
+      </aside>
+    </div>
   </main>
 
   <footer class="footer">
     <div class="container footer-inner">
-      <span>BAS1153 · Lịch sử Đảng Cộng sản Việt Nam — Biên soạn phục vụ sinh viên PTIT ôn tập</span>
-      <span>Nguồn: LMS PTIT (99 câu) · Giáo trình &amp; 11 Video (122 câu) · Ngân hàng đề ôn tập (270 câu)</span>
+      Hệ Thống Ôn Luyện Lịch Sử Đảng Cộng Sản Việt Nam (BAS1153) · Học viện Công nghệ Bưu chính Viễn thông (PTIT)
     </div>
   </footer>
 
-  <script src="./data/questions.js?v=2"></script>
-  <script src="./js/app.js?v=2"></script>
+  <script src="./data/questions.js?v=3"></script>
+  <script src="./js/app.js?v=3"></script>
 </body>
 </html>

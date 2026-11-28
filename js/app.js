@@ -1,30 +1,58 @@
+/**
+ * Hệ Thống Ôn Luyện Trắc Nghiệm Lịch Sử Đảng CSVN (BAS1153 — PTIT)
+ * 491 câu hỏi: Nhập môn (15), Chương I (60), Chương II (65), Chương III (81), Ngân hàng đề (270)
+ */
 (function () {
   'use strict';
 
-  var QUESTIONS = window.LSD_QUESTIONS || [];
+  var ALL_QUESTIONS = window.LSD_QUESTIONS || [];
   var META = window.LSD_META || { chapters: [], lmsUnits: [] };
-  var STORAGE_KEY = 'lsd_ptit_progress_v1';
-  var THEME_KEY = 'lsd_ptit_theme';
   var LETTERS = ['A', 'B', 'C', 'D'];
+  var ANSWERS_KEY = 'lsd_ptit_answers_v2';
+  var FLAGGED_KEY = 'lsd_ptit_flagged_v2';
+  var THEME_KEY = 'lsd_ptit_theme';
 
-  var SOURCE_BADGES = {
-    lms: { label: 'LMS PTIT Gốc', cls: 'badge-lms' },
-    textbook: { label: 'Giáo trình PTIT', cls: 'badge-textbook' },
-    video: { label: 'Slide Video LMS', cls: 'badge-video' },
-    bank270: { label: 'Ngân hàng đề 270', cls: 'badge-bank270' },
+  var CHAPTER_NAMES = {
+    intro: 'Chương nhập môn',
+    ch1: 'Chương I (1930–1945)',
+    ch2: 'Chương II (1945–1975)',
+    ch3: 'Chương III (1975–nay)',
+    bank270: 'Ngân hàng đề (270 câu)',
   };
 
-  var config = {
-    source: 'all',
-    chapter: 'all',
-    unit: 'all',
+  var CHAPTER_OPTIONS = [
+    { value: 'all', label: 'Tất cả học phần / chương' },
+    { value: 'intro', groups: ['all', 'extended', 'saved', 'wrong'], label: '📖 Chương nhập môn (15 câu)' },
+    { value: 'ch1', groups: ['all', 'lms', 'extended', 'saved', 'wrong'], label: '🏛️ Chương I: Thành lập Đảng & CMT8 1930–1945 (60 câu)' },
+    { value: 'ch2', groups: ['all', 'lms', 'extended', 'saved', 'wrong'], label: '⚔️ Chương II: Hai cuộc kháng chiến 1945–1975 (65 câu)' },
+    { value: 'ch3', groups: ['all', 'lms', 'extended', 'saved', 'wrong'], label: '🚀 Chương III: Quá độ & Đổi mới 1975–nay (81 câu)' },
+    { value: 'bank270', groups: ['all', 'bank270', 'saved', 'wrong'], label: '📝 Ngân hàng đề ôn tập Lịch sử Đảng (270 câu)' },
+  ];
+
+  var LMS_UNIT_LABELS = {};
+  (META.lmsUnits || []).forEach(function (u) {
+    LMS_UNIT_LABELS[u.id] = u.label;
+  });
+
+  var state = {
+    allQuestions: ALL_QUESTIONS,
+    filteredQuestions: [],
+    groupFilter: 'all',     // 'all' | 'lms' | 'extended' | 'bank270' | 'saved' | 'wrong'
+    chapterFilter: 'all',   // 'all' | 'intro' | 'ch1' | 'ch2' | 'ch3' | 'bank270'
+    categoryFilter: 'all',  // 'all' | sub-category label
+    searchQuery: '',
+    viewType: 'paged',      // 'paged' | 'list'
+    currentIndex: 0,
+    userAnswers: {},        // { [qId]: originalOptionIndex }
+    flaggedQuestions: {},   // { [qId]: true }
+    shuffleQuestions: false,
+    shuffledOrderIds: null,
+    optionsPermutation: {}, // { [qId]: [orig0, orig1, orig2, orig3] }
   };
 
-  var progress = loadProgress();
-  var session = null;
-  var timerHandle = null;
+  var dom = {};
+  var scrollRafId = null;
 
-  // DOM helpers
   function $(id) { return document.getElementById(id); }
 
   function escapeHtml(str) {
@@ -44,7 +72,7 @@
       .replace(/đ/g, 'd');
   }
 
-  function shuffleArray(arr) {
+  function fisherYatesShuffle(arr) {
     var copy = arr.slice();
     for (var i = copy.length - 1; i > 0; i--) {
       var j = Math.floor(Math.random() * (i + 1));
@@ -55,553 +83,485 @@
     return copy;
   }
 
-  function formatDuration(totalSec) {
-    var sec = Math.max(0, Math.floor(totalSec));
-    var m = Math.floor(sec / 60);
-    var s = sec % 60;
-    return (m < 10 ? '0' : '') + m + ':' + (s < 10 ? '0' : '') + s;
+  function getOptionsPermutation(q) {
+    if (!state.shuffleQuestions) return [0, 1, 2, 3];
+    if (!state.optionsPermutation[q.id]) {
+      state.optionsPermutation[q.id] = fisherYatesShuffle([0, 1, 2, 3]);
+    }
+    return state.optionsPermutation[q.id];
   }
 
-  function loadProgress() {
+  // Clean grouped sub-category for Dropdown 3 ("3. CHUYÊN ĐỀ KIẾN THỨC")
+  function getCategoryGroup(q) {
+    if (q.source === 'lms') {
+      return 'LMS · ' + (LMS_UNIT_LABELS[q.unit] || q.topic);
+    }
+    if (q.source === 'bank270') {
+      return q.topic;
+    }
+    if (q.source === 'textbook') {
+      return 'Giáo trình PTIT · ' + (CHAPTER_NAMES[q.chapter] || q.chapter);
+    }
+    if (q.source === 'video') {
+      return 'Slide Video LMS · ' + (CHAPTER_NAMES[q.chapter] || q.chapter);
+    }
+    return q.topic || 'Tổng hợp';
+  }
+
+  function getSourceBadgeHtml(q) {
+    if (q.source === 'lms') {
+      return '<span class="badge badge-lms">LMS PTIT Gốc</span>';
+    }
+    if (q.source === 'textbook') {
+      return '<span class="badge badge-textbook">Giáo trình PTIT</span>';
+    }
+    if (q.source === 'video') {
+      return '<span class="badge badge-video">Slide Video LMS</span>';
+    }
+    if (q.source === 'bank270') {
+      return '<span class="badge badge-bank270">Ngân hàng đề</span>';
+    }
+    return '<span class="badge badge-topic">BAS1153</span>';
+  }
+
+  function loadSavedState() {
     try {
-      var raw = localStorage.getItem(STORAGE_KEY);
-      if (raw) {
-        var parsed = JSON.parse(raw);
-        return {
-          mastered: parsed.mastered || {},
-          wrong: parsed.wrong || {},
-          flagged: parsed.flagged || {},
-          totalAnswered: parsed.totalAnswered || 0,
-          totalCorrect: parsed.totalCorrect || 0,
-        };
+      var rawAns = localStorage.getItem(ANSWERS_KEY);
+      if (rawAns) {
+        var parsedAns = JSON.parse(rawAns);
+        if (parsedAns && typeof parsedAns === 'object') state.userAnswers = parsedAns;
+      }
+      var rawFlag = localStorage.getItem(FLAGGED_KEY);
+      if (rawFlag) {
+        var parsedFlag = JSON.parse(rawFlag);
+        if (Array.isArray(parsedFlag)) {
+          parsedFlag.forEach(function (id) { state.flaggedQuestions[id] = true; });
+        } else if (parsedFlag && typeof parsedFlag === 'object') {
+          state.flaggedQuestions = parsedFlag;
+        }
       }
     } catch (e) {}
-    return { mastered: {}, wrong: {}, flagged: {}, totalAnswered: 0, totalCorrect: 0 };
   }
 
-  function saveProgress() {
+  function saveState() {
     try {
-      localStorage.setItem(STORAGE_KEY, JSON.stringify(progress));
+      localStorage.setItem(ANSWERS_KEY, JSON.stringify(state.userAnswers));
+      localStorage.setItem(FLAGGED_KEY, JSON.stringify(Object.keys(state.flaggedQuestions)));
     } catch (e) {}
   }
 
-  function toggleFlag(qId) {
-    if (progress.flagged[qId]) {
-      delete progress.flagged[qId];
-    } else {
-      progress.flagged[qId] = true;
-    }
-    saveProgress();
-    refreshHomeStats();
-  }
+  function initDom() {
+    dom = {
+      themeToggle: $('themeToggle'),
+      viewPagedBtn: $('viewPagedBtn'),
+      viewListBtn: $('viewListBtn'),
+      shuffleToggle: $('shuffleToggle'),
+      resetBtn: $('resetBtn'),
 
-  function recordOutcome(qId, isCorrect) {
-    progress.totalAnswered += 1;
-    if (isCorrect) {
-      progress.totalCorrect += 1;
-      progress.mastered[qId] = true;
-      delete progress.wrong[qId];
-    } else {
-      progress.wrong[qId] = true;
-    }
-    saveProgress();
-  }
+      groupSelect: $('groupSelect'),
+      chapterSelect: $('chapterSelect'),
+      categoryFilter: $('categoryFilter'),
+      searchInput: $('searchInput'),
 
-  function switchView(viewName) {
-    document.querySelectorAll('.view').forEach(function (v) {
-      v.classList.toggle('active', v.id === 'view-' + viewName);
-    });
-    document.querySelectorAll('.nav-tab').forEach(function (tab) {
-      tab.classList.toggle('active', tab.getAttribute('data-view') === viewName);
-    });
-    window.scrollTo({ top: 0, behavior: 'smooth' });
-  }
+      progressText: $('progressText'),
+      progressBar: $('progressBar'),
+      scoreBadge: $('scoreBadge'),
 
-  function getFilteredPool(opts) {
-    var source = opts.source || 'all';
-    var chapter = opts.chapter || 'all';
-    var unit = opts.unit || 'all';
-    return QUESTIONS.filter(function (q) {
-      if (unit && unit !== 'all') {
-        if (q.unit !== unit) return false;
-      } else {
-        if (chapter !== 'all' && q.chapter !== chapter) return false;
-      }
-      if (source === 'lms' && q.source !== 'lms') return false;
-      if (source === 'bank270' && q.source !== 'bank270') return false;
-      if (source === 'extended' && q.source !== 'textbook' && q.source !== 'video') return false;
-      if (source === 'textbook' && q.source !== 'textbook') return false;
-      if (source === 'video' && q.source !== 'video') return false;
-      if (source === 'wrong' && !progress.wrong[q.id]) return false;
-      if (source === 'flagged' && !progress.flagged[q.id]) return false;
-      return true;
-    });
-  }
+      mainQuizContainer: $('mainQuizContainer'),
+      pagedControls: $('pagedControls'),
+      prevBtn: $('prevBtn'),
+      flagBtn: $('flagBtn'),
+      nextBtn: $('nextBtn'),
 
-  function populateUnitDropdown() {
-    var sel = $('lmsUnitSelect');
-    META.lmsUnits.forEach(function (u) {
-      var opt = document.createElement('option');
-      opt.value = u.id;
-      opt.textContent = u.label;
-      sel.appendChild(opt);
-    });
-  }
-
-  function refreshHomeStats() {
-    var total = QUESTIONS.length;
-    var masteredCount = Object.keys(progress.mastered).length;
-    var wrongCount = Object.keys(progress.wrong).length;
-    var flagCount = Object.keys(progress.flagged).length;
-
-    $('statMastered').textContent = masteredCount + ' / ' + total;
-    $('statMasteredBar').style.width = total ? Math.round((masteredCount / total) * 100) + '%' : '0%';
-    $('statWrongCount').textContent = wrongCount;
-    $('statFlaggedCount').textContent = flagCount;
-    $('chipWrongNum').textContent = wrongCount;
-    $('chipFlagNum').textContent = flagCount;
-
-    var quickWrong = $('quickWrongBtn');
-    quickWrong.textContent = 'Ôn câu sai (' + wrongCount + ')';
-    quickWrong.disabled = wrongCount === 0;
-
-    if (progress.totalAnswered > 0) {
-      var acc = Math.round((progress.totalCorrect / progress.totalAnswered) * 100);
-      $('statAccuracy').textContent = acc + '%';
-      $('statAttempts').textContent = progress.totalCorrect + ' / ' + progress.totalAnswered + ' lượt đúng';
-    } else {
-      $('statAccuracy').textContent = '—';
-      $('statAttempts').textContent = 'Chưa có lượt làm';
-    }
-
-    // Chapter progress cards
-    var listEl = $('chapterProgressList');
-    listEl.innerHTML = META.chapters.map(function (c) {
-      var qs = QUESTIONS.filter(function (q) { return q.chapter === c.id; });
-      var done = qs.filter(function (q) { return progress.mastered[q.id]; }).length;
-      var pct = qs.length ? Math.round((done / qs.length) * 100) : 0;
-      return (
-        '<div class="chapter-card" data-quick-chap="' + escapeHtml(c.id) + '">' +
-          '<div class="chapter-card-top">' +
-            '<span class="chapter-code">' + escapeHtml(c.code) + ' · ' + qs.length + ' câu</span>' +
-            '<span class="chapter-progress-text">' + done + '/' + qs.length + ' (' + pct + '%)</span>' +
-          '</div>' +
-          '<div class="chapter-title">' + escapeHtml(c.title) + '</div>' +
-          '<div class="mini-progress"><div class="mini-progress-fill" style="width:' + pct + '%"></div></div>' +
-        '</div>'
-      );
-    }).join('');
-
-    listEl.querySelectorAll('.chapter-card').forEach(function (card) {
-      card.addEventListener('click', function () {
-        var ch = card.getAttribute('data-quick-chap');
-        startSession({
-          source: 'all',
-          chapter: ch,
-          unit: 'all',
-          count: 'all',
-          shuffleQuestions: true,
-          shuffleOptions: true,
-        });
-      });
-    });
-
-    updatePoolPreview();
-  }
-
-  function updatePoolPreview() {
-    var pool = getFilteredPool(config);
-    $('matchingPoolCount').textContent = pool.length;
-    $('startCustomSessionBtn').disabled = pool.length === 0;
-  }
-
-  // PRACTICE SESSION MANAGEMENT
-  function cloneQuestionForSession(q, doShuffleOptions) {
-    if (!doShuffleOptions) {
-      return {
-        raw: q,
-        options: q.options.slice(),
-        correct: q.correct,
-        picked: null,
-      };
-    }
-    var indexed = q.options.map(function (text, idx) { return { text: text, idx: idx }; });
-    indexed = shuffleArray(indexed);
-    return {
-      raw: q,
-      options: indexed.map(function (item) { return item.text; }),
-      correct: indexed.findIndex(function (item) { return item.idx === q.correct; }),
-      picked: null,
+      paletteContainer: $('paletteContainer'),
+      filterWrongBtn: $('filterWrongBtn'),
+      wrongBtnCount: $('wrongBtnCount'),
     };
   }
 
-  function stopTimer() {
-    if (timerHandle) {
-      clearInterval(timerHandle);
-      timerHandle = null;
+  function matchesGroup(q, group) {
+    if (group === 'all') return true;
+    if (group === 'lms') return q.source === 'lms';
+    if (group === 'extended') return q.source === 'textbook' || q.source === 'video';
+    if (group === 'bank270') return q.source === 'bank270';
+    if (group === 'saved') return !!state.flaggedQuestions[q.id];
+    if (group === 'wrong') return state.userAnswers[q.id] !== undefined && state.userAnswers[q.id] !== q.correct;
+    return true;
+  }
+
+  function populateChapterFilter() {
+    var group = state.groupFilter;
+    var valid = CHAPTER_OPTIONS.filter(function (ch) {
+      if (ch.value === 'all') return true;
+      return ch.groups.indexOf(group) !== -1;
+    });
+
+    dom.chapterSelect.innerHTML = '';
+    valid.forEach(function (ch) {
+      var opt = document.createElement('option');
+      opt.value = ch.value;
+      // Show live filtered count when filtering by group
+      if (ch.value === 'all') {
+        var totalInGroup = state.allQuestions.filter(function (q) { return matchesGroup(q, group); }).length;
+        opt.textContent = 'Tất cả học phần / chương (' + totalInGroup + ' câu)';
+      } else if (group === 'all') {
+        opt.textContent = ch.label;
+      } else {
+        var cnt = state.allQuestions.filter(function (q) {
+          return matchesGroup(q, group) && q.chapter === ch.value;
+        }).length;
+        var base = ch.label.replace(/\s*\(\d+\s*câu\)$/, '');
+        opt.textContent = base + ' (' + cnt + ' câu)';
+      }
+      if (ch.value === state.chapterFilter) opt.selected = true;
+      dom.chapterSelect.appendChild(opt);
+    });
+
+    if (!valid.some(function (c) { return c.value === state.chapterFilter; })) {
+      state.chapterFilter = 'all';
+      dom.chapterSelect.value = 'all';
     }
   }
 
-  function startSession(opts) {
-    stopTimer();
-    var pool = getFilteredPool(opts);
-    if (!pool.length) {
-      alert('Không có câu hỏi nào phù hợp với bộ lọc đã chọn.');
+  function populateCategoryFilter() {
+    var relevant = state.allQuestions.filter(function (q) {
+      if (!matchesGroup(q, state.groupFilter)) return false;
+      if (state.chapterFilter !== 'all' && q.chapter !== state.chapterFilter) return false;
+      return true;
+    });
+
+    var order = [];
+    var counts = {};
+    relevant.forEach(function (q) {
+      var cat = getCategoryGroup(q);
+      if (!counts[cat]) {
+        counts[cat] = 0;
+        order.push(cat);
+      }
+      counts[cat] += 1;
+    });
+
+    dom.categoryFilter.innerHTML = '';
+    var allOpt = document.createElement('option');
+    allOpt.value = 'all';
+    allOpt.textContent = 'Tất cả chuyên đề (' + relevant.length + ' câu)';
+    dom.categoryFilter.appendChild(allOpt);
+
+    order.forEach(function (cat) {
+      var opt = document.createElement('option');
+      opt.value = cat;
+      opt.textContent = cat + ' (' + counts[cat] + ')';
+      if (cat === state.categoryFilter) opt.selected = true;
+      dom.categoryFilter.appendChild(opt);
+    });
+
+    if (state.categoryFilter !== 'all' && !counts[state.categoryFilter]) {
+      state.categoryFilter = 'all';
+      dom.categoryFilter.value = 'all';
+    }
+  }
+
+  function applyFilters(reshuffle) {
+    var queryFold = foldVi(state.searchQuery);
+    var list = state.allQuestions.filter(function (q) {
+      if (!matchesGroup(q, state.groupFilter)) return false;
+      if (state.chapterFilter !== 'all' && q.chapter !== state.chapterFilter) return false;
+      if (state.categoryFilter !== 'all' && getCategoryGroup(q) !== state.categoryFilter) return false;
+      if (queryFold) {
+        var hay = foldVi(q.question + ' ' + q.options.join(' ') + ' ' + q.topic + ' ' + q.ref + ' ' + q.explanation);
+        if (hay.indexOf(queryFold) === -1) return false;
+      }
+      return true;
+    });
+
+    if (state.shuffleQuestions) {
+      if (reshuffle || !state.shuffledOrderIds) {
+        state.shuffledOrderIds = fisherYatesShuffle(list.map(function (q) { return q.id; }));
+      }
+      var posMap = {};
+      state.shuffledOrderIds.forEach(function (id, idx) { posMap[id] = idx; });
+      list.sort(function (a, b) {
+        var pa = posMap[a.id] !== undefined ? posMap[a.id] : 999999;
+        var pb = posMap[b.id] !== undefined ? posMap[b.id] : 999999;
+        return pa - pb;
+      });
+    } else {
+      state.shuffledOrderIds = null;
+    }
+
+    state.filteredQuestions = list;
+    if (state.currentIndex >= list.length) {
+      state.currentIndex = Math.max(0, list.length - 1);
+    }
+  }
+
+  function scrollToQuestion(smooth) {
+    if (scrollRafId) cancelAnimationFrame(scrollRafId);
+    scrollRafId = requestAnimationFrame(function () {
+      scrollRafId = null;
+      var currentQ = state.filteredQuestions[state.currentIndex];
+      var card = (currentQ ? $('q-card-' + currentQ.id) : null)
+        || dom.mainQuizContainer.firstElementChild
+        || dom.mainQuizContainer;
+      if (!card) return;
+      var header = document.querySelector('header');
+      var headerH = header ? header.offsetHeight : 64;
+      var rect = card.getBoundingClientRect();
+      var scrollTop = window.pageYOffset || document.documentElement.scrollTop || 0;
+      var targetY = Math.max(0, Math.round(rect.top + scrollTop - headerH - 12));
+      window.scrollTo({ top: targetY, behavior: smooth === false ? 'auto' : 'smooth' });
+    });
+  }
+
+  function selectOption(qId, origOptIdx) {
+    if (state.userAnswers[qId] !== undefined) return;
+    state.userAnswers[qId] = origOptIdx;
+    saveState();
+    renderApp();
+  }
+
+  function retryQuestion(qId) {
+    delete state.userAnswers[qId];
+    saveState();
+    if (state.groupFilter === 'wrong') {
+      applyFilters(false);
+    }
+    renderApp();
+  }
+
+  function toggleQuestionFlag(qId) {
+    if (state.flaggedQuestions[qId]) {
+      delete state.flaggedQuestions[qId];
+    } else {
+      state.flaggedQuestions[qId] = true;
+    }
+    saveState();
+    if (state.groupFilter === 'saved') {
+      applyFilters(false);
+    }
+    renderApp();
+  }
+
+  function resetFilter() {
+    state.groupFilter = 'all';
+    state.chapterFilter = 'all';
+    state.categoryFilter = 'all';
+    state.searchQuery = '';
+    state.currentIndex = 0;
+    dom.groupSelect.value = 'all';
+    dom.searchInput.value = '';
+    populateChapterFilter();
+    populateCategoryFilter();
+    applyFilters(true);
+    renderApp();
+  }
+
+  function filterWrongOnly() {
+    state.groupFilter = 'wrong';
+    state.chapterFilter = 'all';
+    state.categoryFilter = 'all';
+    state.searchQuery = '';
+    state.currentIndex = 0;
+    dom.groupSelect.value = 'wrong';
+    dom.searchInput.value = '';
+    populateChapterFilter();
+    populateCategoryFilter();
+    applyFilters(true);
+    renderApp();
+    scrollToQuestion(true);
+  }
+
+  function setViewType(type) {
+    state.viewType = type;
+    dom.viewPagedBtn.classList.toggle('active', type === 'paged');
+    dom.viewListBtn.classList.toggle('active', type === 'list');
+    dom.pagedControls.classList.toggle('hidden', type !== 'paged');
+    renderApp();
+    if (type === 'paged') scrollToQuestion(false);
+  }
+
+  function renderApp() {
+    renderProgress();
+    renderPalette();
+    if (state.viewType === 'paged') {
+      renderPagedView();
+    } else {
+      renderListView();
+    }
+  }
+
+  function renderProgress() {
+    var total = state.filteredQuestions.length;
+    var answered = 0;
+    var correct = 0;
+    state.filteredQuestions.forEach(function (q) {
+      if (state.userAnswers[q.id] !== undefined) {
+        answered += 1;
+        if (state.userAnswers[q.id] === q.correct) correct += 1;
+      }
+    });
+    var pct = total > 0 ? Math.round((answered / total) * 100) : 0;
+    var score10 = total > 0 ? ((correct / total) * 10).toFixed(1) : '0.0';
+
+    dom.progressText.textContent = answered + ' / ' + total + ' câu đã làm (' + pct + '%)';
+    dom.progressBar.style.width = pct + '%';
+    dom.scoreBadge.textContent = 'Điểm: ' + score10 + '/10 (' + correct + '/' + total + ' câu đúng)';
+
+    // Global wrong count for quick sidebar button
+    var totalWrong = 0;
+    state.allQuestions.forEach(function (q) {
+      if (state.userAnswers[q.id] !== undefined && state.userAnswers[q.id] !== q.correct) {
+        totalWrong += 1;
+      }
+    });
+    dom.wrongBtnCount.textContent = totalWrong;
+    dom.filterWrongBtn.classList.toggle('hidden', totalWrong === 0 || state.groupFilter === 'wrong');
+  }
+
+  function renderPalette() {
+    if (state.filteredQuestions.length === 0) {
+      dom.paletteContainer.innerHTML = '<p style="grid-column:1/-1;text-align:center;font-size:0.78rem;color:var(--text-muted);margin:8px 0">Không có câu hỏi phù hợp.</p>';
       return;
     }
 
-    var ordered = opts.shuffleQuestions ? shuffleArray(pool) : pool.slice();
-    if (opts.count !== 'all') {
-      var limit = parseInt(opts.count, 10);
-      if (limit > 0 && ordered.length > limit) {
-        ordered = ordered.slice(0, limit);
+    var html = state.filteredQuestions.map(function (q, idx) {
+      var cls = 'palette-btn';
+      var isAnswered = state.userAnswers[q.id] !== undefined;
+      if (state.viewType === 'paged' && state.currentIndex === idx) cls += ' active';
+      if (state.flaggedQuestions[q.id]) cls += ' marked';
+      if (isAnswered) {
+        cls += state.userAnswers[q.id] === q.correct ? ' correct-eval' : ' wrong-eval';
       }
-    }
+      return '<button type="button" class="' + cls + '" data-pidx="' + idx + '">' + (idx + 1) + '</button>';
+    }).join('');
 
-    session = {
-      label: opts.label || 'Luyện tập',
-      items: ordered.map(function (q) { return cloneQuestionForSession(q, opts.shuffleOptions); }),
-      index: 0,
-      startedAt: Date.now(),
-      elapsedSec: 0,
-      submitted: false,
-    };
-
-    $('sessionModeBadge').textContent = session.label;
-    switchView('session');
-    renderSession();
-    startSessionTimer();
+    dom.paletteContainer.innerHTML = html;
   }
 
-  function startSessionTimer() {
-    updateTimerDisplay();
-    timerHandle = setInterval(function () {
-      if (!session || session.submitted) return;
-      session.elapsedSec = Math.floor((Date.now() - session.startedAt) / 1000);
-      updateTimerDisplay();
-    }, 1000);
-  }
+  function createQuestionCardHtml(q, displayIdx) {
+    var selectedOrigIdx = state.userAnswers[q.id];
+    var isAnswered = selectedOrigIdx !== undefined;
+    var isFlagged = !!state.flaggedQuestions[q.id];
+    var isList = state.viewType === 'list';
+    var perm = getOptionsPermutation(q);
 
-  function updateTimerDisplay() {
-    var pill = $('sessionTimer');
-    if (!session) return;
-    pill.textContent = formatDuration(session.elapsedSec);
-  }
+    var optionsHtml = perm.map(function (origOptIdx, visualIdx) {
+      var optText = q.options[origOptIdx];
+      var cls = 'option-label';
+      var statusHtml = '';
+      var isThisSelected = selectedOrigIdx === origOptIdx;
+      var isThisCorrect = origOptIdx === q.correct;
 
-  function renderSession() {
-    if (!session) return;
-    var item = session.items[session.index];
-    var q = item.raw;
-    var total = session.items.length;
-
-    $('sessionCounter').textContent = 'Câu ' + (session.index + 1) + ' / ' + total;
-    $('sessionProgressFill').style.width = Math.round(((session.index + 1) / total) * 100) + '%';
-
-    var badge = SOURCE_BADGES[q.source] || SOURCE_BADGES.textbook;
-    var isFlagged = !!progress.flagged[q.id];
-    var isLocked = item.picked !== null;
-
-    var optsHtml = item.options.map(function (optText, idx) {
-      var cls = 'option-btn';
-      if (isLocked) {
-        if (idx === item.correct) cls += ' correct';
-        else if (idx === item.picked) cls += ' wrong';
+      if (isAnswered) {
+        cls += ' locked';
+        if (isThisCorrect) {
+          cls += ' correct';
+          statusHtml = '<span class="option-status">✓ Đáp án đúng</span>';
+        } else if (isThisSelected) {
+          cls += ' incorrect';
+          statusHtml = '<span class="option-status">✗ Bạn chọn</span>';
+        }
       }
+
       return (
-        '<button type="button" class="' + cls + '" data-opt="' + idx + '"' + (isLocked ? ' disabled' : '') + '>' +
-          '<span class="option-letter">' + LETTERS[idx] + '</span>' +
-          '<span>' + escapeHtml(optText) + '</span>' +
+        '<button type="button" class="' + cls + '" data-action="select" data-qid="' + escapeHtml(q.id) + '" data-opt="' + origOptIdx + '">' +
+          '<span class="option-letter">' + LETTERS[visualIdx] + '</span>' +
+          '<span class="option-text">' + escapeHtml(optText) + '</span>' +
+          statusHtml +
         '</button>'
       );
     }).join('');
 
-    var expHtml = '';
-    if (isLocked) {
-      var ok = item.picked === item.correct;
-      expHtml =
-        '<div class="explanation-box ' + (ok ? '' : 'is-wrong') + '">' +
-          '<div class="explanation-box-head">' +
-            '<span>' + (ok ? '✅ Chính xác!' : '❌ Chưa chính xác — Đáp án đúng là ' + LETTERS[item.correct]) + '</span>' +
-            '<span class="explanation-ref">' + escapeHtml(q.ref) + '</span>' +
+    var explanationHtml = '';
+    if (isAnswered) {
+      var isCorrect = selectedOrigIdx === q.correct;
+      var visualCorrectIdx = perm.indexOf(q.correct);
+      var correctLetter = LETTERS[visualCorrectIdx >= 0 ? visualCorrectIdx : q.correct];
+
+      explanationHtml =
+        '<div class="explanation-box ' + (isCorrect ? '' : 'is-wrong') + '">' +
+          '<div class="explanation-head">' +
+            '<span>' + (isCorrect ? '✅ Chính xác!' : '❌ Chưa chính xác!') + '</span>' +
+            '<span class="correct-pill">Đáp án đúng: ' + correctLetter + '</span>' +
+            '<span class="ref-pill">' + escapeHtml(q.ref) + '</span>' +
           '</div>' +
-          '<div>' + escapeHtml(q.explanation) + '</div>' +
+          '<p class="explanation-body">' +
+            '<strong>Giải thích:</strong> ' + escapeHtml(q.explanation) +
+            '<button type="button" class="retry-btn" data-action="retry" data-qid="' + escapeHtml(q.id) + '">↻ Làm lại câu này</button>' +
+          '</p>' +
         '</div>';
     }
 
-    $('questionStage').innerHTML =
-      '<div class="question-card">' +
-        '<div class="q-header">' +
+    var listFlagHtml = isList
+      ? '<button type="button" class="list-flag-btn ' + (isFlagged ? 'flagged' : '') + '" data-action="flag" data-qid="' + escapeHtml(q.id) + '">' +
+          (isFlagged ? '★ Đã lưu' : '☆ Đánh dấu') +
+        '</button>'
+      : '';
+
+    return (
+      '<article id="q-card-' + escapeHtml(q.id) + '" class="card q-card">' +
+        '<div class="q-card-header">' +
           '<div class="q-badges">' +
-            '<span class="badge ' + badge.cls + '">' + escapeHtml(badge.label) + '</span>' +
+            '<span class="q-num-badge">Câu ' + (displayIdx + 1) + '</span>' +
+            getSourceBadgeHtml(q) +
             '<span class="badge badge-topic">' + escapeHtml(q.topic) + '</span>' +
           '</div>' +
-          '<button type="button" class="flag-btn ' + (isFlagged ? 'flagged' : '') + '" id="toggleFlagBtn">' +
-            (isFlagged ? '★ Đã đánh dấu' : '☆ Đánh dấu (F)') +
-          '</button>' +
+          listFlagHtml +
         '</div>' +
-        '<h2 class="q-title">Câu ' + (session.index + 1) + ': ' + escapeHtml(q.question) + '</h2>' +
-        '<div class="options-list">' + optsHtml + '</div>' +
-        expHtml +
-        '<div class="q-nav-footer">' +
-          '<button type="button" class="btn btn-secondary" id="prevQBtn"' + (session.index === 0 ? ' disabled' : '') + '>← Câu trước</button>' +
-          '<span class="kbd-hints">Phím tắt: A–D / 1–4 chọn đáp án · ← / → chuyển câu</span>' +
-          (session.index === total - 1
-            ? '<button type="button" class="btn btn-primary" id="nextFinishBtn">Tổng kết →</button>'
-            : '<button type="button" class="btn btn-primary" id="nextQBtn">Câu tiếp →</button>') +
+        '<h2 class="q-title">' + escapeHtml(q.question) + '</h2>' +
+        '<div class="options-container">' + optionsHtml + '</div>' +
+        explanationHtml +
+      '</article>'
+    );
+  }
+
+  function renderEmptyState() {
+    return (
+      '<div class="card empty-state">' +
+        '<div class="empty-icon">' +
+          '<svg width="28" height="28" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M21 21l-6-6m2-5a7 7 0 11-14 0 7 7 0 0114 0z" /></svg>' +
         '</div>' +
-      '</div>';
-
-    // Bind events
-    $('questionStage').querySelectorAll('.option-btn').forEach(function (btn) {
-      btn.addEventListener('click', function () {
-        chooseOption(parseInt(btn.getAttribute('data-opt'), 10));
-      });
-    });
-
-    $('toggleFlagBtn').addEventListener('click', function () {
-      toggleFlag(q.id);
-      renderSession();
-    });
-
-    var prevBtn = $('prevQBtn');
-    if (prevBtn) prevBtn.addEventListener('click', function () { goQuestion(session.index - 1); });
-    var nextBtn = $('nextQBtn');
-    if (nextBtn) nextBtn.addEventListener('click', function () { goQuestion(session.index + 1); });
-    var nfBtn = $('nextFinishBtn');
-    if (nfBtn) nfBtn.addEventListener('click', submitSession);
-
-    renderPalette();
+        '<h3>Không tìm thấy câu hỏi phù hợp</h3>' +
+        '<p>Vui lòng điều chỉnh lại bộ lọc chương, chuyên đề hoặc từ khóa tìm kiếm.</p>' +
+        '<button type="button" class="nav-btn nav-btn-primary" data-action="reset-filter">Đặt lại bộ lọc về mặc định</button>' +
+      '</div>'
+    );
   }
 
-  function chooseOption(optIdx) {
-    if (!session || session.submitted) return;
-    var item = session.items[session.index];
-    if (item.picked !== null) return;
-    item.picked = optIdx;
-    recordOutcome(item.raw.id, optIdx === item.correct);
-    refreshHomeStats();
-    renderSession();
+  function renderPagedView() {
+    if (state.filteredQuestions.length === 0) {
+      dom.mainQuizContainer.innerHTML = renderEmptyState();
+      dom.pagedControls.classList.add('hidden');
+      return;
+    }
+
+    dom.pagedControls.classList.remove('hidden');
+    var q = state.filteredQuestions[state.currentIndex];
+    dom.mainQuizContainer.innerHTML = createQuestionCardHtml(q, state.currentIndex);
+
+    dom.prevBtn.disabled = state.currentIndex === 0;
+    dom.nextBtn.disabled = state.currentIndex === state.filteredQuestions.length - 1;
+
+    var isFlagged = !!state.flaggedQuestions[q.id];
+    dom.flagBtn.classList.toggle('flagged', isFlagged);
+    dom.flagBtn.innerHTML = isFlagged
+      ? '<svg width="16" height="16" fill="currentColor" viewBox="0 0 24 24"><path d="M5 5a2 2 0 012-2h10a2 2 0 012 2v16l-7-3.5L5 21V5z" /></svg><span>Đã đánh dấu</span>'
+      : '<svg width="16" height="16" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M5 5a2 2 0 012-2h10a2 2 0 012 2v16l-7-3.5L5 21V5z" /></svg><span>Đánh dấu xem lại</span>';
   }
 
-  function goQuestion(newIdx) {
-    if (!session) return;
-    if (newIdx < 0 || newIdx >= session.items.length) return;
-    session.index = newIdx;
-    renderSession();
-  }
-
-  function renderPalette() {
-    var items = session.items;
-    var answeredCount = items.filter(function (it) { return it.picked !== null; }).length;
-    $('paletteAnsweredStats').textContent = answeredCount + ' / ' + items.length + ' đã làm';
-
-    var grid = $('paletteGrid');
-    grid.innerHTML = items.map(function (it, i) {
-      var cls = 'p-cell';
-      if (i === session.index) cls += ' current';
-      if (it.picked !== null) {
-        cls += it.picked === it.correct ? ' correct' : ' wrong';
-      }
-      if (progress.flagged[it.raw.id]) cls += ' flagged';
-      return '<button type="button" class="' + cls + '" data-pidx="' + i + '">' + (i + 1) + '</button>';
+  function renderListView() {
+    if (state.filteredQuestions.length === 0) {
+      dom.mainQuizContainer.innerHTML = renderEmptyState();
+      return;
+    }
+    dom.mainQuizContainer.innerHTML = state.filteredQuestions.map(function (q, idx) {
+      return createQuestionCardHtml(q, idx);
     }).join('');
-
-    grid.querySelectorAll('.p-cell').forEach(function (cell) {
-      cell.addEventListener('click', function () {
-        goQuestion(parseInt(cell.getAttribute('data-pidx'), 10));
-      });
-    });
   }
 
-  function submitSession() {
-    if (!session || session.submitted) return;
-    stopTimer();
-    session.submitted = true;
-    session.elapsedSec = Math.floor((Date.now() - session.startedAt) / 1000);
-
-    var correctCount = 0;
-    var answeredCount = 0;
-    var wrongIds = [];
-
-    session.items.forEach(function (it) {
-      if (it.picked !== null) answeredCount += 1;
-      var ok = it.picked === it.correct;
-      if (ok) correctCount += 1;
-      else wrongIds.push(it.raw.id);
-    });
-    refreshHomeStats();
-
-    var total = session.items.length;
-    var pct = total ? Math.round((correctCount / total) * 100) : 0;
-
-    renderResult(correctCount, answeredCount, total, pct, wrongIds);
-    switchView('result');
-  }
-
-  function renderResult(correctCount, answeredCount, total, pct, wrongIds) {
-    var good = pct >= 50;
-    var html =
-      '<div class="result-hero">' +
-        '<div class="score-circle ' + (good ? '' : 'fail') + '">' +
-          '<strong>' + pct + '%</strong>' +
-          '<span>' + correctCount + ' / ' + total + ' câu đúng</span>' +
-        '</div>' +
-        '<div class="result-details">' +
-          '<h2>' + (good ? '🎯 Hoàn thành phiên luyện tập!' : '📚 Hãy ôn lại các câu chưa đúng nhé!') + '</h2>' +
-          '<div class="result-metrics">' +
-            '<span>Đã làm: <strong>' + answeredCount + ' / ' + total + ' câu</strong></span>' +
-            '<span>Đúng: <strong>' + correctCount + ' câu</strong></span>' +
-            '<span>Thời gian: <strong>' + formatDuration(session.elapsedSec) + '</strong></span>' +
-          '</div>' +
-          '<div class="result-actions">' +
-            (wrongIds.length
-              ? '<button type="button" class="btn btn-primary" id="retryWrongSessionBtn">Luyện lại ' + wrongIds.length + ' câu chưa đúng</button>'
-              : '') +
-            '<button type="button" class="btn btn-secondary" id="resultBackHomeBtn">Về trang chủ</button>' +
-          '</div>' +
-        '</div>' +
-      '</div>' +
-      '<div class="panel">' +
-        '<div class="review-toolbar">' +
-          '<h3 style="margin:0">Chi tiết phiên luyện tập</h3>' +
-          '<div class="chip-row" id="reviewFilterRow">' +
-            '<button type="button" class="chip active" data-rfilter="all">Tất cả (' + total + ')</button>' +
-            '<button type="button" class="chip" data-rfilter="wrong">Chỉ câu sai / chưa làm (' + wrongIds.length + ')</button>' +
-          '</div>' +
-        '</div>' +
-        '<div id="reviewList"></div>' +
-      '</div>';
-
-    $('resultContainer').innerHTML = html;
-
-    function drawReview(filter) {
-      var listEl = $('reviewList');
-      listEl.innerHTML = session.items.map(function (it, idx) {
-        var ok = it.picked === it.correct;
-        if (filter === 'wrong' && ok) return '';
-        var q = it.raw;
-        var optsHtml = it.options.map(function (o, oi) {
-          var cls = 'review-opt';
-          var tag = '';
-          if (oi === it.correct) { cls += ' is-correct'; tag = ' ✓ Đáp án đúng'; }
-          else if (oi === it.picked) { cls += ' is-picked-wrong'; tag = ' ✗ Bạn chọn'; }
-          return '<div class="' + cls + '"><strong>' + LETTERS[oi] + '.</strong> ' + escapeHtml(o) + '<small style="margin-left:8px;font-weight:700">' + tag + '</small></div>';
-        }).join('');
-
-        return (
-          '<div class="review-card ' + (ok ? '' : 'is-wrong') + '">' +
-            '<div style="display:flex;justify-content:space-between;gap:8px;flex-wrap:wrap;margin-bottom:6px">' +
-              '<strong>Câu ' + (idx + 1) + ' · ' + (ok ? '✅ Đúng' : (it.picked === null ? '⚠ Chưa làm' : '❌ Sai')) + '</strong>' +
-              '<span class="explanation-ref">' + escapeHtml(q.ref) + '</span>' +
-            '</div>' +
-            '<div>' + escapeHtml(q.question) + '</div>' +
-            '<div class="review-opts">' + optsHtml + '</div>' +
-            '<div style="font-size:0.86rem;color:var(--text-muted)"><strong>Giải thích:</strong> ' + escapeHtml(q.explanation) + '</div>' +
-          '</div>'
-        );
-      }).join('') || '<p style="color:var(--text-muted)">Không có câu sai nào — quá xuất sắc!</p>';
-    }
-
-    drawReview('all');
-
-    $('reviewFilterRow').querySelectorAll('.chip').forEach(function (c) {
-      c.addEventListener('click', function () {
-        $('reviewFilterRow').querySelectorAll('.chip').forEach(function (x) { x.classList.remove('active'); });
-        c.classList.add('active');
-        drawReview(c.getAttribute('data-rfilter'));
-      });
-    });
-
-    var retryBtn = $('retryWrongSessionBtn');
-    if (retryBtn) {
-      retryBtn.addEventListener('click', function () {
-        var wrongItems = session.items.filter(function (it) { return it.picked !== it.correct; }).map(function (it) { return it.raw; });
-        startCustomQuestions(wrongItems);
-      });
-    }
-    $('resultBackHomeBtn').addEventListener('click', function () { switchView('home'); });
-  }
-
-  function startCustomQuestions(rawQuestions) {
-    stopTimer();
-    session = {
-      label: 'Ôn câu sai',
-      items: shuffleArray(rawQuestions).map(function (q) { return cloneQuestionForSession(q, true); }),
-      index: 0,
-      startedAt: Date.now(),
-      elapsedSec: 0,
-      submitted: false,
-    };
-    $('sessionModeBadge').textContent = session.label;
-    switchView('session');
-    renderSession();
-    startSessionTimer();
-  }
-
-  // QUESTION BANK EXPLORER
-  function renderBankList() {
-    var query = foldVi($('bankSearchInput').value.trim());
-    var ch = $('bankChapterSelect').value;
-    var src = $('bankSourceSelect').value;
-    var showAns = $('bankShowAnswersToggle').checked;
-
-    var filtered = getFilteredPool({ chapter: ch, source: src, unit: 'all' }).filter(function (q) {
-      if (!query) return true;
-      var hay = foldVi(q.question + ' ' + q.options.join(' ') + ' ' + q.explanation + ' ' + q.topic + ' ' + q.ref);
-      return hay.indexOf(query) !== -1;
-    });
-
-    $('bankCountLabel').textContent = 'Hiển thị ' + filtered.length + ' câu';
-
-    $('bankList').innerHTML = filtered.map(function (q, idx) {
-      var badge = SOURCE_BADGES[q.source] || SOURCE_BADGES.textbook;
-      var isFlagged = !!progress.flagged[q.id];
-      var optsHtml = q.options.map(function (opt, oi) {
-        var isCor = showAns && oi === q.correct;
-        return '<div class="review-opt ' + (isCor ? 'is-correct' : '') + '"><strong>' + LETTERS[oi] + '.</strong> ' + escapeHtml(opt) + '</div>';
-      }).join('');
-
-      var expBlock = showAns
-        ? '<div class="explanation-box" style="margin-top:10px">' +
-            '<div class="explanation-box-head"><span>Giải thích</span><span class="explanation-ref">' + escapeHtml(q.ref) + '</span></div>' +
-            '<div>' + escapeHtml(q.explanation) + '</div>' +
-          '</div>'
-        : '';
-
-      return (
-        '<article class="bank-item">' +
-          '<div class="q-header">' +
-            '<div class="q-badges">' +
-              '<span class="badge ' + badge.cls + '">' + escapeHtml(badge.label) + '</span>' +
-              '<span class="badge badge-topic">' + escapeHtml(q.topic) + '</span>' +
-            '</div>' +
-            '<button type="button" class="flag-btn bank-flag ' + (isFlagged ? 'flagged' : '') + '" data-qid="' + escapeHtml(q.id) + '">' +
-              (isFlagged ? '★ Đã lưu' : '☆ Lưu câu') +
-            '</button>' +
-          '</div>' +
-          '<div class="bank-item-q">#' + (idx + 1) + '. ' + escapeHtml(q.question) + '</div>' +
-          '<div class="review-opts">' + optsHtml + '</div>' +
-          expBlock +
-        '</article>'
-      );
-    }).join('') || '<div class="panel"><p style="margin:0;color:var(--text-muted)">Không tìm thấy câu hỏi nào khớp với từ khóa tìm kiếm.</p></div>';
-
-    $('bankList').querySelectorAll('.bank-flag').forEach(function (btn) {
-      btn.addEventListener('click', function () {
-        toggleFlag(btn.getAttribute('data-qid'));
-        renderBankList();
-      });
-    });
-  }
-
-  // WIRE UP EVENTS
-  function init() {
-    populateUnitDropdown();
-    refreshHomeStats();
-    renderBankList();
-
+  function bindEvents() {
     // Theme toggle
-    $('themeToggle').addEventListener('click', function () {
+    dom.themeToggle.addEventListener('click', function () {
       var dark = document.documentElement.getAttribute('data-theme') === 'dark';
       if (dark) {
         document.documentElement.removeAttribute('data-theme');
@@ -612,182 +572,165 @@
       }
     });
 
-    // Topbar navigation
-    document.querySelectorAll('.nav-tab').forEach(function (tab) {
-      tab.addEventListener('click', function () {
-        stopTimer();
-        var target = tab.getAttribute('data-view');
-        if (target === 'bank') renderBankList();
-        switchView(target);
-      });
-    });
-    $('brandHomeBtn').addEventListener('click', function () {
-      stopTimer();
-      switchView('home');
+    // View mode (Từng câu / Tất cả)
+    dom.viewPagedBtn.addEventListener('click', function () { setViewType('paged'); });
+    dom.viewListBtn.addEventListener('click', function () { setViewType('list'); });
+
+    // Shuffle toggle
+    dom.shuffleToggle.addEventListener('click', function () {
+      state.shuffleQuestions = !state.shuffleQuestions;
+      dom.shuffleToggle.classList.toggle('active', state.shuffleQuestions);
+      dom.shuffleToggle.title = state.shuffleQuestions
+        ? 'Đang BẬT đảo ngẫu nhiên câu hỏi & đáp án (nhấn để tắt)'
+        : 'Đang TẮT đảo ngẫu nhiên câu hỏi & đáp án (nhấn để bật)';
+      state.optionsPermutation = {};
+      state.shuffledOrderIds = null;
+      state.currentIndex = 0;
+      applyFilters(true);
+      renderApp();
     });
 
-    // Source filter
-    $('sourceFilter').querySelectorAll('.chip').forEach(function (chip) {
-      chip.addEventListener('click', function () {
-        $('sourceFilter').querySelectorAll('.chip').forEach(function (x) { x.classList.remove('active'); });
-        chip.classList.add('active');
-        config.source = chip.getAttribute('data-source');
-        if (config.source !== 'lms' && config.source !== 'all') {
-          config.unit = 'all';
-          $('lmsUnitSelect').value = 'all';
-        }
-        if (config.source === 'bank270' && config.chapter !== 'all' && config.chapter !== 'bank270') {
-          config.chapter = 'all';
-          $('chapterFilter').querySelectorAll('.chip').forEach(function (x) {
-            x.classList.toggle('active', x.getAttribute('data-chapter') === 'all');
-          });
-        } else if ((config.source === 'lms' || config.source === 'extended') && config.chapter === 'bank270') {
-          config.chapter = 'all';
-          $('chapterFilter').querySelectorAll('.chip').forEach(function (x) {
-            x.classList.toggle('active', x.getAttribute('data-chapter') === 'all');
-          });
-        }
-        updatePoolPreview();
-      });
-    });
-
-    // Chapter filter
-    $('chapterFilter').querySelectorAll('.chip').forEach(function (chip) {
-      chip.addEventListener('click', function () {
-        $('chapterFilter').querySelectorAll('.chip').forEach(function (x) { x.classList.remove('active'); });
-        chip.classList.add('active');
-        config.chapter = chip.getAttribute('data-chapter');
-        $('lmsUnitSelect').value = 'all';
-        config.unit = 'all';
-        if (config.chapter === 'bank270' && (config.source === 'lms' || config.source === 'extended')) {
-          config.source = 'all';
-          $('sourceFilter').querySelectorAll('.chip').forEach(function (x) {
-            x.classList.toggle('active', x.getAttribute('data-source') === 'all');
-          });
-        } else if (config.chapter !== 'all' && config.chapter !== 'bank270' && config.source === 'bank270') {
-          config.source = 'all';
-          $('sourceFilter').querySelectorAll('.chip').forEach(function (x) {
-            x.classList.toggle('active', x.getAttribute('data-source') === 'all');
-          });
-        }
-        updatePoolPreview();
-      });
-    });
-
-    $('lmsUnitSelect').addEventListener('change', function (e) {
-      config.unit = e.target.value;
-      if (config.unit !== 'all') {
-        config.source = 'lms';
-        $('sourceFilter').querySelectorAll('.chip').forEach(function (x) {
-          x.classList.toggle('active', x.getAttribute('data-source') === 'lms');
-        });
+    // Reset all progress
+    dom.resetBtn.addEventListener('click', function () {
+      if (!confirm('Bạn có chắc muốn làm lại từ đầu và xóa toàn bộ câu trả lời & đánh dấu hiện tại?')) return;
+      state.userAnswers = {};
+      state.flaggedQuestions = {};
+      saveState();
+      if (state.groupFilter === 'wrong' || state.groupFilter === 'saved') {
+        resetFilter();
+      } else {
+        renderApp();
       }
-      updatePoolPreview();
     });
 
-    // Start buttons
-    $('startCustomSessionBtn').addEventListener('click', function () {
-      startSession({
-        source: config.source,
-        chapter: config.chapter,
-        unit: config.unit,
-        count: $('countSelect').value,
-        shuffleQuestions: $('shuffleQuestionsToggle').checked,
-        shuffleOptions: $('shuffleOptionsToggle').checked,
-      });
+    // Filter 1: Group / Source
+    dom.groupSelect.addEventListener('change', function (e) {
+      state.groupFilter = e.target.value;
+      state.chapterFilter = 'all';
+      state.categoryFilter = 'all';
+      state.currentIndex = 0;
+      populateChapterFilter();
+      populateCategoryFilter();
+      applyFilters(true);
+      renderApp();
     });
 
-    $('quickPracticeBank270Btn').addEventListener('click', function () {
-      startSession({
-        label: 'Ngân hàng đề 270',
-        source: 'bank270',
-        chapter: 'all',
-        unit: 'all',
-        count: 'all',
-        shuffleQuestions: false,
-        shuffleOptions: true,
-      });
+    // Filter 2: Chapter
+    dom.chapterSelect.addEventListener('change', function (e) {
+      state.chapterFilter = e.target.value;
+      state.categoryFilter = 'all';
+      state.currentIndex = 0;
+      populateCategoryFilter();
+      applyFilters(true);
+      renderApp();
     });
 
-    $('quickPracticeLmsBtn').addEventListener('click', function () {
-      startSession({
-        label: 'LMS PTIT Gốc',
-        source: 'lms',
-        chapter: 'all',
-        unit: 'all',
-        count: 'all',
-        shuffleQuestions: false,
-        shuffleOptions: true,
-      });
+    // Filter 3: Sub-category
+    dom.categoryFilter.addEventListener('change', function (e) {
+      state.categoryFilter = e.target.value;
+      state.currentIndex = 0;
+      applyFilters(true);
+      renderApp();
     });
 
-    $('quickPractice40Btn').addEventListener('click', function () {
-      startSession({
-        label: 'Luyện nhanh 40 câu',
-        source: 'all',
-        chapter: 'all',
-        unit: 'all',
-        count: '40',
-        shuffleQuestions: true,
-        shuffleOptions: true,
-      });
+    // Filter 4: Search
+    dom.searchInput.addEventListener('input', function (e) {
+      state.searchQuery = e.target.value.trim();
+      state.currentIndex = 0;
+      applyFilters(true);
+      renderApp();
     });
 
-    $('quickWrongBtn').addEventListener('click', function () {
-      startSession({
-        label: 'Ôn câu sai',
-        source: 'wrong',
-        chapter: 'all',
-        unit: 'all',
-        count: 'all',
-        shuffleQuestions: true,
-        shuffleOptions: true,
-      });
+    // Paged navigation buttons
+    dom.prevBtn.addEventListener('click', function () {
+      if (state.currentIndex > 0) {
+        state.currentIndex -= 1;
+        renderApp();
+        scrollToQuestion(true);
+      }
     });
 
-    $('resetProgressBtn').addEventListener('click', function () {
-      if (!confirm('Xóa toàn bộ tiến độ học tập, câu sai và câu đánh dấu đã lưu trên trình duyệt?')) return;
-      progress = { mastered: {}, wrong: {}, flagged: {}, totalAnswered: 0, totalCorrect: 0 };
-      saveProgress();
-      refreshHomeStats();
-      renderBankList();
+    dom.nextBtn.addEventListener('click', function () {
+      if (state.currentIndex < state.filteredQuestions.length - 1) {
+        state.currentIndex += 1;
+        renderApp();
+        scrollToQuestion(true);
+      }
     });
 
-    $('exitSessionBtn').addEventListener('click', function () {
-      stopTimer();
-      session = null;
-      switchView('home');
+    dom.flagBtn.addEventListener('click', function () {
+      var q = state.filteredQuestions[state.currentIndex];
+      if (q) toggleQuestionFlag(q.id);
     });
 
-    $('finishSessionBtn').addEventListener('click', submitSession);
+    dom.filterWrongBtn.addEventListener('click', filterWrongOnly);
 
-    // Bank search / filter
-    $('bankSearchInput').addEventListener('input', renderBankList);
-    $('bankChapterSelect').addEventListener('change', renderBankList);
-    $('bankSourceSelect').addEventListener('change', renderBankList);
-    $('bankShowAnswersToggle').addEventListener('change', renderBankList);
+    // Delegated clicks inside quiz cards (select option, retry, list flag, reset filter)
+    dom.mainQuizContainer.addEventListener('click', function (e) {
+      var target = e.target.closest('[data-action]');
+      if (!target) return;
+      var action = target.getAttribute('data-action');
+      var qId = target.getAttribute('data-qid');
+      if (action === 'select') {
+        selectOption(qId, parseInt(target.getAttribute('data-opt'), 10));
+      } else if (action === 'retry') {
+        retryQuestion(qId);
+      } else if (action === 'flag') {
+        toggleQuestionFlag(qId);
+      } else if (action === 'reset-filter') {
+        resetFilter();
+      }
+    });
 
-    // Keyboard shortcuts during practice session
+    // Delegated clicks inside question palette
+    dom.paletteContainer.addEventListener('click', function (e) {
+      var btn = e.target.closest('[data-pidx]');
+      if (!btn) return;
+      var idx = parseInt(btn.getAttribute('data-pidx'), 10);
+      state.currentIndex = idx;
+      if (state.viewType === 'list') {
+        var q = state.filteredQuestions[idx];
+        var card = q ? $('q-card-' + q.id) : null;
+        if (card) card.scrollIntoView({ behavior: 'smooth', block: 'center' });
+      } else {
+        renderApp();
+        scrollToQuestion(true);
+      }
+    });
+
+    // Keyboard shortcuts in paged mode
     document.addEventListener('keydown', function (e) {
-      if (!$('view-session').classList.contains('active') || !session || session.submitted) return;
       var tag = (e.target && e.target.tagName) ? e.target.tagName.toLowerCase() : '';
       if (tag === 'input' || tag === 'select' || tag === 'textarea') return;
+      if (state.viewType !== 'paged') return;
 
       var key = e.key.toLowerCase();
-      var map = { '1': 0, '2': 1, '3': 2, '4': 3, a: 0, b: 1, c: 2, d: 3 };
-      if (key in map) {
-        e.preventDefault();
-        chooseOption(map[key]);
-      } else if (key === 'arrowright' || key === 'enter') {
-        if (session.index < session.items.length - 1) goQuestion(session.index + 1);
-      } else if (key === 'arrowleft') {
-        if (session.index > 0) goQuestion(session.index - 1);
+      if (key === 'arrowleft') {
+        dom.prevBtn.click();
+      } else if (key === 'arrowright') {
+        dom.nextBtn.click();
       } else if (key === 'f') {
-        toggleFlag(session.items[session.index].raw.id);
-        renderSession();
+        dom.flagBtn.click();
+      } else {
+        var map = { '1': 0, '2': 1, '3': 2, '4': 3, a: 0, b: 1, c: 2, d: 3 };
+        if (key in map) {
+          var currentQ = state.filteredQuestions[state.currentIndex];
+          if (currentQ) {
+            var perm = getOptionsPermutation(currentQ);
+            selectOption(currentQ.id, perm[map[key]]);
+          }
+        }
       }
     });
   }
 
-  document.addEventListener('DOMContentLoaded', init);
+  document.addEventListener('DOMContentLoaded', function () {
+    initDom();
+    loadSavedState();
+    populateChapterFilter();
+    populateCategoryFilter();
+    applyFilters(true);
+    bindEvents();
+    renderApp();
+  });
 })();
