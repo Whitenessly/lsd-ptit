@@ -4,7 +4,7 @@
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title>Ôn thi Lịch sử Đảng CSVN (BAS1153) — PTIT Quiz Bank</title>
-  <meta name="description" content="Hệ thống luyện thi trắc nghiệm môn Lịch sử Đảng Cộng sản Việt Nam (BAS1153 - PTIT): tổng hợp đầy đủ câu hỏi LMS, Giáo trình PTIT và Slide 11 video bài giảng." />
+  <meta name="description" content="Hệ thống luyện tập trắc nghiệm môn Lịch sử Đảng Cộng sản Việt Nam (BAS1153 - PTIT): tổng hợp 491 câu hỏi từ LMS PTIT, Giáo trình, Video bài giảng và Ngân hàng 270 câu ôn tập." />
   <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%23b91c1c'/%3E%3Cpolygon points='32,12 37.9,24.6 51.8,26.3 41.5,35.9 44.2,49.6 32,42.8 19.8,49.6 22.5,35.9 12.2,26.3 26.1,24.6' fill='%23fde047'/%3E%3C/svg%3E" />
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
@@ -28,13 +28,13 @@
         <span class="brand-badge" aria-hidden="true">★</span>
         <span class="brand-text">
           <strong>Lịch sử Đảng CSVN</strong>
-          <small>PTIT · BAS1153 · 221 câu hỏi</small>
+          <small>PTIT · BAS1153 · 491 câu hỏi</small>
         </span>
       </button>
 
       <nav class="nav-tabs" aria-label="Điều hướng chính">
-        <button type="button" class="nav-tab active" data-view="home">Trang chủ &amp; Đề thi</button>
-        <button type="button" class="nav-tab" data-view="bank">Tra cứu 221 câu</button>
+        <button type="button" class="nav-tab active" data-view="home">Trang chủ &amp; Luyện tập</button>
+        <button type="button" class="nav-tab" data-view="bank">Tra cứu 491 câu</button>
       </nav>
 
       <div class="topbar-actions">
@@ -51,18 +51,21 @@
     <section id="view-home" class="view active">
       <div class="hero-card">
         <div class="hero-copy">
-          <div class="hero-pill">Hệ thống ôn tập toàn diện · Học kỳ PTIT</div>
+          <div class="hero-pill">Hệ thống luyện tập trắc nghiệm · Học kỳ PTIT</div>
           <h1>Ngân hàng Trắc nghiệm <span>Lịch sử Đảng Cộng sản Việt Nam</span></h1>
           <p>
-            Tổng hợp <strong>99 câu LMS PTIT gốc</strong> (từ 100 câu trên LMS, đã chuẩn hóa 1 câu trùng lặp) kết hợp
-            <strong>122 câu hỏi mới</strong> biên soạn sát <em>Giáo trình PTIT (2021)</em> và <em>11 video bài giảng</em> từ Chương nhập môn đến Đại hội XIII &amp; Kết luận.
+            Tổng hợp <strong>99 câu LMS PTIT gốc</strong>, <strong>122 câu Giáo trình PTIT &amp; 11 video bài giảng</strong>,
+            cùng bộ <strong>270 câu Ngân hàng đề ôn tập</strong> — kiểm tra đáp án &amp; xem giải thích tức thì trên <strong>491 câu hỏi</strong>.
           </p>
           <div class="hero-quick-actions">
-            <button type="button" class="btn btn-primary btn-lg" id="quickMock40Btn">
-              Thi thử 40 câu (45 phút)
+            <button type="button" class="btn btn-primary btn-lg" id="quickPracticeBank270Btn">
+              Luyện 270 câu Ngân hàng đề
             </button>
             <button type="button" class="btn btn-secondary btn-lg" id="quickPracticeLmsBtn">
-              Ôn 99 câu LMS gốc
+              Luyện 99 câu LMS gốc
+            </button>
+            <button type="button" class="btn btn-secondary btn-lg" id="quickPractice40Btn">
+              Luyện nhanh 40 câu
             </button>
             <button type="button" class="btn btn-ghost btn-lg" id="quickWrongBtn" disabled>
               Ôn câu sai (0)
@@ -73,7 +76,7 @@
         <div class="hero-stats-grid">
           <div class="stat-tile">
             <span class="stat-label">Đã làm đúng</span>
-            <strong class="stat-value" id="statMastered">0 / 221</strong>
+            <strong class="stat-value" id="statMastered">0 / 491</strong>
             <div class="mini-progress"><div class="mini-progress-fill" id="statMasteredBar" style="width:0%"></div></div>
           </div>
           <div class="stat-tile">
@@ -98,32 +101,15 @@
         <!-- CONFIGURATOR -->
         <div class="panel config-panel">
           <div class="panel-header">
-            <h2>Thiết lập phiên học / đề thi tùy chọn</h2>
-            <span class="panel-badge">Tùy chỉnh linh hoạt</span>
+            <h2>Thiết lập phiên luyện tập</h2>
+            <span class="panel-badge">Kiểm tra đáp án tức thì</span>
           </div>
 
           <div class="config-group">
-            <span class="config-label">1. Chế độ làm bài</span>
-            <div class="segmented-grid cols-3" id="modeSelect">
-              <button type="button" class="seg-card active" data-mode="practice">
-                <strong>Luyện tập</strong>
-                <span>Hiện đáp án &amp; giải thích ngay</span>
-              </button>
-              <button type="button" class="seg-card" data-mode="exam">
-                <strong>Thi thử</strong>
-                <span>Tính giờ &amp; chấm điểm thang 10</span>
-              </button>
-              <button type="button" class="seg-card" data-mode="flashcard">
-                <strong>Flashcard</strong>
-                <span>Lật thẻ nhớ nhanh sự kiện</span>
-              </button>
-            </div>
-          </div>
-
-          <div class="config-group">
-            <span class="config-label">2. Nguồn câu hỏi</span>
+            <span class="config-label">1. Bộ câu hỏi / Nguồn</span>
             <div class="chip-row" id="sourceFilter">
-              <button type="button" class="chip active" data-source="all">Tất cả (221)</button>
+              <button type="button" class="chip active" data-source="all">Tất cả (491)</button>
+              <button type="button" class="chip" data-source="bank270">Ngân hàng đề 270 (270)</button>
               <button type="button" class="chip" data-source="lms">LMS gốc (99)</button>
               <button type="button" class="chip" data-source="extended">Giáo trình &amp; Video (122)</button>
               <button type="button" class="chip" data-source="wrong">Câu từng sai (<span id="chipWrongNum">0</span>)</button>
@@ -132,13 +118,13 @@
           </div>
 
           <div class="config-group">
-            <span class="config-label">3. Phạm vi chương / bài học</span>
+            <span class="config-label">2. Phạm vi chương / bài học</span>
             <div class="chip-row" id="chapterFilter">
               <button type="button" class="chip active" data-chapter="all">Tất cả chương</button>
-              <button type="button" class="chip" data-chapter="intro">Nhập môn (15)</button>
-              <button type="button" class="chip" data-chapter="ch1">Chương I · 1930–1945 (60)</button>
-              <button type="button" class="chip" data-chapter="ch2">Chương II · 1945–1975 (65)</button>
-              <button type="button" class="chip" data-chapter="ch3">Chương III · 1975–nay (81)</button>
+              <button type="button" class="chip" data-chapter="intro">Nhập môn (25)</button>
+              <button type="button" class="chip" data-chapter="ch1">Chương I · 1930–1945 (134)</button>
+              <button type="button" class="chip" data-chapter="ch2">Chương II · 1945–1975 (183)</button>
+              <button type="button" class="chip" data-chapter="ch3">Chương III · 1975–nay (149)</button>
             </div>
           </div>
 
@@ -151,18 +137,18 @@
 
           <div class="config-row-split">
             <div class="config-group">
-              <label class="config-label" for="countSelect">4. Số lượng câu</label>
+              <label class="config-label" for="countSelect">3. Số lượng câu</label>
               <select id="countSelect" class="select-input">
                 <option value="15">15 câu</option>
                 <option value="30">30 câu</option>
-                <option value="40" selected>40 câu (Đề thi chuẩn)</option>
-                <option value="60">60 câu (Thi thử mở rộng)</option>
+                <option value="40" selected>40 câu</option>
+                <option value="60">60 câu</option>
                 <option value="all">Toàn bộ câu khớp bộ lọc</option>
               </select>
             </div>
 
             <div class="config-group">
-              <span class="config-label">Tùy chọn trộn đề</span>
+              <span class="config-label">Tùy chọn trộn câu</span>
               <div class="toggle-stack">
                 <label class="switch-row" for="shuffleQuestionsToggle">
                   <input type="checkbox" id="shuffleQuestionsToggle" checked />
@@ -178,10 +164,10 @@
 
           <div class="config-footer">
             <div class="pool-preview">
-              Có <strong id="matchingPoolCount">221</strong> câu phù hợp bộ lọc hiện tại
+              Có <strong id="matchingPoolCount">491</strong> câu phù hợp bộ lọc hiện tại
             </div>
             <button type="button" class="btn btn-primary btn-lg" id="startCustomSessionBtn">
-              Bắt đầu ngay →
+              Bắt đầu luyện tập →
             </button>
           </div>
         </div>
@@ -198,16 +184,16 @@
           <div class="info-callout">
             <strong>Mẹo ôn thi PTIT hiệu quả</strong>
             <ul>
-              <li>Làm hết <strong>99 câu LMS gốc</strong> để nắm chắc form đề điểm quá trình trên hệ thống.</li>
-              <li>Chú ý câu <strong>Q89 (WTO)</strong>: trên LMS đáp án chấm là <code>2006</code> (năm ký kết nạp 11/2006), còn chính thức là thành viên từ <code>11/1/2007</code>.</li>
-              <li>Ôn kỹ <strong>Chương nhập môn</strong> và <strong>ĐH IX–XIII</strong> trong phần mở rộng vì đề thi cuối kỳ thường hỏi thêm khái niệm Cương lĩnh, 3 bước đột phá, NQ 04/XII (27 biểu hiện), NQ 36/XII (kinh tế biển).</li>
+              <li>Làm hết <strong>99 câu LMS gốc</strong> để nắm chắc form đề điểm quá trình, sau đó luyện tiếp bộ <strong>270 câu Ngân hàng đề</strong> để phủ rộng kiến thức trắc nghiệm.</li>
+              <li>Chú ý câu <strong>WTO</strong> (LMS Q89 &amp; NH 270 Câu 242): đáp án chấm là <code>2006</code> (năm ký kết nạp 11/2006), còn chính thức có hiệu lực từ <code>11/1/2007</code>.</li>
+              <li>Ôn kỹ <strong>Chương nhập môn</strong> và <strong>ĐH IX–XIII</strong> trong phần Giáo trình &amp; Video vì đề cuối kỳ thường hỏi thêm khái niệm Cương lĩnh, 3 bước đột phá, NQ 04/XII (27 biểu hiện), NQ 36/XII (kinh tế biển).</li>
             </ul>
           </div>
         </aside>
       </div>
     </section>
 
-    <!-- VIEW 2: QUIZ / FLASHCARD SESSION -->
+    <!-- VIEW 2: PRACTICE SESSION -->
     <section id="view-session" class="view">
       <div class="session-topbar">
         <button type="button" class="btn btn-ghost btn-sm" id="exitSessionBtn">← Thoát phiên</button>
@@ -217,7 +203,7 @@
         </div>
         <div class="session-right">
           <div class="timer-pill" id="sessionTimer">00:00</div>
-          <button type="button" class="btn btn-primary btn-sm" id="finishSessionBtn">Nộp bài</button>
+          <button type="button" class="btn btn-primary btn-sm" id="finishSessionBtn">Kết thúc &amp; Tổng kết</button>
         </div>
       </div>
 
@@ -231,11 +217,12 @@
         <aside class="palette-panel" id="palettePanel">
           <div class="palette-head">
             <h3>Bảng câu hỏi</h3>
-            <span class="palette-stats" id="paletteAnsweredStats">0 / 0 đã chọn</span>
+            <span class="palette-stats" id="paletteAnsweredStats">0 / 0 đã làm</span>
           </div>
           <div class="palette-legend">
             <span><i class="dot dot-current"></i> Đang xem</span>
-            <span><i class="dot dot-answered"></i> Đã chọn</span>
+            <span><i class="dot dot-correct"></i> Đúng</span>
+            <span><i class="dot dot-wrong"></i> Sai</span>
             <span><i class="dot dot-flag"></i> Đánh dấu</span>
           </div>
           <div class="palette-grid" id="paletteGrid"></div>
@@ -260,21 +247,22 @@
         </div>
         <div class="bank-filters-row">
           <select id="bankChapterSelect" aria-label="Lọc theo chương" class="select-input">
-            <option value="all">Tất cả chương (221)</option>
-            <option value="intro">Chương nhập môn (15)</option>
-            <option value="ch1">Chương I · 1930–1945 (60)</option>
-            <option value="ch2">Chương II · 1945–1975 (65)</option>
-            <option value="ch3">Chương III &amp; Kết luận · 1975–nay (81)</option>
+            <option value="all">Tất cả chương (491)</option>
+            <option value="intro">Chương nhập môn (25)</option>
+            <option value="ch1">Chương I · 1930–1945 (134)</option>
+            <option value="ch2">Chương II · 1945–1975 (183)</option>
+            <option value="ch3">Chương III &amp; Kết luận · 1975–nay (149)</option>
           </select>
           <select id="bankSourceSelect" aria-label="Lọc theo nguồn câu hỏi" class="select-input">
-            <option value="all">Mọi nguồn (LMS + Giáo trình + Video)</option>
+            <option value="all">Mọi nguồn (491 câu)</option>
+            <option value="bank270">Chỉ Ngân hàng đề 270 câu (270)</option>
             <option value="lms">Chỉ câu LMS gốc (99)</option>
             <option value="textbook">Chỉ Giáo trình PTIT (65)</option>
             <option value="video">Chỉ Slide Video LMS (57)</option>
             <option value="flagged">Chỉ câu đã đánh dấu ⭐</option>
             <option value="wrong">Chỉ câu từng làm sai</option>
           </select>
-          <div class="bank-count-pill" id="bankCountLabel">Hiển thị 221 câu</div>
+          <div class="bank-count-pill" id="bankCountLabel">Hiển thị 491 câu</div>
         </div>
       </div>
       <div class="bank-list" id="bankList"></div>
@@ -283,8 +271,8 @@
 
   <footer class="footer">
     <div class="container footer-inner">
-      <span>BAS1153 · Lịch sử Đảng Cộng sản Việt Nam — Biên soạn phục vụ sinh viên PTIT ôn thi</span>
-      <span>Nguồn: LMS PTIT (100 câu) · Giáo trình Khoa Cơ bản I (2021) · 11 Video bài giảng</span>
+      <span>BAS1153 · Lịch sử Đảng Cộng sản Việt Nam — Biên soạn phục vụ sinh viên PTIT ôn tập</span>
+      <span>Nguồn: LMS PTIT (99 câu) · Giáo trình &amp; 11 Video (122 câu) · Ngân hàng đề ôn tập (270 câu)</span>
     </div>
   </footer>
 

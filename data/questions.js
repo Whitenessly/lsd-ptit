@@ -3,7 +3,7 @@ window.LSD_META = {
   "courseCode": "BAS1153",
   "courseName": "Lịch sử Đảng Cộng sản Việt Nam",
   "institution": "Học viện Công nghệ Bưu chính Viễn thông (PTIT)",
-  "totalQuestions": 221,
+  "totalQuestions": 491,
   "lmsOriginalCount": 100,
   "lmsUniqueCount": 99,
   "extendedCount": 122,
@@ -74,7 +74,8 @@ window.LSD_META = {
       "id": "unit_296",
       "label": "Chương III · Ôn tập 4 (2006 – 2021)"
     }
-  ]
+  ],
+  "bank270Count": 270
 };
 
 window.LSD_QUESTIONS = [
@@ -3811,5 +3812,4595 @@ window.LSD_QUESTIONS = [
     "correct": 0,
     "ref": "Giáo trình PTIT (Chương 3, tr. 96–152)",
     "explanation": "Từ Đại hội VI (12/1986) khởi xướng Đổi mới đến Đại hội XIII (1/2021), các kỳ Đại hội Đảng diễn ra đều đặn theo chu kỳ 5 năm một lần: 1986, 1991, 1996, 2001, 2006, 2011, 2016, 2021."
+  },
+  {
+    "id": "bank-001",
+    "bankNum": 1,
+    "chapter": "intro",
+    "source": "bank270",
+    "topic": "Chương nhập môn · Ngân hàng 270 câu",
+    "question": "Điền từ còn thiếu vào chỗ trống: “Đảng Cộng sản Việt Nam là đội tiền phong của giai cấp công nhân, đồng thời là đội tiền phong của nhân dân lao động và của dân tộc Việt Nam, đại biểu trung thành lợi ích của giai cấp công nhân, nhân dân lao động và của dân tộc. Đảng lấy chủ nghĩa Mác - Lênin và Tư tưởng Hồ Chí Minh làm nền tảng tư tưởng, kim chỉ nam cho hành động, lấy …… làm nguyên tắc tổ chức cơ bản” (Văn kiện Đại hội XI của Đảng)",
+    "options": [
+      "Phê bình và tự phê bình",
+      "Tập trung dân chủ",
+      "Đoàn kết thống nhất trong Đảng",
+      "Kỷ luật nghiêm minh, tự giác"
+    ],
+    "correct": 1,
+    "ref": "Ngân hàng 270 câu ôn tập LSĐ (Câu 1/270)",
+    "explanation": "Đáp án đúng theo bộ Ngân hàng 270 câu ôn tập môn Lịch sử Đảng là: \"Tập trung dân chủ\"."
+  },
+  {
+    "id": "bank-002",
+    "bankNum": 2,
+    "chapter": "intro",
+    "source": "bank270",
+    "topic": "Chương nhập môn · Ngân hàng 270 câu",
+    "question": "Đối tượng nghiên cứu của khoa học Lịch sử Đảng Cộng sản Việt Nam là:",
+    "options": [
+      "Các cán bộ, đảng viên Đảng Cộng sản Việt Nam",
+      "Những mặt hạn chế trong quá trình lãnh đạo của Đảng",
+      "Sự ra đời, phát triển và hoạt động lãnh đạo của Đảng qua các thời kỳ lịch sử",
+      "Các văn kiện của Đảng chuẩn bị được lưu hành"
+    ],
+    "correct": 2,
+    "ref": "Ngân hàng 270 câu ôn tập LSĐ (Câu 2/270)",
+    "explanation": "Đáp án đúng theo bộ Ngân hàng 270 câu ôn tập môn Lịch sử Đảng là: \"Sự ra đời, phát triển và hoạt động lãnh đạo của Đảng qua các thời kỳ lịch sử\"."
+  },
+  {
+    "id": "bank-003",
+    "bankNum": 3,
+    "chapter": "intro",
+    "source": "bank270",
+    "topic": "Chương nhập môn · Ngân hàng 270 câu",
+    "question": "Là một ngành của khoa học lịch sử, Lịch sử Đảng Cộng sản Việt Nam có các chức năng, nhiệm vụ của khoa học lịch sử, đồng thời còn có thêm các chức năng nổi bật khác là:",
+    "options": [
+      "Chức năng nhận thức, điều tiết, chọn lọc và tìm kiếm",
+      "Chức năng nhận thức, giáo dục, dự báo và phê phán",
+      "Chức năng tuyên truyền, phổ cập, giáo huấn và phổ quát",
+      "Chức năng giáo dục, sàng lọc, tuyên truyền và tìm kiếm"
+    ],
+    "correct": 1,
+    "ref": "Ngân hàng 270 câu ôn tập LSĐ (Câu 3/270)",
+    "explanation": "Đáp án đúng theo bộ Ngân hàng 270 câu ôn tập môn Lịch sử Đảng là: \"Chức năng nhận thức, giáo dục, dự báo và phê phán\"."
+  },
+  {
+    "id": "bank-004",
+    "bankNum": 4,
+    "chapter": "intro",
+    "source": "bank270",
+    "topic": "Chương nhập môn · Ngân hàng 270 câu",
+    "question": "Một trong những nhiệm vụ hàng đầu khi nghiên cứu khoa học Lịch sử Đảng Cộng sản Việt Nam là:",
+    "options": [
+      "Khẳng định, chứng minh giá trị khoa học của những mục tiêu chiến lược và sách lược cách mạng mà Đảng đề ra trong cương lĩnh",
+      "Làm cho người học hiểu được quyền lực của Đảng, từ đó thêm trung thành với đường lối lãnh đạo của Đảng",
+      "Chọn lọc ra những sự kiện lịch sử nổi bật để tái hiện lại sự thành công trong quá trình lãnh đạo của Đảng",
+      "Tìm hiểu về lịch sử ra đời của đảng cộng sản trên thế giới"
+    ],
+    "correct": 0,
+    "ref": "Ngân hàng 270 câu ôn tập LSĐ (Câu 4/270)",
+    "explanation": "Đáp án đúng theo bộ Ngân hàng 270 câu ôn tập môn Lịch sử Đảng là: \"Khẳng định, chứng minh giá trị khoa học của những mục tiêu chiến lược và sách lược cách mạng mà Đảng đề ra trong cương lĩnh\"."
+  },
+  {
+    "id": "bank-005",
+    "bankNum": 5,
+    "chapter": "intro",
+    "source": "bank270",
+    "topic": "Chương nhập môn · Ngân hàng 270 câu",
+    "question": "Trong phương pháp nghiên cứu, học tập môn học Lịch sử Đảng Cộng sản Việt Nam cần phải dựa trên phương pháp luận khoa học mác-xít, đồng thời phải nắm vững chủ nghĩa nào dưới đây để xem xét và nhận thức lịch sử một cách khách quan, trung thực và đúng quy luật?",
+    "options": [
+      "Chủ nghĩa duy vật biện chứng và chủ nghĩa duy vật lịch sử",
+      "Chủ nghĩa duy vật và chủ nghĩa duy tâm",
+      "Chủ nghĩa duy lý và chủ nghĩa duy vật biện chứng",
+      "Chủ nghĩa duy lý và chủ nghĩa duy vật lịch sử"
+    ],
+    "correct": 0,
+    "ref": "Ngân hàng 270 câu ôn tập LSĐ (Câu 5/270)",
+    "explanation": "Đáp án đúng theo bộ Ngân hàng 270 câu ôn tập môn Lịch sử Đảng là: \"Chủ nghĩa duy vật biện chứng và chủ nghĩa duy vật lịch sử\"."
+  },
+  {
+    "id": "bank-006",
+    "bankNum": 6,
+    "chapter": "intro",
+    "source": "bank270",
+    "topic": "Chương nhập môn · Ngân hàng 270 câu",
+    "question": "Tại sao khi nghiên cứu, học tập Lịch sử Đảng Cộng sản Việt Nam lại cần phải nhận thức và vận dụng chủ nghĩa duy vật lịch sử?",
+    "options": [
+      "Để thấy được sự ưu việt của Đảng Cộng sản Việt Nam so với các đảng phái ở phương Tây",
+      "Để nhận thức tiến trình cách mạng do Đảng Cộng sản Việt Nam lãnh đạo",
+      "Để hiểu được sứ mệnh lịch sử của giai cấp nông dân trong lãnh đạo cách mạng",
+      "Để hiểu vì sao cách mạng giải phóng dân tộc ở Việt Nam đi theo con đường tư sản"
+    ],
+    "correct": 1,
+    "ref": "Ngân hàng 270 câu ôn tập LSĐ (Câu 6/270)",
+    "explanation": "Đáp án đúng theo bộ Ngân hàng 270 câu ôn tập môn Lịch sử Đảng là: \"Để nhận thức tiến trình cách mạng do Đảng Cộng sản Việt Nam lãnh đạo\"."
+  },
+  {
+    "id": "bank-007",
+    "bankNum": 7,
+    "chapter": "intro",
+    "source": "bank270",
+    "topic": "Chương nhập môn · Ngân hàng 270 câu",
+    "question": "Trong nghiên cứu Lịch sử Đảng Cộng sản Việt Nam, khi xem xét, đối chiếu các hiện tượng lịch sử trong hình thức tổng quát nhằm mục đích vạch ra bản chất, quy luật, khuynh hướng chung trong sự vận động của sự vật thì đó là cách nghiên cứu dựa trên:",
+    "options": [
+      "Phương pháp lịch sử",
+      "Phương pháp chọn lọc",
+      "Phương pháp làm việc nhóm",
+      "Phương pháp logic"
+    ],
+    "correct": 3,
+    "ref": "Ngân hàng 270 câu ôn tập LSĐ (Câu 7/270)",
+    "explanation": "Đáp án đúng theo bộ Ngân hàng 270 câu ôn tập môn Lịch sử Đảng là: \"Phương pháp logic\"."
+  },
+  {
+    "id": "bank-008",
+    "bankNum": 8,
+    "chapter": "intro",
+    "source": "bank270",
+    "topic": "Chương nhập môn · Ngân hàng 270 câu",
+    "question": "Cần phải coi trọng phương pháp tổng kết thực tiễn lịch sử gắn với nghiên cứu lý luận trong nghiên cứu Lịch sử Đảng Cộng sản Việt Nam để:",
+    "options": [
+      "Làm rõ kinh nghiệm, bài học, quy luật phát triển của cách mạng Việt Nam",
+      "Làm hài lòng người dân trong quá trình lãnh đạo cách mạng của Đảng",
+      "Dễ dàng thống kê những thành tựu mà Đảng đạt được trong lãnh đạo cách mạng",
+      "Chứng tỏ sự linh hoạt trong các bước đề ra đường lối, chủ trương của Đảng"
+    ],
+    "correct": 0,
+    "ref": "Ngân hàng 270 câu ôn tập LSĐ (Câu 8/270)",
+    "explanation": "Đáp án đúng theo bộ Ngân hàng 270 câu ôn tập môn Lịch sử Đảng là: \"Làm rõ kinh nghiệm, bài học, quy luật phát triển của cách mạng Việt Nam\"."
+  },
+  {
+    "id": "bank-009",
+    "bankNum": 9,
+    "chapter": "intro",
+    "source": "bank270",
+    "topic": "Chương nhập môn · Ngân hàng 270 câu",
+    "question": "Việc tiến hành thảo luận, trao đổi các vấn đề do giảng viên đưa ra để có thể hiểu rõ hơn nội dung của môn học Lịch sử Đảng Cộng sản Việt Nam thì được gọi là:",
+    "options": [
+      "Phương pháp làm việc khách quan",
+      "Phương pháp làm việc nhóm",
+      "Phương pháp làm việc chủ quan",
+      "Phương pháp làm việc biện chứng"
+    ],
+    "correct": 1,
+    "ref": "Ngân hàng 270 câu ôn tập LSĐ (Câu 9/270)",
+    "explanation": "Đáp án đúng theo bộ Ngân hàng 270 câu ôn tập môn Lịch sử Đảng là: \"Phương pháp làm việc nhóm\"."
+  },
+  {
+    "id": "bank-010",
+    "bankNum": 10,
+    "chapter": "intro",
+    "source": "bank270",
+    "topic": "Chương nhập môn · Ngân hàng 270 câu",
+    "question": "Một trong những ý nghĩa của việc nghiên cứu, học tập môn học Lịch sử Đảng Cộng sản Việt Nam đối với sinh viên là:",
+    "options": [
+      "Tích cực cổ vũ, tham gia vào quá trình “tự diễn biến”, “tự chuyển hoá” trong Đảng",
+      "Giáo dục lý tưởng, truyền thống đấu tranh của Đảng, bồi đắp niềm tin vào sự lãnh đạo của Đảng",
+      "Tin vào sự lãnh đạo của Đảng đưa đất nước tiến nhanh, mạnh, vững chắc theo con đường tư bản chủ nghĩa",
+      "Tham gia xây dựng cải cách, cải tổ Đảng theo mô hình của Đông Âu và Liên Xô nhằm làm cho Đảng thêm vững mạnh"
+    ],
+    "correct": 1,
+    "ref": "Ngân hàng 270 câu ôn tập LSĐ (Câu 10/270)",
+    "explanation": "Đáp án đúng theo bộ Ngân hàng 270 câu ôn tập môn Lịch sử Đảng là: \"Giáo dục lý tưởng, truyền thống đấu tranh của Đảng, bồi đắp niềm tin vào sự lãnh đạo của Đảng\"."
+  },
+  {
+    "id": "bank-011",
+    "bankNum": 11,
+    "chapter": "ch1",
+    "source": "bank270",
+    "topic": "Chương I · Thành lập Đảng & Cương lĩnh 1930 (NH 270)",
+    "question": "Mâu thuẫn cơ bản của xã hội Việt Nam kể từ khi Pháp xâm lược là gì?",
+    "options": [
+      "Mâu thuẫn giữa dân tộc ta với thực dân Pháp, mâu thuẫn giữa nông dân với địa chủ phong kiến",
+      "Mâu thuẫn giữa công nhân với tư bản, mâu thuẫn giữa nông dân với địa chủ phong kiến",
+      "Mâu thuẫn giữa nông dân với địa chủ phong kiến, mâu thuẫn giữa tư sản với vô sản",
+      "Mâu thuẫn giữa nông dân, công nhân với địa chủ phong kiến"
+    ],
+    "correct": 0,
+    "ref": "Ngân hàng 270 câu ôn tập LSĐ (Câu 11/270)",
+    "explanation": "Đáp án đúng theo bộ Ngân hàng 270 câu ôn tập môn Lịch sử Đảng là: \"Mâu thuẫn giữa dân tộc ta với thực dân Pháp, mâu thuẫn giữa nông dân với địa chủ phong kiến\"."
+  },
+  {
+    "id": "bank-012",
+    "bankNum": 12,
+    "chapter": "ch1",
+    "source": "bank270",
+    "topic": "Chương I · Thành lập Đảng & Cương lĩnh 1930 (NH 270)",
+    "question": "Ở Việt Nam, giai cấp mới nào đã ra đời dưới tác động của cuộc khai thác thuộc địa lần thứ nhất (1897 - 1914) của thực dân Pháp?",
+    "options": [
+      "Tư sản",
+      "Nông dân",
+      "Công nhân",
+      "Tiểu tư sản"
+    ],
+    "correct": 2,
+    "ref": "Ngân hàng 270 câu ôn tập LSĐ (Câu 12/270)",
+    "explanation": "Đáp án đúng theo bộ Ngân hàng 270 câu ôn tập môn Lịch sử Đảng là: \"Công nhân\"."
+  },
+  {
+    "id": "bank-013",
+    "bankNum": 13,
+    "chapter": "ch1",
+    "source": "bank270",
+    "topic": "Chương I · Thành lập Đảng & Cương lĩnh 1930 (NH 270)",
+    "question": "Trước khi thực dân Pháp nổ súng xâm lược (1858), xã hội Việt Nam có những giai cấp cơ bản nào?",
+    "options": [
+      "Địa chủ phong kiến và nông dân",
+      "Địa chủ phong kiến và công nhân",
+      "Công nhân và nông dân",
+      "Nông dân và tri thức"
+    ],
+    "correct": 0,
+    "ref": "Ngân hàng 270 câu ôn tập LSĐ (Câu 13/270)",
+    "explanation": "Đáp án đúng theo bộ Ngân hàng 270 câu ôn tập môn Lịch sử Đảng là: \"Địa chủ phong kiến và nông dân\"."
+  },
+  {
+    "id": "bank-014",
+    "bankNum": 14,
+    "chapter": "ch1",
+    "source": "bank270",
+    "topic": "Chương I · Thành lập Đảng & Cương lĩnh 1930 (NH 270)",
+    "question": "Các phong trào yêu nước ở Việt Nam trước khi có Đảng Cộng sản lãnh đạo có điểm chung là:",
+    "options": [
+      "Không nhận được sự ủng hộ của người dân, đặc biệt là giai cấp công - nông",
+      "Không thông qua ý kiến của Quốc tế Cộng sản, đặc biệt Đảng Cộng sản Liên Xô",
+      "Không có đường lối rõ ràng dẫn đến thất bại và bị thực dân Pháp đàn áp một cách nặng nề",
+      "Không có đủ tiềm lực tài chính và người đứng đầu lãnh đạo cách mạng"
+    ],
+    "correct": 2,
+    "ref": "Ngân hàng 270 câu ôn tập LSĐ (Câu 14/270)",
+    "explanation": "Đáp án đúng theo bộ Ngân hàng 270 câu ôn tập môn Lịch sử Đảng là: \"Không có đường lối rõ ràng dẫn đến thất bại và bị thực dân Pháp đàn áp một cách nặng nề\"."
+  },
+  {
+    "id": "bank-015",
+    "bankNum": 15,
+    "chapter": "ch1",
+    "source": "bank270",
+    "topic": "Chương I · Thành lập Đảng & Cương lĩnh 1930 (NH 270)",
+    "question": "Thực dân Pháp đã thực hiện chính sách gì về văn hoá xã hội để cai trị nước ta?",
+    "options": [
+      "Ngu dân",
+      "Bế quan toả cảng",
+      "Đốt sách chôn Nho",
+      "Chia để trị"
+    ],
+    "correct": 0,
+    "ref": "Ngân hàng 270 câu ôn tập LSĐ (Câu 15/270)",
+    "explanation": "Đáp án đúng theo bộ Ngân hàng 270 câu ôn tập môn Lịch sử Đảng là: \"Ngu dân\"."
+  },
+  {
+    "id": "bank-016",
+    "bankNum": 16,
+    "chapter": "ch1",
+    "source": "bank270",
+    "topic": "Chương I · Thành lập Đảng & Cương lĩnh 1930 (NH 270)",
+    "question": "Tầng lớp tư sản mại bản của Việt Nam dưới thời Pháp thuộc có đặc điểm là:",
+    "options": [
+      "Có sự tham gia vào đời sống chính trị, kinh tế của chính quyền thực dân Pháp",
+      "Có tiềm lực kinh tế mạnh, là giai cấp đông đảo nhất trong xã hội",
+      "Không có tư liệu sản xuất, phải bán sức lao động trong các nhà máy, xí nghiệp",
+      "Chịu ba tầng áp bức, bóc lột: đế quốc, phong kiến và tư sản dân tộc"
+    ],
+    "correct": 0,
+    "ref": "Ngân hàng 270 câu ôn tập LSĐ (Câu 16/270)",
+    "explanation": "Đáp án đúng theo bộ Ngân hàng 270 câu ôn tập môn Lịch sử Đảng là: \"Có sự tham gia vào đời sống chính trị, kinh tế của chính quyền thực dân Pháp\"."
+  },
+  {
+    "id": "bank-017",
+    "bankNum": 17,
+    "chapter": "ch1",
+    "source": "bank270",
+    "topic": "Chương I · Thành lập Đảng & Cương lĩnh 1930 (NH 270)",
+    "question": "Vì sao tầng lớp tiểu tư sản lại không thể là lực lượng lãnh đạo cách mạng chống Pháp?",
+    "options": [
+      "Vì địa vị kinh tế, chính trị của họ gắn chặt với Pháp",
+      "Vì lực lượng này hoàn toàn không có mâu thuẫn về quyền lợi với thực dân Pháp",
+      "Vì địa vị kinh tế của họ bấp bênh, thái độ hay dao động",
+      "Vì lực lượng này nhận được nhiều cảm tình của thực dân Pháp"
+    ],
+    "correct": 2,
+    "ref": "Ngân hàng 270 câu ôn tập LSĐ (Câu 17/270)",
+    "explanation": "Đáp án đúng theo bộ Ngân hàng 270 câu ôn tập môn Lịch sử Đảng là: \"Vì địa vị kinh tế của họ bấp bênh, thái độ hay dao động\"."
+  },
+  {
+    "id": "bank-018",
+    "bankNum": 18,
+    "chapter": "ch1",
+    "source": "bank270",
+    "topic": "Chương I · Thành lập Đảng & Cương lĩnh 1930 (NH 270)",
+    "question": "Cuối thế kỷ XIX - đầu thế kỷ XX, nhiệm vụ hàng đầu cần phải được giải quyết cấp thiết của cách mạng Việt Nam là:",
+    "options": [
+      "Giải phóng dân tộc",
+      "Đấu tranh giai cấp",
+      "Canh tân đất nước",
+      "Chia lại ruộng đất"
+    ],
+    "correct": 0,
+    "ref": "Ngân hàng 270 câu ôn tập LSĐ (Câu 18/270)",
+    "explanation": "Đáp án đúng theo bộ Ngân hàng 270 câu ôn tập môn Lịch sử Đảng là: \"Giải phóng dân tộc\"."
+  },
+  {
+    "id": "bank-019",
+    "bankNum": 19,
+    "chapter": "ch1",
+    "source": "bank270",
+    "topic": "Chương I · Thành lập Đảng & Cương lĩnh 1930 (NH 270)",
+    "question": "Sự kiện nào đã đánh dấu phong trào công nhân Việt Nam hoàn toàn trở thành một phong trào tự giác?",
+    "options": [
+      "Năm 1920, khi tổ chức công hội ở Sài Gòn được thành lập",
+      "Năm 1925, khi cuộc bãi công ở nhà máy Ba Son diễn ra rầm rộ",
+      "Năm 1929, khi có sự ra đời của ba tổ chức cộng sản",
+      "Năm 1930, khi Đảng Cộng sản Việt Nam ra đời"
+    ],
+    "correct": 3,
+    "ref": "Ngân hàng 270 câu ôn tập LSĐ (Câu 19/270)",
+    "explanation": "Đáp án đúng theo bộ Ngân hàng 270 câu ôn tập môn Lịch sử Đảng là: \"Năm 1930, khi Đảng Cộng sản Việt Nam ra đời\"."
+  },
+  {
+    "id": "bank-020",
+    "bankNum": 20,
+    "chapter": "ch1",
+    "source": "bank270",
+    "topic": "Chương I · Thành lập Đảng & Cương lĩnh 1930 (NH 270)",
+    "question": "Sự kiện nào được Nguyễn Ái Quốc đánh giá “như chim én nhỏ báo hiệu mùa xuân”?",
+    "options": [
+      "Cách mạng Tháng Mười Nga bùng nổ và thắng lợi (1917)",
+      "Sự thành lập Đảng Cộng sản Pháp (1920)",
+      "Vụ mưu sát viên toàn quyền Méc-Lanh của Phạm Hồng Thái (1924)",
+      "Sự ra đời của Hội Việt Nam cách mạng Thanh niên (1925)"
+    ],
+    "correct": 2,
+    "ref": "Ngân hàng 270 câu ôn tập LSĐ (Câu 20/270)",
+    "explanation": "Đáp án đúng theo bộ Ngân hàng 270 câu ôn tập môn Lịch sử Đảng là: \"Vụ mưu sát viên toàn quyền Méc-Lanh của Phạm Hồng Thái (1924)\"."
+  },
+  {
+    "id": "bank-021",
+    "bankNum": 21,
+    "chapter": "ch1",
+    "source": "bank270",
+    "topic": "Chương I · Thành lập Đảng & Cương lĩnh 1930 (NH 270)",
+    "question": "Phong trào đình công, bãi công của công nhân Việt Nam trong những năm 1926 - 1929 thuộc khuynh hướng nào?",
+    "options": [
+      "Khuynh hướng phong kiến",
+      "Khuynh hướng dân chủ tư sản",
+      "Khuynh hướng vô sản",
+      "Khuynh hướng dân chủ"
+    ],
+    "correct": 2,
+    "ref": "Ngân hàng 270 câu ôn tập LSĐ (Câu 21/270)",
+    "explanation": "Đáp án đúng theo bộ Ngân hàng 270 câu ôn tập môn Lịch sử Đảng là: \"Khuynh hướng vô sản\"."
+  },
+  {
+    "id": "bank-022",
+    "bankNum": 22,
+    "chapter": "ch1",
+    "source": "bank270",
+    "topic": "Chương I · Thành lập Đảng & Cương lĩnh 1930 (NH 270)",
+    "question": "Ai là người đại diện cho chủ trương đánh đuổi thực dân Pháp giành độc lập dân tộc, khôi phục chủ quyền quốc gia bằng biện pháp bạo động?",
+    "options": [
+      "Bùi Quang Chiêu",
+      "Phan Châu Trinh",
+      "Phan Bội Châu",
+      "Nguyễn Ái Quốc"
+    ],
+    "correct": 2,
+    "ref": "Ngân hàng 270 câu ôn tập LSĐ (Câu 22/270)",
+    "explanation": "Đáp án đúng theo bộ Ngân hàng 270 câu ôn tập môn Lịch sử Đảng là: \"Phan Bội Châu\"."
+  },
+  {
+    "id": "bank-023",
+    "bankNum": 23,
+    "chapter": "ch1",
+    "source": "bank270",
+    "topic": "Chương I · Thành lập Đảng & Cương lĩnh 1930 (NH 270)",
+    "question": "Sự kiện nào đánh dấu bước ngoặt trong cuộc đời hoạt động cách mạng của Nguyễn Ái Quốc - từ người yêu nước trở thành người cộng sản?",
+    "options": [
+      "Bỏ phiếu tán thành việc gia nhập Quốc tế III và tham gia thành lập Đảng Cộng sản Pháp",
+      "Đọc bản Sơ thảo lần thứ nhất những luận cương về vấn đề dân tộc và vấn đề thuộc địa của Lênin",
+      "Gửi Bản yêu sách của nhân dân An Nam tới Hội nghị Véc-xây",
+      "Ra đi tìm đường cứu nước"
+    ],
+    "correct": 0,
+    "ref": "Ngân hàng 270 câu ôn tập LSĐ (Câu 23/270)",
+    "explanation": "Đáp án đúng theo bộ Ngân hàng 270 câu ôn tập môn Lịch sử Đảng là: \"Bỏ phiếu tán thành việc gia nhập Quốc tế III và tham gia thành lập Đảng Cộng sản Pháp\"."
+  },
+  {
+    "id": "bank-024",
+    "bankNum": 24,
+    "chapter": "ch1",
+    "source": "bank270",
+    "topic": "Chương I · Thành lập Đảng & Cương lĩnh 1930 (NH 270)",
+    "question": "Hội Liên hiệp các dân tộc thuộc địa có cơ quan ngôn luận là tờ báo nào?",
+    "options": [
+      "Thanh niên",
+      "Cờ đỏ",
+      "Độc lập",
+      "Người cùng khổ"
+    ],
+    "correct": 3,
+    "ref": "Ngân hàng 270 câu ôn tập LSĐ (Câu 24/270)",
+    "explanation": "Đáp án đúng theo bộ Ngân hàng 270 câu ôn tập môn Lịch sử Đảng là: \"Người cùng khổ\"."
+  },
+  {
+    "id": "bank-025",
+    "bankNum": 25,
+    "chapter": "ch1",
+    "source": "bank270",
+    "topic": "Chương I · Thành lập Đảng & Cương lĩnh 1930 (NH 270)",
+    "question": "Nguyễn Ái Quốc đã đọc bản Sơ thảo lần thứ nhất những luận cương về vấn đề dân tộc và vấn đề thuộc địa của Lênin đăng trên báo Nhân đạo vào năm:",
+    "options": [
+      "1919",
+      "1920",
+      "1921",
+      "1922"
+    ],
+    "correct": 1,
+    "ref": "Ngân hàng 270 câu ôn tập LSĐ (Câu 25/270 · Đã đối chiếu Giáo trình PTIT)",
+    "explanation": "Tháng 7/1920, Nguyễn Ái Quốc đọc bản Sơ thảo lần thứ nhất những luận cương về vấn đề dân tộc và vấn đề thuộc địa của V.I. Lênin đăng trên báo Nhân đạo (L'Humanité), tìm thấy con đường cứu nước theo cách mạng vô sản."
+  },
+  {
+    "id": "bank-026",
+    "bankNum": 26,
+    "chapter": "ch1",
+    "source": "bank270",
+    "topic": "Chương I · Thành lập Đảng & Cương lĩnh 1930 (NH 270)",
+    "question": "Phong trào cách mạng Việt Nam vào cuối năm 1928, đầu năm 1929 đã hình thành làn sóng cách mạng nào dưới đây?",
+    "options": [
+      "Cách mạng tư sản dân quyền",
+      "Cách mạng dân tộc, dân chủ",
+      "Cách mạng văn hoá",
+      "Cách mạng tư sản"
+    ],
+    "correct": 1,
+    "ref": "Ngân hàng 270 câu ôn tập LSĐ (Câu 26/270)",
+    "explanation": "Đáp án đúng theo bộ Ngân hàng 270 câu ôn tập môn Lịch sử Đảng là: \"Cách mạng dân tộc, dân chủ\"."
+  },
+  {
+    "id": "bank-027",
+    "bankNum": 27,
+    "chapter": "ch1",
+    "source": "bank270",
+    "topic": "Chương I · Thành lập Đảng & Cương lĩnh 1930 (NH 270)",
+    "question": "Khẩu hiệu “Không thành công thì cũng thành nhân” được sử dụng trong cuộc khởi nghĩa nào dưới đây?",
+    "options": [
+      "Ba Đình",
+      "Bãi Sậy",
+      "Yên Bái",
+      "Hương Khê"
+    ],
+    "correct": 2,
+    "ref": "Ngân hàng 270 câu ôn tập LSĐ (Câu 27/270)",
+    "explanation": "Đáp án đúng theo bộ Ngân hàng 270 câu ôn tập môn Lịch sử Đảng là: \"Yên Bái\"."
+  },
+  {
+    "id": "bank-028",
+    "bankNum": 28,
+    "chapter": "ch1",
+    "source": "bank270",
+    "topic": "Chương I · Thành lập Đảng & Cương lĩnh 1930 (NH 270)",
+    "question": "Tác phẩm nào của Nguyễn Ái Quốc đã vạch rõ âm mưu và thủ đoạn của chủ nghĩa đế quốc che giấu tội ác dưới cái vỏ bọc “khai hoá văn minh”?",
+    "options": [
+      "Bản án chế độ thực dân Pháp",
+      "Đường Kách mệnh",
+      "Nhật ký trong tù",
+      "Con rồng tre"
+    ],
+    "correct": 0,
+    "ref": "Ngân hàng 270 câu ôn tập LSĐ (Câu 28/270)",
+    "explanation": "Đáp án đúng theo bộ Ngân hàng 270 câu ôn tập môn Lịch sử Đảng là: \"Bản án chế độ thực dân Pháp\"."
+  },
+  {
+    "id": "bank-029",
+    "bankNum": 29,
+    "chapter": "ch1",
+    "source": "bank270",
+    "topic": "Chương I · Thành lập Đảng & Cương lĩnh 1930 (NH 270)",
+    "question": "Hoạt động nào dưới đây của Nguyễn Ái Quốc có ý nghĩa là sự chuẩn bị về mặt tổ chức cho việc thành lập Đảng Cộng sản Việt Nam?",
+    "options": [
+      "Mở các lớp huấn luyện chính trị nhằm đào tạo cán bộ cho cách mạng Việt Nam (từ năm 1925 -1927)",
+      "Chủ trì Hội nghị hợp nhất các tổ chức cộng sản (2/1930)",
+      "Tham gia sáng lập Đảng Cộng sản Pháp (12/1920)",
+      "Thành lập Hội Việt Nam Cách mạng Thanh niên (6/1925)"
+    ],
+    "correct": 3,
+    "ref": "Ngân hàng 270 câu ôn tập LSĐ (Câu 29/270)",
+    "explanation": "Đáp án đúng theo bộ Ngân hàng 270 câu ôn tập môn Lịch sử Đảng là: \"Thành lập Hội Việt Nam Cách mạng Thanh niên (6/1925)\"."
+  },
+  {
+    "id": "bank-030",
+    "bankNum": 30,
+    "chapter": "ch1",
+    "source": "bank270",
+    "topic": "Chương I · Thành lập Đảng & Cương lĩnh 1930 (NH 270)",
+    "question": "Cơ quan ngôn luận của Hội Việt Nam Cách mạng Thanh niên là tờ báo nào?",
+    "options": [
+      "Người cùng khổ",
+      "Lao động",
+      "Công nhân",
+      "Thanh niên"
+    ],
+    "correct": 3,
+    "ref": "Ngân hàng 270 câu ôn tập LSĐ (Câu 30/270)",
+    "explanation": "Đáp án đúng theo bộ Ngân hàng 270 câu ôn tập môn Lịch sử Đảng là: \"Thanh niên\"."
+  },
+  {
+    "id": "bank-031",
+    "bankNum": 31,
+    "chapter": "ch1",
+    "source": "bank270",
+    "topic": "Chương I · Thành lập Đảng & Cương lĩnh 1930 (NH 270)",
+    "question": "Sự kiện nào đánh dấu giai cấp công nhân Việt Nam đã bước đầu đi vào đấu tranh tự giác?",
+    "options": [
+      "Bãi công của công nhân thợ nhuộm Sài Gòn - Chợ Lớn (1922)",
+      "Tổng bãi công của công nhân Bắc Kỳ (1922)",
+      "Bãi công của thợ máy xưởng Ba Son cảng Sài Gòn (1925)",
+      "Bãi công của công nhân nhà máy sợi Nam Định (1930)"
+    ],
+    "correct": 2,
+    "ref": "Ngân hàng 270 câu ôn tập LSĐ (Câu 31/270)",
+    "explanation": "Đáp án đúng theo bộ Ngân hàng 270 câu ôn tập môn Lịch sử Đảng là: \"Bãi công của thợ máy xưởng Ba Son cảng Sài Gòn (1925)\"."
+  },
+  {
+    "id": "bank-032",
+    "bankNum": 32,
+    "chapter": "ch1",
+    "source": "bank270",
+    "topic": "Chương I · Thành lập Đảng & Cương lĩnh 1930 (NH 270)",
+    "question": "Tác phẩm nào dưới đây của Nguyễn Ái Quốc đã đề cập đến những vấn đề cơ bản của một cương lĩnh chính trị, chuẩn bị về tư tưởng, chính trị cho việc thành lập Đảng?",
+    "options": [
+      "Bản án chế độ thực dân Pháp (1925)",
+      "Đường Kách mệnh (1927)",
+      "Đông Dương (1924)",
+      "Nhật ký trong tù (1943)"
+    ],
+    "correct": 1,
+    "ref": "Ngân hàng 270 câu ôn tập LSĐ (Câu 32/270)",
+    "explanation": "Đáp án đúng theo bộ Ngân hàng 270 câu ôn tập môn Lịch sử Đảng là: \"Đường Kách mệnh (1927)\"."
+  },
+  {
+    "id": "bank-033",
+    "bankNum": 33,
+    "chapter": "ch1",
+    "source": "bank270",
+    "topic": "Chương I · Thành lập Đảng & Cương lĩnh 1930 (NH 270)",
+    "question": "Tính chất và nhiệm vụ của cách mạng Việt Nam được thể hiện trong tác phẩm “Đường Kách mệnh” của Nguyễn Ái Quốc là:",
+    "options": [
+      "Cách mạng giải phóng dân tộc mở đường tiến lên chủ nghĩa xã hội",
+      "Tư sản dân quyền và thổ địa cách mạng để đi tới xã hội cộng sản",
+      "Canh tân đất nước theo xu hướng của Minh Trị duy tân ở Nhật",
+      "Cách mạng xã hội chủ nghĩa để đi lên xã hội cộng sản"
+    ],
+    "correct": 0,
+    "ref": "Ngân hàng 270 câu ôn tập LSĐ (Câu 33/270)",
+    "explanation": "Đáp án đúng theo bộ Ngân hàng 270 câu ôn tập môn Lịch sử Đảng là: \"Cách mạng giải phóng dân tộc mở đường tiến lên chủ nghĩa xã hội\"."
+  },
+  {
+    "id": "bank-034",
+    "bankNum": 34,
+    "chapter": "ch1",
+    "source": "bank270",
+    "topic": "Chương I · Thành lập Đảng & Cương lĩnh 1930 (NH 270)",
+    "question": "Chi bộ Cộng sản thành lập ở Bắc Kỳ tháng 3/1929 nhằm mục đích gì?",
+    "options": [
+      "Củng cố ảnh hưởng của Hội Việt Nam Cách mạng Thanh niên",
+      "Xây dựng đội ngũ cán bộ cho cách mạng, chuẩn bị Đại hội Đảng",
+      "Thành lập Đội Việt Nam tuyên truyền giải phóng quân",
+      "Chuẩn bị thành lập một đảng cộng sản thay thế Hội Việt Nam Cách mạng Thanh niên"
+    ],
+    "correct": 3,
+    "ref": "Ngân hàng 270 câu ôn tập LSĐ (Câu 34/270)",
+    "explanation": "Đáp án đúng theo bộ Ngân hàng 270 câu ôn tập môn Lịch sử Đảng là: \"Chuẩn bị thành lập một đảng cộng sản thay thế Hội Việt Nam Cách mạng Thanh niên\"."
+  },
+  {
+    "id": "bank-035",
+    "bankNum": 35,
+    "chapter": "ch1",
+    "source": "bank270",
+    "topic": "Chương I · Thành lập Đảng & Cương lĩnh 1930 (NH 270)",
+    "question": "Tổ chức nào được Nguyễn Ái Quốc thành lập tại Quảng Châu (Trung Quốc) vào tháng 6/1925?",
+    "options": [
+      "Tâm tâm xã",
+      "Hội Việt Nam Cách mạng đồng minh",
+      "Hội Liên hiệp thuộc địa",
+      "Hội Việt Nam Cách mạng Thanh niên"
+    ],
+    "correct": 3,
+    "ref": "Ngân hàng 270 câu ôn tập LSĐ (Câu 35/270)",
+    "explanation": "Đáp án đúng theo bộ Ngân hàng 270 câu ôn tập môn Lịch sử Đảng là: \"Hội Việt Nam Cách mạng Thanh niên\"."
+  },
+  {
+    "id": "bank-036",
+    "bankNum": 36,
+    "chapter": "ch1",
+    "source": "bank270",
+    "topic": "Chương I · Thành lập Đảng & Cương lĩnh 1930 (NH 270)",
+    "question": "Tổ chức cộng sản nào ra đời đầu tiên ở Việt Nam?",
+    "options": [
+      "Hội Việt Nam Cách mạng Thanh niên",
+      "Đông Dương Cộng sản Đảng",
+      "An Nam Cộng sản Đảng",
+      "Đông Dương Cộng sản Liên đoàn"
+    ],
+    "correct": 1,
+    "ref": "Ngân hàng 270 câu ôn tập LSĐ (Câu 36/270)",
+    "explanation": "Đáp án đúng theo bộ Ngân hàng 270 câu ôn tập môn Lịch sử Đảng là: \"Đông Dương Cộng sản Đảng\"."
+  },
+  {
+    "id": "bank-037",
+    "bankNum": 37,
+    "chapter": "ch1",
+    "source": "bank270",
+    "topic": "Chương I · Thành lập Đảng & Cương lĩnh 1930 (NH 270)",
+    "question": "Đông Dương Cộng sản Đảng và An Nam Cộng sản Đảng được ra đời từ tổ chức tiền thân nào dưới đây?",
+    "options": [
+      "Tân Việt Cách mạng Đảng",
+      "Hội Việt Nam Cách mạng Thanh niên",
+      "Việt Nam Cách mạng đồng chí Hội",
+      "Tâm tâm xã"
+    ],
+    "correct": 1,
+    "ref": "Ngân hàng 270 câu ôn tập LSĐ (Câu 37/270)",
+    "explanation": "Đáp án đúng theo bộ Ngân hàng 270 câu ôn tập môn Lịch sử Đảng là: \"Hội Việt Nam Cách mạng Thanh niên\"."
+  },
+  {
+    "id": "bank-038",
+    "bankNum": 38,
+    "chapter": "ch1",
+    "source": "bank270",
+    "topic": "Chương I · Thành lập Đảng & Cương lĩnh 1930 (NH 270)",
+    "question": "Ý nghĩa của phong trào Vô sản hoá do Hội Việt Nam Cách mạng Thanh niên phát động vào năm 1928 là:",
+    "options": [
+      "Truyền bá tư tưởng vô sản, xây dựng, phát triển tổ chức của công nhân",
+      "Khuyến khích công nhân mít-tinh, biểu tình, đập phá máy móc, nhà xưởng",
+      "Truyền bá chủ nghĩa Mác - Lênin vào trong giai cấp nông dân",
+      "Giúp cho giai cấp nông dân nhận ra sứ mệnh lãnh đạo cách mạng của mình"
+    ],
+    "correct": 0,
+    "ref": "Ngân hàng 270 câu ôn tập LSĐ (Câu 38/270)",
+    "explanation": "Đáp án đúng theo bộ Ngân hàng 270 câu ôn tập môn Lịch sử Đảng là: \"Truyền bá tư tưởng vô sản, xây dựng, phát triển tổ chức của công nhân\"."
+  },
+  {
+    "id": "bank-039",
+    "bankNum": 39,
+    "chapter": "ch1",
+    "source": "bank270",
+    "topic": "Chương I · Thành lập Đảng & Cương lĩnh 1930 (NH 270)",
+    "question": "Sự ra đời của ba tổ chức cộng sản diễn ra trong vòng nửa cuối năm 1929 đã khẳng định điều gì?",
+    "options": [
+      "Cách mạng Việt Nam đã có bước phát triển về chất, phù hợp với yêu cầu của lịch sử",
+      "Cách mạng Việt Nam đã vượt qua khủng hoảng về đường lối lãnh đạo",
+      "Cách mạng Việt Nam đã đủ mạnh để đương đầu với thực dân Pháp",
+      "Cách mạng Việt Nam đã trở thành một bộ phận của cách mạng thế giới"
+    ],
+    "correct": 0,
+    "ref": "Ngân hàng 270 câu ôn tập LSĐ (Câu 39/270)",
+    "explanation": "Đáp án đúng theo bộ Ngân hàng 270 câu ôn tập môn Lịch sử Đảng là: \"Cách mạng Việt Nam đã có bước phát triển về chất, phù hợp với yêu cầu của lịch sử\"."
+  },
+  {
+    "id": "bank-040",
+    "bankNum": 40,
+    "chapter": "ch1",
+    "source": "bank270",
+    "topic": "Chương I · Thành lập Đảng & Cương lĩnh 1930 (NH 270)",
+    "question": "Trước tình hình các tổ chức cộng sản hoạt động biệt lập, bài xích lẫn nhau đã dẫn đến một yêu cầu bức thiết cho cách mạng Việt Nam lúc đó là:",
+    "options": [
+      "Giải tán các tổ chức cộng sản",
+      "Giảng hoà sự bài xích, biệt lập giữa các tổ chức cộng sản",
+      "Thống nhất các tổ chức cộng sản",
+      "Kiểm điểm nghiêm túc các tổ chức cộng sản"
+    ],
+    "correct": 2,
+    "ref": "Ngân hàng 270 câu ôn tập LSĐ (Câu 40/270)",
+    "explanation": "Đáp án đúng theo bộ Ngân hàng 270 câu ôn tập môn Lịch sử Đảng là: \"Thống nhất các tổ chức cộng sản\"."
+  },
+  {
+    "id": "bank-041",
+    "bankNum": 41,
+    "chapter": "ch1",
+    "source": "bank270",
+    "topic": "Chương I · Thành lập Đảng & Cương lĩnh 1930 (NH 270)",
+    "question": "Trong Cương lĩnh chính trị đầu tiên, Đảng xác định “mục tiêu chiến lược của cách mạng Việt Nam là …… và thổ địa cách mạng để đi tới xã hội cộng sản.” Từ còn thiếu trong chỗ trống là:",
+    "options": [
+      "Xã hội chủ nghĩa",
+      "Dân quyền cách mạng",
+      "Dân tộc dân chủ",
+      "Dân tộc dân chủ nhân dân"
+    ],
+    "correct": 1,
+    "ref": "Ngân hàng 270 câu ôn tập LSĐ (Câu 41/270)",
+    "explanation": "Đáp án đúng theo bộ Ngân hàng 270 câu ôn tập môn Lịch sử Đảng là: \"Dân quyền cách mạng\"."
+  },
+  {
+    "id": "bank-042",
+    "bankNum": 42,
+    "chapter": "ch1",
+    "source": "bank270",
+    "topic": "Chương I · Thành lập Đảng & Cương lĩnh 1930 (NH 270)",
+    "question": "Cương lĩnh chính trị đầu tiên của Đảng được thông qua tại Hội nghị thành lập Đảng Cộng sản Việt Nam ngày 3/2/1930 đã xác định giai cấp nào là lực lượng lãnh đạo cách mạng?",
+    "options": [
+      "Giai cấp tư sản",
+      "Giai cấp công nhân",
+      "Giai cấp nông dân",
+      "Giai cấp địa chủ"
+    ],
+    "correct": 1,
+    "ref": "Ngân hàng 270 câu ôn tập LSĐ (Câu 42/270)",
+    "explanation": "Đáp án đúng theo bộ Ngân hàng 270 câu ôn tập môn Lịch sử Đảng là: \"Giai cấp công nhân\"."
+  },
+  {
+    "id": "bank-043",
+    "bankNum": 43,
+    "chapter": "ch1",
+    "source": "bank270",
+    "topic": "Chương I · Thành lập Đảng & Cương lĩnh 1930 (NH 270)",
+    "question": "Sự kiện nào được Nguyễn Ái Quốc đánh giá “giai cấp vô sản ta đã trưởng thành và đủ sức lãnh đạo cách mạng”?",
+    "options": [
+      "Hội nghị Thành lập Đảng Cộng sản Việt Nam (1930)",
+      "Chi bộ Cộng sản đầu tiên của Việt Nam ra đời (1929)",
+      "Thành lập tổ chức Công hội đỏ Bắc Kỳ (1929)",
+      "Sự ra đời của ba tổ chức Cộng sản (1929)"
+    ],
+    "correct": 0,
+    "ref": "Ngân hàng 270 câu ôn tập LSĐ (Câu 43/270)",
+    "explanation": "Đáp án đúng theo bộ Ngân hàng 270 câu ôn tập môn Lịch sử Đảng là: \"Hội nghị Thành lập Đảng Cộng sản Việt Nam (1930)\"."
+  },
+  {
+    "id": "bank-044",
+    "bankNum": 44,
+    "chapter": "ch1",
+    "source": "bank270",
+    "topic": "Chương I · Thành lập Đảng & Cương lĩnh 1930 (NH 270)",
+    "question": "Hai văn kiện nào dưới đây được coi như là Cương lĩnh chính trị đầu tiên của Đảng Cộng sản Việt Nam?",
+    "options": [
+      "Chánh cương vắn tắt và Lời kêu gọi của Đảng",
+      "Sách lược vắn tắt và Lời kêu gọi của Đảng",
+      "Chánh cương vắn tắt và Sách lược vắn tắt của Đảng",
+      "Sách lược vắn tắt và Chương trình tóm tắt của Đảng"
+    ],
+    "correct": 2,
+    "ref": "Ngân hàng 270 câu ôn tập LSĐ (Câu 44/270)",
+    "explanation": "Đáp án đúng theo bộ Ngân hàng 270 câu ôn tập môn Lịch sử Đảng là: \"Chánh cương vắn tắt và Sách lược vắn tắt của Đảng\"."
+  },
+  {
+    "id": "bank-045",
+    "bankNum": 45,
+    "chapter": "ch1",
+    "source": "bank270",
+    "topic": "Chương I · Thành lập Đảng & Cương lĩnh 1930 (NH 270)",
+    "question": "Nội dung nào sau đây nằm trong Cương lĩnh chính trị đầu tiên của Đảng?",
+    "options": [
+      "Đánh đổ đế quốc Pháp và phong kiến, làm cho nước Nam hoàn toàn độc lập",
+      "Tư sản dân quyền cách mạng là thời kỳ dự bị để làm xã hội cách mạng",
+      "Chỉ có giải phóng giai cấp vô sản thì mới giải phóng được dân tộc",
+      "Giai cấp nông dân là lực lượng lãnh đạo cách mạng"
+    ],
+    "correct": 0,
+    "ref": "Ngân hàng 270 câu ôn tập LSĐ (Câu 45/270)",
+    "explanation": "Đáp án đúng theo bộ Ngân hàng 270 câu ôn tập môn Lịch sử Đảng là: \"Đánh đổ đế quốc Pháp và phong kiến, làm cho nước Nam hoàn toàn độc lập\"."
+  },
+  {
+    "id": "bank-046",
+    "bankNum": 46,
+    "chapter": "ch1",
+    "source": "bank270",
+    "topic": "Chương I · Phong trào dân chủ 1936–1939 (NH 270)",
+    "question": "Đại hội VII của Quốc tế Cộng sản (7/1935) đã vạch ra nhiệm vụ trước mắt của giai cấp công nhân và nhân dân lao động thế giới là:",
+    "options": [
+      "Giành lại ruộng đất cho nông dân từ tay giai cấp tư sản ở các nước thuộc địa",
+      "Đấu tranh chống chủ nghĩa phát-xít, chống chiến tranh, bảo vệ dân chủ và hòa bình",
+      "Đấu tranh chống lại nạn bóc lột sức lao động trẻ em ở các nước thuộc địa",
+      "Loại bỏ giai cấp tư sản ra khỏi lực lượng cách mạng"
+    ],
+    "correct": 1,
+    "ref": "Ngân hàng 270 câu ôn tập LSĐ (Câu 46/270)",
+    "explanation": "Đáp án đúng theo bộ Ngân hàng 270 câu ôn tập môn Lịch sử Đảng là: \"Đấu tranh chống chủ nghĩa phát-xít, chống chiến tranh, bảo vệ dân chủ và hòa bình\"."
+  },
+  {
+    "id": "bank-047",
+    "bankNum": 47,
+    "chapter": "ch1",
+    "source": "bank270",
+    "topic": "Chương I · Phong trào dân chủ 1936–1939 (NH 270)",
+    "question": "Trong Văn kiện “Chung quanh vấn đề chính sách mới” (10/1936), Đảng nêu quan điểm: “Cuộc dân tộc giải phóng không nhất thiết phải kết hợp chặt chẽ với …… Nghĩa là không thể nói rằng muốn đánh đổ đế quốc cần phải phát triển…… Lý thuyết ấy có chỗ chưa xác đáng.” Từ còn thiếu trong các chỗ trống trên là:",
+    "options": [
+      "Cách mạng điền địa",
+      "Cách mạng dân tộc dân chủ nhân dân",
+      "Cách mạng tư sản",
+      "Cách mạng vô sản"
+    ],
+    "correct": 0,
+    "ref": "Ngân hàng 270 câu ôn tập LSĐ (Câu 47/270)",
+    "explanation": "Đáp án đúng theo bộ Ngân hàng 270 câu ôn tập môn Lịch sử Đảng là: \"Cách mạng điền địa\"."
+  },
+  {
+    "id": "bank-048",
+    "bankNum": 48,
+    "chapter": "ch1",
+    "source": "bank270",
+    "topic": "Chương I · Phong trào dân chủ 1936–1939 (NH 270)",
+    "question": "Điều kiện nào tạo ra khả năng đấu tranh công khai, hợp pháp cho phong trào cách mạng Đông Dương giai đoạn 1936 - 1939?",
+    "options": [
+      "Sự xuất hiện chủ nghĩa tư bản và nguy cơ Chiến tranh Thế giới thứ nhất",
+      "Đảng Cộng sản Pháp giao quyền cai trị Việt Nam cho Nhật",
+      "Mặt trận nhân dân Pháp lên cầm quyền ở Đông Dương",
+      "Chiến tranh Thế giới thứ hai kết thúc, phe phát-xít lên cầm quyền ở Đông Dương"
+    ],
+    "correct": 2,
+    "ref": "Ngân hàng 270 câu ôn tập LSĐ (Câu 48/270)",
+    "explanation": "Đáp án đúng theo bộ Ngân hàng 270 câu ôn tập môn Lịch sử Đảng là: \"Mặt trận nhân dân Pháp lên cầm quyền ở Đông Dương\"."
+  },
+  {
+    "id": "bank-049",
+    "bankNum": 49,
+    "chapter": "ch1",
+    "source": "bank270",
+    "topic": "Chương I · Phong trào dân chủ 1936–1939 (NH 270)",
+    "question": "Nhiệm vụ của cách mạng Việt Nam được Đảng ta xác định trong thời kỳ 1936 - 1939 là:",
+    "options": [
+      "Đánh đuổi quân đội Tưởng Giới Thạch và các phe phái phản động ở trong nước",
+      "Tịch thu ruộng đất của địa chủ phong kiến chia cho dân cày",
+      "Chống phát-xít, chống chiến tranh đế quốc, chống bọn phản động thuộc địa, đòi tự do, dân chủ, cơm áo hòa bình",
+      "Đàm phán thông qua ngoại giao với thực dân Pháp để giành lại độc lập dân tộc"
+    ],
+    "correct": 2,
+    "ref": "Ngân hàng 270 câu ôn tập LSĐ (Câu 49/270)",
+    "explanation": "Đáp án đúng theo bộ Ngân hàng 270 câu ôn tập môn Lịch sử Đảng là: \"Chống phát-xít, chống chiến tranh đế quốc, chống bọn phản động thuộc địa, đòi tự do, dân chủ, cơm áo hòa bình\"."
+  },
+  {
+    "id": "bank-050",
+    "bankNum": 50,
+    "chapter": "ch1",
+    "source": "bank270",
+    "topic": "Chương I · Phong trào dân chủ 1936–1939 (NH 270)",
+    "question": "Hình thức đấu tranh mới xuất hiện trong phong trào dân chủ 1936 - 1939 ở Việt Nam là:",
+    "options": [
+      "Mít-tinh biểu tình",
+      "Đấu tranh nghị trường",
+      "Đấu tranh chính trị",
+      "Bãi khoá, bãi công"
+    ],
+    "correct": 1,
+    "ref": "Ngân hàng 270 câu ôn tập LSĐ (Câu 50/270)",
+    "explanation": "Đáp án đúng theo bộ Ngân hàng 270 câu ôn tập môn Lịch sử Đảng là: \"Đấu tranh nghị trường\"."
+  },
+  {
+    "id": "bank-051",
+    "bankNum": 51,
+    "chapter": "ch1",
+    "source": "bank270",
+    "topic": "Chương I · Phong trào dân chủ 1936–1939 (NH 270)",
+    "question": "Chủ trương và nhận thức mới của Đảng trong những năm 1936 - 1939 đã xác định kẻ thù nguy hại trước mắt của nhân dân Đông Dương là:",
+    "options": [
+      "Chủ nghĩa phát-xít và phong kiến tay sai",
+      "Chủ nghĩa đế quốc và phong kiến",
+      "Phong kiến và tư sản mại bản",
+      "Phản động thuộc địa và bè lũ tay sai"
+    ],
+    "correct": 3,
+    "ref": "Ngân hàng 270 câu ôn tập LSĐ (Câu 51/270)",
+    "explanation": "Đáp án đúng theo bộ Ngân hàng 270 câu ôn tập môn Lịch sử Đảng là: \"Phản động thuộc địa và bè lũ tay sai\"."
+  },
+  {
+    "id": "bank-052",
+    "bankNum": 52,
+    "chapter": "ch1",
+    "source": "bank270",
+    "topic": "Chương I · Phong trào dân chủ 1936–1939 (NH 270)",
+    "question": "Một trong những ý nghĩa của phong trào vận động dân chủ 1936 - 1939 là:",
+    "options": [
+      "Thực dân Pháp phải chấp nhận tất cả những yêu sách dân chủ",
+      "Giúp cán bộ, đảng viên của Đảng được rèn luyện và trưởng thành",
+      "Thực dân Pháp rút quân ra khỏi lãnh thổ Việt Nam",
+      "Đưa các cán bộ của Đảng gia nhập vào Nghị trường Pháp"
+    ],
+    "correct": 1,
+    "ref": "Ngân hàng 270 câu ôn tập LSĐ (Câu 52/270)",
+    "explanation": "Đáp án đúng theo bộ Ngân hàng 270 câu ôn tập môn Lịch sử Đảng là: \"Giúp cán bộ, đảng viên của Đảng được rèn luyện và trưởng thành\"."
+  },
+  {
+    "id": "bank-053",
+    "bankNum": 53,
+    "chapter": "ch1",
+    "source": "bank270",
+    "topic": "Chương I · Phong trào dân chủ 1936–1939 (NH 270)",
+    "question": "Tháng 3/1938, Đảng quyết định thành lập tổ chức nào để tập hợp rộng rãi lực lượng đông đảo nhân dân chống phát-xít và tay sai phản động?",
+    "options": [
+      "Mặt trận Liên Việt",
+      "Mặt trận Thống nhất Dân tộc phản đế Đông Dương",
+      "Mặt trận Nhân dân phản đế Đông Dương",
+      "Mặt trận Dân chủ Đông Dương"
+    ],
+    "correct": 3,
+    "ref": "Ngân hàng 270 câu ôn tập LSĐ (Câu 53/270)",
+    "explanation": "Đáp án đúng theo bộ Ngân hàng 270 câu ôn tập môn Lịch sử Đảng là: \"Mặt trận Dân chủ Đông Dương\"."
+  },
+  {
+    "id": "bank-054",
+    "bankNum": 54,
+    "chapter": "ch1",
+    "source": "bank270",
+    "topic": "Chương I · Phong trào dân chủ 1936–1939 (NH 270)",
+    "question": "Đâu được coi là cuộc diễn tập lần thứ hai chuẩn bị cho Cách mạng Tháng Tám năm 1945 ở Việt Nam?",
+    "options": [
+      "Phong trào cách mạng 1930 - 1931",
+      "Cuộc vận động dân chủ 1936 - 1939",
+      "Cuộc vận động giải phóng dân tộc 1939 - 1945",
+      "Cao trào kháng Nhật cứu nước"
+    ],
+    "correct": 1,
+    "ref": "Ngân hàng 270 câu ôn tập LSĐ (Câu 54/270)",
+    "explanation": "Đáp án đúng theo bộ Ngân hàng 270 câu ôn tập môn Lịch sử Đảng là: \"Cuộc vận động dân chủ 1936 - 1939\"."
+  },
+  {
+    "id": "bank-055",
+    "bankNum": 55,
+    "chapter": "ch1",
+    "source": "bank270",
+    "topic": "Chương I · Giải phóng dân tộc & CMT8 (1939–1945) (NH 270)",
+    "question": "Từ việc theo dõi diễn biến của cuộc Chiến tranh Thế giới thứ hai và căn cứ vào tình hình trong nước, Ban Chấp hành Trung ương Đảng xác định nhiệm vụ trung tâm cách mạng Việt Nam trong giai đoạn 1939 - 1945 là:",
+    "options": [
+      "Chuẩn bị khởi nghĩa vũ trang",
+      "Giành lại ruộng đất cho dân cày nghèo",
+      "Phá kho thóc Nhật để cứu đói",
+      "Thành lập Mặt trận Việt Minh"
+    ],
+    "correct": 0,
+    "ref": "Ngân hàng 270 câu ôn tập LSĐ (Câu 55/270)",
+    "explanation": "Đáp án đúng theo bộ Ngân hàng 270 câu ôn tập môn Lịch sử Đảng là: \"Chuẩn bị khởi nghĩa vũ trang\"."
+  },
+  {
+    "id": "bank-056",
+    "bankNum": 56,
+    "chapter": "ch1",
+    "source": "bank270",
+    "topic": "Chương I · Giải phóng dân tộc & CMT8 (1939–1945) (NH 270)",
+    "question": "Trong giai đoạn 1939 - 1945, nhiệm vụ của cách mạng Việt Nam được Đảng ta đưa lên hàng đầu là gì?",
+    "options": [
+      "Đòi quyền dân chủ",
+      "Giải phóng dân tộc",
+      "Đánh đổ phong kiến",
+      "Đánh đổ tư sản"
+    ],
+    "correct": 1,
+    "ref": "Ngân hàng 270 câu ôn tập LSĐ (Câu 56/270)",
+    "explanation": "Đáp án đúng theo bộ Ngân hàng 270 câu ôn tập môn Lịch sử Đảng là: \"Giải phóng dân tộc\"."
+  },
+  {
+    "id": "bank-057",
+    "bankNum": 57,
+    "chapter": "ch1",
+    "source": "bank270",
+    "topic": "Chương I · Giải phóng dân tộc & CMT8 (1939–1945) (NH 270)",
+    "question": "Khi Chiến tranh Thế giới Thứ hai bùng nổ, Đảng đã tiến hành hoạt động gì để thích ứng với tình hình mới?",
+    "options": [
+      "Tuyên bố tự giải tán, chỉ để lại một bộ phận rất nhỏ hoạt động ngầm ở các thành phố",
+      "Hợp tác với quân đội Pháp để đảo chính Nhật",
+      "Rút vào hoạt động bí mật, chuyển trọng tâm công tác về nông thôn",
+      "Tăng cường các hoạt động chống phát-xít ở các thành phố lớn"
+    ],
+    "correct": 2,
+    "ref": "Ngân hàng 270 câu ôn tập LSĐ (Câu 57/270)",
+    "explanation": "Đáp án đúng theo bộ Ngân hàng 270 câu ôn tập môn Lịch sử Đảng là: \"Rút vào hoạt động bí mật, chuyển trọng tâm công tác về nông thôn\"."
+  },
+  {
+    "id": "bank-058",
+    "bankNum": 58,
+    "chapter": "ch1",
+    "source": "bank270",
+    "topic": "Chương I · Giải phóng dân tộc & CMT8 (1939–1945) (NH 270)",
+    "question": "Khi chiến tranh Thế giới Thứ hai bùng nổ, thực dân Pháp đã thi hành chính sách gì ở Việt Nam?",
+    "options": [
+      "Kinh tế thời chiến",
+      "Kinh tế thuộc địa thời chiến",
+      "Kinh tế chỉ huy",
+      "Kinh tế hàng hoá"
+    ],
+    "correct": 2,
+    "ref": "Ngân hàng 270 câu ôn tập LSĐ (Câu 58/270)",
+    "explanation": "Đáp án đúng theo bộ Ngân hàng 270 câu ôn tập môn Lịch sử Đảng là: \"Kinh tế chỉ huy\"."
+  },
+  {
+    "id": "bank-059",
+    "bankNum": 59,
+    "chapter": "ch1",
+    "source": "bank270",
+    "topic": "Chương I · Giải phóng dân tộc & CMT8 (1939–1945) (NH 270)",
+    "question": "Chính sách nào của Nhật - Pháp đã gây ra nạn đói lớn ở Việt Nam cuối năm 1944 - đầu năm 1945?",
+    "options": [
+      "Xuất khẩu các nguyên liệu chiến lược sang Nhật Bản",
+      "Bắt người dân nhổ lúa, trồng đay lấy nguyên liệu phục vụ chiến tranh",
+      "Đầu tư vào những ngành công nghiệp phục vụ quân sự",
+      "Kiểm soát toàn bộ hệ thống đường sá"
+    ],
+    "correct": 1,
+    "ref": "Ngân hàng 270 câu ôn tập LSĐ (Câu 59/270)",
+    "explanation": "Đáp án đúng theo bộ Ngân hàng 270 câu ôn tập môn Lịch sử Đảng là: \"Bắt người dân nhổ lúa, trồng đay lấy nguyên liệu phục vụ chiến tranh\"."
+  },
+  {
+    "id": "bank-060",
+    "bankNum": 60,
+    "chapter": "ch1",
+    "source": "bank270",
+    "topic": "Chương I · Giải phóng dân tộc & CMT8 (1939–1945) (NH 270)",
+    "question": "Điền từ còn thiếu vào chỗ trống về nhận định của Đảng ta tại Hội nghị Trung ương 5/1941: “Cuộc cách mạng Đông Dương trong giai đoạn hiện tại là một cuộc cách mạng ……”",
+    "options": [
+      "Tư sản dân quyền",
+      "Dân chủ tư sản",
+      "Xã hội chủ nghĩa",
+      "Dân tộc giải phóng"
+    ],
+    "correct": 3,
+    "ref": "Ngân hàng 270 câu ôn tập LSĐ (Câu 60/270)",
+    "explanation": "Đáp án đúng theo bộ Ngân hàng 270 câu ôn tập môn Lịch sử Đảng là: \"Dân tộc giải phóng\"."
+  },
+  {
+    "id": "bank-061",
+    "bankNum": 61,
+    "chapter": "ch1",
+    "source": "bank270",
+    "topic": "Chương I · Giải phóng dân tộc & CMT8 (1939–1945) (NH 270)",
+    "question": "Nguyễn Ái Quốc về nước trực tiếp lãnh đạo cách mạng Việt Nam vào năm nào?",
+    "options": [
+      "1930",
+      "1935",
+      "1941",
+      "1945"
+    ],
+    "correct": 2,
+    "ref": "Ngân hàng 270 câu ôn tập LSĐ (Câu 61/270 · Đã đối chiếu Giáo trình PTIT)",
+    "explanation": "Ngày 28/1/1941, sau 30 năm bôn ba tìm đường cứu nước, Nguyễn Ái Quốc vượt qua cột mốc 108 biên giới Việt – Trung về Pác Bó (Cao Bằng) trực tiếp lãnh đạo cách mạng Việt Nam."
+  },
+  {
+    "id": "bank-062",
+    "bankNum": 62,
+    "chapter": "ch1",
+    "source": "bank270",
+    "topic": "Chương I · Giải phóng dân tộc & CMT8 (1939–1945) (NH 270)",
+    "question": "Tại Hội Nghị Trung ương Đảng lần thứ VIII (5/1941), Nguyễn Ái Quốc đã chủ trương thành lập mặt trận nào?",
+    "options": [
+      "Mặt trận Liên Việt",
+      "Mặt trận Đồng Minh",
+      "Mặt trận Việt Minh",
+      "Mặt trận Dân tộc thống nhất phản đế Đông Dương"
+    ],
+    "correct": 2,
+    "ref": "Ngân hàng 270 câu ôn tập LSĐ (Câu 62/270)",
+    "explanation": "Đáp án đúng theo bộ Ngân hàng 270 câu ôn tập môn Lịch sử Đảng là: \"Mặt trận Việt Minh\"."
+  },
+  {
+    "id": "bank-063",
+    "bankNum": 63,
+    "chapter": "ch1",
+    "source": "bank270",
+    "topic": "Chương I · Giải phóng dân tộc & CMT8 (1939–1945) (NH 270)",
+    "question": "Để làm tiền đề cho cuộc Tổng khởi nghĩa Tháng 8/1945, chỉ thị “Nhật - Pháp bắn nhau và hành động của chúng ta” đã đề ra chủ trương nào dưới đây?",
+    "options": [
+      "Phát động tổng khởi nghĩa",
+      "Phát động khởi nghĩa từng phần",
+      "Phát động cao trào kháng Nhật cứu nước",
+      "Phát động phong trào kháng chiến kiến quốc"
+    ],
+    "correct": 2,
+    "ref": "Ngân hàng 270 câu ôn tập LSĐ (Câu 63/270)",
+    "explanation": "Đáp án đúng theo bộ Ngân hàng 270 câu ôn tập môn Lịch sử Đảng là: \"Phát động cao trào kháng Nhật cứu nước\"."
+  },
+  {
+    "id": "bank-064",
+    "bankNum": 64,
+    "chapter": "ch1",
+    "source": "bank270",
+    "topic": "Chương I · Giải phóng dân tộc & CMT8 (1939–1945) (NH 270)",
+    "question": "Điểm mới của Hội nghị lần thứ VIII (5/1941) so với Hội nghị lần thứ VI (11/1939) của ban Chấp hành Trung ương Đảng là:",
+    "options": [
+      "Mở rộng hình thức tập hợp lực lượng và thành lập Mặt trận Dân chủ Đông Dương",
+      "Đề cao hơn nữa nhiệm vụ giải phóng dân tộc",
+      "Đặt ra vấn đề giải phóng dân tộc trong từng nước Đông Dương",
+      "Chú trọng đấu tranh vũ trang để giải phóng dân tộc"
+    ],
+    "correct": 2,
+    "ref": "Ngân hàng 270 câu ôn tập LSĐ (Câu 64/270)",
+    "explanation": "Đáp án đúng theo bộ Ngân hàng 270 câu ôn tập môn Lịch sử Đảng là: \"Đặt ra vấn đề giải phóng dân tộc trong từng nước Đông Dương\"."
+  },
+  {
+    "id": "bank-065",
+    "bankNum": 65,
+    "chapter": "ch1",
+    "source": "bank270",
+    "topic": "Chương I · Giải phóng dân tộc & CMT8 (1939–1945) (NH 270)",
+    "question": "Đội Việt Nam tuyên truyền giải phóng quân ra đời vào thời gian nào?",
+    "options": [
+      "15/10/1930",
+      "30/12/1940",
+      "22/12/1944",
+      "27/11/1954"
+    ],
+    "correct": 2,
+    "ref": "Ngân hàng 270 câu ôn tập LSĐ (Câu 65/270 · Đã đối chiếu Giáo trình PTIT)",
+    "explanation": "Ngày 22/12/1944, theo chỉ thị của Hồ Chí Minh, Đội Việt Nam Tuyên truyền Giải phóng quân được thành lập tại khu rừng Trần Hưng Đạo (Cao Bằng) do Võ Nguyên Giáp chỉ huy."
+  },
+  {
+    "id": "bank-066",
+    "bankNum": 66,
+    "chapter": "ch1",
+    "source": "bank270",
+    "topic": "Chương I · Giải phóng dân tộc & CMT8 (1939–1945) (NH 270)",
+    "question": "Các cuộc khởi nghĩa Bắc Sơn, Nam Kì (1940) và binh biến Đô Lương (1941) đã để lại bài học kinh nghiệm gì cho cách mạng Việt Nam?",
+    "options": [
+      "Khởi nghĩa vũ trang và chiến tranh du kích",
+      "Thời cơ trong khởi nghĩa giành chính quyền",
+      "Đấu tranh trên lĩnh vực ngoại giao",
+      "Tiến hành tổng khởi nghĩa trước, có thể bỏ qua khởi nghĩa từng phần"
+    ],
+    "correct": 0,
+    "ref": "Ngân hàng 270 câu ôn tập LSĐ (Câu 66/270)",
+    "explanation": "Đáp án đúng theo bộ Ngân hàng 270 câu ôn tập môn Lịch sử Đảng là: \"Khởi nghĩa vũ trang và chiến tranh du kích\"."
+  },
+  {
+    "id": "bank-067",
+    "bankNum": 67,
+    "chapter": "ch1",
+    "source": "bank270",
+    "topic": "Chương I · Giải phóng dân tộc & CMT8 (1939–1945) (NH 270)",
+    "question": "Lá cờ đỏ sao vàng lần đầu tiên xuất hiện trong cuộc khởi nghĩa nào sau đây?",
+    "options": [
+      "Khởi nghĩa Yên Bái (1930)",
+      "Khởi nghĩa Nam Kì (1940)",
+      "Khởi nghĩa Yên Bái (1927)",
+      "Binh biến Đô Lương (1941)"
+    ],
+    "correct": 1,
+    "ref": "Ngân hàng 270 câu ôn tập LSĐ (Câu 67/270)",
+    "explanation": "Đáp án đúng theo bộ Ngân hàng 270 câu ôn tập môn Lịch sử Đảng là: \"Khởi nghĩa Nam Kì (1940)\"."
+  },
+  {
+    "id": "bank-068",
+    "bankNum": 68,
+    "chapter": "ch1",
+    "source": "bank270",
+    "topic": "Chương I · Giải phóng dân tộc & CMT8 (1939–1945) (NH 270)",
+    "question": "Hội nghị Quân sự cách mạng Bắc Kỳ (4/1945) đã xác định nhiệm vụ quan trọng, cần kíp của cách mạng Việt Nam là:",
+    "options": [
+      "Nhiệm vụ quân sự",
+      "Nhiệm vụ văn hoá",
+      "Nhiệm vụ kinh tế",
+      "Nhiệm vụ ngoại giao"
+    ],
+    "correct": 0,
+    "ref": "Ngân hàng 270 câu ôn tập LSĐ (Câu 68/270)",
+    "explanation": "Đáp án đúng theo bộ Ngân hàng 270 câu ôn tập môn Lịch sử Đảng là: \"Nhiệm vụ quân sự\"."
+  },
+  {
+    "id": "bank-069",
+    "bankNum": 69,
+    "chapter": "ch1",
+    "source": "bank270",
+    "topic": "Chương I · Giải phóng dân tộc & CMT8 (1939–1945) (NH 270)",
+    "question": "Chỉ thị Nhật - Pháp bắn nhau và hành động của chúng ta (3/1945) đã xác định kẻ thù cụ thể trước mắt, duy nhất của nhân dân Đông Dương là:",
+    "options": [
+      "Quân Nhật",
+      "Quân Pháp",
+      "Quân Đức",
+      "Quân Tưởng"
+    ],
+    "correct": 0,
+    "ref": "Ngân hàng 270 câu ôn tập LSĐ (Câu 69/270)",
+    "explanation": "Đáp án đúng theo bộ Ngân hàng 270 câu ôn tập môn Lịch sử Đảng là: \"Quân Nhật\"."
+  },
+  {
+    "id": "bank-070",
+    "bankNum": 70,
+    "chapter": "ch1",
+    "source": "bank270",
+    "topic": "Chương I · Giải phóng dân tộc & CMT8 (1939–1945) (NH 270)",
+    "question": "Khẩu hiệu “Đánh đuổi Nhật - Pháp” được thay bằng khẩu hiệu “Đánh đuổi phát-xít Nhật” được nêu trong:",
+    "options": [
+      "Hội nghị Ban thường vụ Trung ương Đảng (3/1945)",
+      "Chỉ thị Nhật - Pháp bắn nhau và hành động của chúng ta (3/1945)",
+      "Hội nghị toàn quốc của Đảng (8/1945)",
+      "Đại hội Quốc dân Tân Trào (8/1945)"
+    ],
+    "correct": 1,
+    "ref": "Ngân hàng 270 câu ôn tập LSĐ (Câu 70/270)",
+    "explanation": "Đáp án đúng theo bộ Ngân hàng 270 câu ôn tập môn Lịch sử Đảng là: \"Chỉ thị Nhật - Pháp bắn nhau và hành động của chúng ta (3/1945)\"."
+  },
+  {
+    "id": "bank-071",
+    "bankNum": 71,
+    "chapter": "ch1",
+    "source": "bank270",
+    "topic": "Chương I · Giải phóng dân tộc & CMT8 (1939–1945) (NH 270)",
+    "question": "Sự kiện nào dưới đây đã tạo ra thời cơ thuận lợi cho nhân dân ta giành lại độc lập vào tháng 8/1945?",
+    "options": [
+      "Sự thất bại của phe phát-xít tại chiến trường châu Mỹ",
+      "Sự thất bại của Hồng quân Liên Xô tại mặt trận Xô-Đức",
+      "Sự nổi dậy giành thắng lợi của nhân dân các nước Tây Âu",
+      "Sự đầu hàng vô điều kiện của phát-xít Nhật"
+    ],
+    "correct": 3,
+    "ref": "Ngân hàng 270 câu ôn tập LSĐ (Câu 71/270)",
+    "explanation": "Đáp án đúng theo bộ Ngân hàng 270 câu ôn tập môn Lịch sử Đảng là: \"Sự đầu hàng vô điều kiện của phát-xít Nhật\"."
+  },
+  {
+    "id": "bank-072",
+    "bankNum": 72,
+    "chapter": "ch1",
+    "source": "bank270",
+    "topic": "Chương I · Giải phóng dân tộc & CMT8 (1939–1945) (NH 270)",
+    "question": "Ở Châu Á, quân phiệt Nhật đã đầu hàng Đồng minh vô điều kiện vào năm nào?",
+    "options": [
+      "1940",
+      "1942",
+      "1945",
+      "1950"
+    ],
+    "correct": 2,
+    "ref": "Ngân hàng 270 câu ôn tập LSĐ (Câu 72/270 · Đã đối chiếu Giáo trình PTIT)",
+    "explanation": "Ngày 15/8/1945, Nhật hoàng tuyên bố đầu hàng Đồng minh không điều kiện, tạo ra thời cơ \"ngàn năm có một\" cho Tổng khởi nghĩa Tháng Tám 1945 ở Việt Nam."
+  },
+  {
+    "id": "bank-073",
+    "bankNum": 73,
+    "chapter": "ch1",
+    "source": "bank270",
+    "topic": "Chương I · Giải phóng dân tộc & CMT8 (1939–1945) (NH 270)",
+    "question": "Chủ trương phát động Tổng khởi nghĩa giành chính quyền năm 1945 được Đảng ta đưa ra trong:",
+    "options": [
+      "Hội nghị mở rộng của Ban thường vụ Trung ương Đảng (9/1945)",
+      "Hội nghị toàn quốc của Đảng (8/1945)",
+      "Hội nghị Quân sự cách mạng Bắc Kỳ (4/1945)",
+      "Hội nghị lần thứ VIII của Ban Chấp hành Trung ương Đảng (5/1941)"
+    ],
+    "correct": 1,
+    "ref": "Ngân hàng 270 câu ôn tập LSĐ (Câu 73/270)",
+    "explanation": "Đáp án đúng theo bộ Ngân hàng 270 câu ôn tập môn Lịch sử Đảng là: \"Hội nghị toàn quốc của Đảng (8/1945)\"."
+  },
+  {
+    "id": "bank-074",
+    "bankNum": 74,
+    "chapter": "ch1",
+    "source": "bank270",
+    "topic": "Chương I · Giải phóng dân tộc & CMT8 (1939–1945) (NH 270)",
+    "question": "Hội nghị toàn quốc của Đảng (từ 14 đến 15/8/1945) đã xác định nguyên tắc để chỉ đạo khởi nghĩa là:",
+    "options": [
+      "Riêng lẻ, từng phần",
+      "Chia từng giai đoạn nhỏ",
+      "Tận dụng thời cơ mỗi giai đoạn",
+      "Tập trung, thống nhất và kịp thời"
+    ],
+    "correct": 3,
+    "ref": "Ngân hàng 270 câu ôn tập LSĐ (Câu 74/270)",
+    "explanation": "Đáp án đúng theo bộ Ngân hàng 270 câu ôn tập môn Lịch sử Đảng là: \"Tập trung, thống nhất và kịp thời\"."
+  },
+  {
+    "id": "bank-075",
+    "bankNum": 75,
+    "chapter": "ch1",
+    "source": "bank270",
+    "topic": "Chương I · Giải phóng dân tộc & CMT8 (1939–1945) (NH 270)",
+    "question": "Đại hội Quốc dân họp tại Tân Trào (16/8/1945) của Đảng đã quyết định những vấn đề gì?",
+    "options": [
+      "Tán thành chủ trương Tổng khởi nghĩa của Đảng, quyết định đặt tên nước Việt Nam Dân chủ Cộng hòa",
+      "Thành lập mặt trận Việt Minh để chuẩn bị lực lượng vũ trang cho Tổng khởi nghĩa",
+      "Quyết định phương châm chiến lược cho Tổng khởi nghĩa là “táo bạo, bất ngờ, chắc thắng”",
+      "Bầu ra các chức vụ trong Đảng sau khi Tổng khởi nghĩa giành thắng lợi"
+    ],
+    "correct": 0,
+    "ref": "Ngân hàng 270 câu ôn tập LSĐ (Câu 75/270)",
+    "explanation": "Đáp án đúng theo bộ Ngân hàng 270 câu ôn tập môn Lịch sử Đảng là: \"Tán thành chủ trương Tổng khởi nghĩa của Đảng, quyết định đặt tên nước Việt Nam Dân chủ Cộng hòa\"."
+  },
+  {
+    "id": "bank-076",
+    "bankNum": 76,
+    "chapter": "ch1",
+    "source": "bank270",
+    "topic": "Chương I · Giải phóng dân tộc & CMT8 (1939–1945) (NH 270)",
+    "question": "Đảng đã xác định thời cơ “ngàn năm có một” của Cách mạng Tháng Tám năm 1945 tồn tại trong khoảng thời gian nào?",
+    "options": [
+      "Từ sau khi Nhật đầu hàng Đồng minh đến khi quân Đồng minh vào Đông Dương",
+      "Từ sau khi quân Đồng minh vào Đông Dương đến trước khi quân Nhật đầu hàng Đồng minh",
+      "Từ sau khi Nhật đầu hàng Đồng minh đến trước khi quân Đồng minh vào Đông Dương",
+      "Từ trước khi Nhật đầu hàng Đồng minh đến sau khi quân Đồng minh vào Đông Dương"
+    ],
+    "correct": 2,
+    "ref": "Ngân hàng 270 câu ôn tập LSĐ (Câu 76/270)",
+    "explanation": "Đáp án đúng theo bộ Ngân hàng 270 câu ôn tập môn Lịch sử Đảng là: \"Từ sau khi Nhật đầu hàng Đồng minh đến trước khi quân Đồng minh vào Đông Dương\"."
+  },
+  {
+    "id": "bank-077",
+    "bankNum": 77,
+    "chapter": "ch1",
+    "source": "bank270",
+    "topic": "Chương I · Giải phóng dân tộc & CMT8 (1939–1945) (NH 270)",
+    "question": "Ngày 16/8/1945, Đại hội quốc dân họp tại Tân Trào (Tuyên Quang) đã quyết định thành lập tổ chức nào?",
+    "options": [
+      "Ủy ban giải phóng dân tộc Việt Nam",
+      "Mặt trận Việt Minh",
+      "Ủy ban khởi nghĩa toàn quốc",
+      "Mặt trận Nhân dân Đông Dương"
+    ],
+    "correct": 0,
+    "ref": "Ngân hàng 270 câu ôn tập LSĐ (Câu 77/270)",
+    "explanation": "Đáp án đúng theo bộ Ngân hàng 270 câu ôn tập môn Lịch sử Đảng là: \"Ủy ban giải phóng dân tộc Việt Nam\"."
+  },
+  {
+    "id": "bank-078",
+    "bankNum": 78,
+    "chapter": "ch1",
+    "source": "bank270",
+    "topic": "Chương I · Giải phóng dân tộc & CMT8 (1939–1945) (NH 270)",
+    "question": "Trước Cách mạng Tháng Tám 1945, tổ chức nào đã thực hiện nhiệm vụ của một Chính phủ lâm thời?",
+    "options": [
+      "Ủy ban khởi nghĩa toàn quốc",
+      "Đảng Cộng sản Đông Dương",
+      "Ủy ban dân tộc Giải phóng Việt Nam",
+      "Mặt trận Việt Minh"
+    ],
+    "correct": 2,
+    "ref": "Ngân hàng 270 câu ôn tập LSĐ (Câu 78/270)",
+    "explanation": "Đáp án đúng theo bộ Ngân hàng 270 câu ôn tập môn Lịch sử Đảng là: \"Ủy ban dân tộc Giải phóng Việt Nam\"."
+  },
+  {
+    "id": "bank-079",
+    "bankNum": 79,
+    "chapter": "ch1",
+    "source": "bank270",
+    "topic": "Chương I · Giải phóng dân tộc & CMT8 (1939–1945) (NH 270)",
+    "question": "Cách mạng giành chính quyền ở Hà Nội trong Cách mạng Tháng Tám nổ ra vào thời gian nào?",
+    "options": [
+      "18/8/1945",
+      "19/8/1945",
+      "23/8/1945",
+      "25/8/1945"
+    ],
+    "correct": 1,
+    "ref": "Ngân hàng 270 câu ôn tập LSĐ (Câu 79/270 · Đã đối chiếu Giáo trình PTIT)",
+    "explanation": "Ngày 19/8/1945, nhân dân Hà Nội tiến hành khởi nghĩa giành chính quyền thắng lợi, cổ vũ mạnh mẽ phong trào Tổng khởi nghĩa trên cả nước."
+  },
+  {
+    "id": "bank-080",
+    "bankNum": 80,
+    "chapter": "ch1",
+    "source": "bank270",
+    "topic": "Chương I · Giải phóng dân tộc & CMT8 (1939–1945) (NH 270)",
+    "question": "Phương pháp đấu tranh cơ bản trong Cách mạng Tháng Tám năm 1945 là:",
+    "options": [
+      "Đấu tranh chính trị kết hợp với đấu tranh báo chí",
+      "Đấu tranh vũ trang kết hợp với đấu tranh ngoại giao",
+      "Đấu tranh chính trị kết hợp với đấu tranh vũ trang",
+      "Đấu tranh chính trị kết hợp với đấu tranh nghị trường"
+    ],
+    "correct": 2,
+    "ref": "Ngân hàng 270 câu ôn tập LSĐ (Câu 80/270)",
+    "explanation": "Đáp án đúng theo bộ Ngân hàng 270 câu ôn tập môn Lịch sử Đảng là: \"Đấu tranh chính trị kết hợp với đấu tranh vũ trang\"."
+  },
+  {
+    "id": "bank-081",
+    "bankNum": 81,
+    "chapter": "ch1",
+    "source": "bank270",
+    "topic": "Chương I · Giải phóng dân tộc & CMT8 (1939–1945) (NH 270)",
+    "question": "Theo giáo trình môn Lịch sử Đảng Cộng sản Việt Nam, nhân tố nào được xem là nhân tố chủ yếu, quyết định thắng lợi của Cách mạng Tháng Tám năm 1945?",
+    "options": [
+      "Liên minh công - nông",
+      "Bối cảnh quốc tế thuận lợi",
+      "Sự lãnh đạo của Đảng",
+      "Thành lập mặt trận dân tộc thống nhất"
+    ],
+    "correct": 2,
+    "ref": "Ngân hàng 270 câu ôn tập LSĐ (Câu 81/270)",
+    "explanation": "Đáp án đúng theo bộ Ngân hàng 270 câu ôn tập môn Lịch sử Đảng là: \"Sự lãnh đạo của Đảng\"."
+  },
+  {
+    "id": "bank-082",
+    "bankNum": 82,
+    "chapter": "ch1",
+    "source": "bank270",
+    "topic": "Chương I · Giải phóng dân tộc & CMT8 (1939–1945) (NH 270)",
+    "question": "Trong các bài học kinh nghiệm được rút ra từ Cách mạng Tháng Tám năm 1945, bài học nào có ý nghĩa hàng đầu trong đường lối cách mạng của Đảng?",
+    "options": [
+      "Lợi dụng mâu thuẫn trong hàng ngũ kẻ thù",
+      "Nắm vững nghệ thuật khởi nghĩa, chọn đúng kẻ thù của cách mạng",
+      "Toàn dân nổi dậy trên nền tảng khối liên minh công - nông",
+      "Giương cao ngọn cờ độc lập dân tộc, kết hợp đúng đắn hai nhiệm vụ chống đế quốc và chống phong kiến"
+    ],
+    "correct": 3,
+    "ref": "Ngân hàng 270 câu ôn tập LSĐ (Câu 82/270)",
+    "explanation": "Đáp án đúng theo bộ Ngân hàng 270 câu ôn tập môn Lịch sử Đảng là: \"Giương cao ngọn cờ độc lập dân tộc, kết hợp đúng đắn hai nhiệm vụ chống đế quốc và chống phong kiến\"."
+  },
+  {
+    "id": "bank-083",
+    "bankNum": 83,
+    "chapter": "ch1",
+    "source": "bank270",
+    "topic": "Chương I · Giải phóng dân tộc & CMT8 (1939–1945) (NH 270)",
+    "question": "Tính chất của cuộc Cách mạng Tháng Tám năm 1945 là:",
+    "options": [
+      "Cuộc cách mạng giải phóng giai cấp",
+      "Cuộc cách mạng giải phóng dân tộc",
+      "Cuộc cách mạng tư sản",
+      "Cuộc cách mạng khoa học kỹ thuật"
+    ],
+    "correct": 1,
+    "ref": "Ngân hàng 270 câu ôn tập LSĐ (Câu 83/270)",
+    "explanation": "Đáp án đúng theo bộ Ngân hàng 270 câu ôn tập môn Lịch sử Đảng là: \"Cuộc cách mạng giải phóng dân tộc\"."
+  },
+  {
+    "id": "bank-084",
+    "bankNum": 84,
+    "chapter": "ch1",
+    "source": "bank270",
+    "topic": "Chương I · Giải phóng dân tộc & CMT8 (1939–1945) (NH 270)",
+    "question": "Về ý nghĩa lịch sử, Cách mạng Tháng Tám năm 1945 đã mở ra cho cách mạng Việt Nam kỷ nguyên mới, đó là:",
+    "options": [
+      "Tiến nhanh trên con đường xã hội chủ nghĩa",
+      "Độc lập và tự do",
+      "Giàu mạnh và phát triển",
+      "Công nghiệp hoá - hiện đại hoá"
+    ],
+    "correct": 1,
+    "ref": "Ngân hàng 270 câu ôn tập LSĐ (Câu 84/270)",
+    "explanation": "Đáp án đúng theo bộ Ngân hàng 270 câu ôn tập môn Lịch sử Đảng là: \"Độc lập và tự do\"."
+  },
+  {
+    "id": "bank-085",
+    "bankNum": 85,
+    "chapter": "ch2",
+    "source": "bank270",
+    "topic": "Chương II · Kháng chiến chống Pháp (1945–1954) (NH 270)",
+    "question": "Sau Cách mạng Tháng Tám năm 1945, Nhà nước Việt Nam Dân chủ Cộng hoà đã gặp khó khăn gì trong lĩnh vực đối ngoại?",
+    "options": [
+      "Chưa có quốc gia nào ủng hộ lập trường độc lập và công nhận địa vị pháp lý về mặt nhà nước của Việt Nam",
+      "Mối quan hệ giữa nước ta với các nước xã hội chủ nghĩa ở Đông Âu trở nên xấu đi",
+      "Các nước tư bản bao vây, cấm vận nước ta",
+      "Các nước trong khối ASEAN cắt viện trợ về vũ khí và lương thực cho nước ta"
+    ],
+    "correct": 0,
+    "ref": "Ngân hàng 270 câu ôn tập LSĐ (Câu 85/270)",
+    "explanation": "Đáp án đúng theo bộ Ngân hàng 270 câu ôn tập môn Lịch sử Đảng là: \"Chưa có quốc gia nào ủng hộ lập trường độc lập và công nhận địa vị pháp lý về mặt nhà nước của Việt Nam\"."
+  },
+  {
+    "id": "bank-086",
+    "bankNum": 86,
+    "chapter": "ch2",
+    "source": "bank270",
+    "topic": "Chương II · Kháng chiến chống Pháp (1945–1954) (NH 270)",
+    "question": "Sau Cách mạng Tháng Tám năm 1945, kẻ thù nguy hiểm nhất của nước ta là:",
+    "options": [
+      "Quân đội Tưởng Giới Thạch",
+      "Thực dân Anh",
+      "Thực dân Pháp",
+      "Phát-xít Nhật"
+    ],
+    "correct": 2,
+    "ref": "Ngân hàng 270 câu ôn tập LSĐ (Câu 86/270)",
+    "explanation": "Đáp án đúng theo bộ Ngân hàng 270 câu ôn tập môn Lịch sử Đảng là: \"Thực dân Pháp\"."
+  },
+  {
+    "id": "bank-087",
+    "bankNum": 87,
+    "chapter": "ch2",
+    "source": "bank270",
+    "topic": "Chương II · Kháng chiến chống Pháp (1945–1954) (NH 270)",
+    "question": "Đâu là âm mưu của quân đội Tưởng Giới Thạch và lực lượng tay sai khi kéo quân vào miền Bắc Việt Nam dưới danh nghĩa giải giáp quân Nhật?",
+    "options": [
+      "Diệt Cộng, cầm Hồ",
+      "Dùng Việt Nam làm bàn đạp để thực hiện xâm lược Campuchia",
+      "Giúp đỡ thực dân Pháp quay trở lại xâm lược Việt Nam",
+      "Ngăn chặn quân Anh tiến ra miền Bắc"
+    ],
+    "correct": 0,
+    "ref": "Ngân hàng 270 câu ôn tập LSĐ (Câu 87/270)",
+    "explanation": "Đáp án đúng theo bộ Ngân hàng 270 câu ôn tập môn Lịch sử Đảng là: \"Diệt Cộng, cầm Hồ\"."
+  },
+  {
+    "id": "bank-088",
+    "bankNum": 88,
+    "chapter": "ch2",
+    "source": "bank270",
+    "topic": "Chương II · Kháng chiến chống Pháp (1945–1954) (NH 270)",
+    "question": "Tình hình tài chính của nước ta sau Cách mạng Tháng Tám có đặc điểm nổi bật là:",
+    "options": [
+      "Bị quân đội Trung Hoa Dân Quốc thao túng",
+      "Ngân khố nhà nước trống rỗng",
+      "Lệ thuộc vào các ngân hàng của Pháp và Nhật",
+      "Nền tài chính quốc gia bước đầu được xây dựng"
+    ],
+    "correct": 1,
+    "ref": "Ngân hàng 270 câu ôn tập LSĐ (Câu 88/270)",
+    "explanation": "Đáp án đúng theo bộ Ngân hàng 270 câu ôn tập môn Lịch sử Đảng là: \"Ngân khố nhà nước trống rỗng\"."
+  },
+  {
+    "id": "bank-089",
+    "bankNum": 89,
+    "chapter": "ch2",
+    "source": "bank270",
+    "topic": "Chương II · Kháng chiến chống Pháp (1945–1954) (NH 270)",
+    "question": "Tình hình kinh tế của nước ta sau Cách mạng Tháng Tám có đặc điểm là:",
+    "options": [
+      "Công nghiệp phát triển, nông nghiệp, thủ công nghiệp kém phát triển",
+      "Nông nghiệp phát triển, công nghiệp, thủ công nghiệp kém phát triển",
+      "Công nghiệp đình đốn, nông nghiệp bị hoang hóa",
+      "Nền kinh tế với cơ cấu ngành công - nông nghiệp đang phát triển"
+    ],
+    "correct": 2,
+    "ref": "Ngân hàng 270 câu ôn tập LSĐ (Câu 89/270)",
+    "explanation": "Đáp án đúng theo bộ Ngân hàng 270 câu ôn tập môn Lịch sử Đảng là: \"Công nghiệp đình đốn, nông nghiệp bị hoang hóa\"."
+  },
+  {
+    "id": "bank-090",
+    "bankNum": 90,
+    "chapter": "ch2",
+    "source": "bank270",
+    "topic": "Chương II · Kháng chiến chống Pháp (1945–1954) (NH 270)",
+    "question": "Nhà nước Việt Nam Dân chủ Cộng hoà được thành lập năm 1945 là nhà nước …… đầu tiên ở Đông Nam Á. Từ còn thiếu trong chỗ trống là:",
+    "options": [
+      "Công nông",
+      "Phong kiến",
+      "Tư sản",
+      "Cộng sản"
+    ],
+    "correct": 0,
+    "ref": "Ngân hàng 270 câu ôn tập LSĐ (Câu 90/270)",
+    "explanation": "Đáp án đúng theo bộ Ngân hàng 270 câu ôn tập môn Lịch sử Đảng là: \"Công nông\"."
+  },
+  {
+    "id": "bank-091",
+    "bankNum": 91,
+    "chapter": "ch2",
+    "source": "bank270",
+    "topic": "Chương II · Kháng chiến chống Pháp (1945–1954) (NH 270)",
+    "question": "Ý nào dưới đây không phải là biện pháp giải quyết nạn đói do Chính phủ đề ra?",
+    "options": [
+      "Bãi bỏ thuế thân và các thứ thuế vô lý khác",
+      "Thu mua lương thực từ nước ngoài",
+      "Thực hiện chính sách giảm tô 25%",
+      "Đẩy mạnh tăng gia sản xuất"
+    ],
+    "correct": 1,
+    "ref": "Ngân hàng 270 câu ôn tập LSĐ (Câu 91/270)",
+    "explanation": "Đáp án đúng theo bộ Ngân hàng 270 câu ôn tập môn Lịch sử Đảng là: \"Thu mua lương thực từ nước ngoài\"."
+  },
+  {
+    "id": "bank-092",
+    "bankNum": 92,
+    "chapter": "ch2",
+    "source": "bank270",
+    "topic": "Chương II · Kháng chiến chống Pháp (1945–1954) (NH 270)",
+    "question": "Chính phủ nước Việt Nam Dân chủ Cộng hoà làm gì để khẳng định quyền về kinh tế - tài chính?",
+    "options": [
+      "Phát hành đồng giấy bạc Việt Nam",
+      "Tịch thu gia sản của đế quốc, Việt gian",
+      "Kêu gọi đóng góp từ quần chúng nhân dân",
+      "Thu thuế nông nghiệp theo biểu thuế thời Pháp thuộc"
+    ],
+    "correct": 0,
+    "ref": "Ngân hàng 270 câu ôn tập LSĐ (Câu 92/270)",
+    "explanation": "Đáp án đúng theo bộ Ngân hàng 270 câu ôn tập môn Lịch sử Đảng là: \"Phát hành đồng giấy bạc Việt Nam\"."
+  },
+  {
+    "id": "bank-093",
+    "bankNum": 93,
+    "chapter": "ch2",
+    "source": "bank270",
+    "topic": "Chương II · Kháng chiến chống Pháp (1945–1954) (NH 270)",
+    "question": "Điền từ còn thiếu vào chỗ trống: “Một dân tộc dốt là một dân tộc …… Vì vậy tôi đề nghị mở một chiến dịch chống nạn mù chữ.” (Trích phát biểu của Chủ tịch Hồ Chí Minh tại buổi họp đầu tiên của Hội đồng Chính phủ ngày 3/9/1945)",
+    "options": [
+      "Đói",
+      "Kém",
+      "Yếu",
+      "Hèn"
+    ],
+    "correct": 2,
+    "ref": "Ngân hàng 270 câu ôn tập LSĐ (Câu 93/270 · Đã đối chiếu Giáo trình PTIT)",
+    "explanation": "Tại phiên họp đầu tiên của Hội đồng Chính phủ ngày 3/9/1945, Chủ tịch Hồ Chí Minh khẳng định: \"Một dân tộc dốt là một dân tộc yếu\" và đề nghị mở chiến dịch chống nạn mù chữ."
+  },
+  {
+    "id": "bank-094",
+    "bankNum": 94,
+    "chapter": "ch2",
+    "source": "bank270",
+    "topic": "Chương II · Kháng chiến chống Pháp (1945–1954) (NH 270)",
+    "question": "Để diệt giặc dốt, Chủ tịch Hồ Chí Minh đã ký sắc lệnh thông qua việc thành lập tổ chức nào dưới đây?",
+    "options": [
+      "Bộ Quốc gia Giáo dục",
+      "Hiệp hội Giáo dục Ngoài công lập Việt Nam",
+      "Tổ chức tình nguyện vì giáo dục",
+      "Nha Bình dân học vụ"
+    ],
+    "correct": 3,
+    "ref": "Ngân hàng 270 câu ôn tập LSĐ (Câu 94/270)",
+    "explanation": "Đáp án đúng theo bộ Ngân hàng 270 câu ôn tập môn Lịch sử Đảng là: \"Nha Bình dân học vụ\"."
+  },
+  {
+    "id": "bank-095",
+    "bankNum": 95,
+    "chapter": "ch2",
+    "source": "bank270",
+    "topic": "Chương II · Kháng chiến chống Pháp (1945–1954) (NH 270)",
+    "question": "Nha Bình dân học vụ được thành lập vào năm nào?",
+    "options": [
+      "1945",
+      "1955",
+      "1965",
+      "1975"
+    ],
+    "correct": 0,
+    "ref": "Ngân hàng 270 câu ôn tập LSĐ (Câu 95/270 · Đã đối chiếu Giáo trình PTIT)",
+    "explanation": "Ngày 8/9/1945, Chính phủ lâm thời ban hành Sắc lệnh thành lập Nha Bình dân học vụ để tổ chức phong trào xóa nạn mù chữ trên toàn quốc."
+  },
+  {
+    "id": "bank-096",
+    "bankNum": 96,
+    "chapter": "ch2",
+    "source": "bank270",
+    "topic": "Chương II · Kháng chiến chống Pháp (1945–1954) (NH 270)",
+    "question": "Điền vào chỗ trống từ còn thiếu để hoàn thành câu nói sau của Chủ tịch Hồ Chí Minh: “Ngày nay chúng ta đã xây dựng nên nước Việt Nam Dân chủ Cộng hoà. Nhưng nếu nước độc lập mà dân không được hưởng …… thì độc lập cũng chẳng có ý nghĩa gì.” (Trích Thư gửi Uỷ ban nhân dân các kỳ, tỉnh, huyện và làng ngày 17/10/1945)",
+    "options": [
+      "Hạnh phúc, công bằng",
+      "Cơm ăn, áo mặc",
+      "Hạnh phúc, tự do",
+      "Ruộng đất, ấm no"
+    ],
+    "correct": 2,
+    "ref": "Ngân hàng 270 câu ôn tập LSĐ (Câu 96/270)",
+    "explanation": "Đáp án đúng theo bộ Ngân hàng 270 câu ôn tập môn Lịch sử Đảng là: \"Hạnh phúc, tự do\"."
+  },
+  {
+    "id": "bank-097",
+    "bankNum": 97,
+    "chapter": "ch2",
+    "source": "bank270",
+    "topic": "Chương II · Kháng chiến chống Pháp (1945–1954) (NH 270)",
+    "question": "Tính đến cuối năm 1946, nước ta có khoảng bao nhiêu người biết đọc, biết viết chữ Quốc ngữ?",
+    "options": [
+      "Hơn 1 triệu người",
+      "Hơn 1,5 triệu người",
+      "Hơn 2 triệu người",
+      "Hơn 2,5 triệu người"
+    ],
+    "correct": 3,
+    "ref": "Ngân hàng 270 câu ôn tập LSĐ (Câu 97/270)",
+    "explanation": "Đáp án đúng theo bộ Ngân hàng 270 câu ôn tập môn Lịch sử Đảng là: \"Hơn 2,5 triệu người\"."
+  },
+  {
+    "id": "bank-098",
+    "bankNum": 98,
+    "chapter": "ch2",
+    "source": "bank270",
+    "topic": "Chương II · Kháng chiến chống Pháp (1945–1954) (NH 270)",
+    "question": "Hoạt động nào dưới đây được Chủ tịch Hồ Chí Minh đặc biệt coi trọng, thể hiện tính ưu việt của chế độ mới, góp phần tích cực xây dựng hệ thống chính quyền cách mạng, phát huy quyền làm chủ của nhân dân?",
+    "options": [
+      "Chống giặc dốt, xoá nạn mù chữ",
+      "Trồng cây gây rừng",
+      "Khai hoang làm kinh tế mới",
+      "Cải cách ruộng đất"
+    ],
+    "correct": 0,
+    "ref": "Ngân hàng 270 câu ôn tập LSĐ (Câu 98/270)",
+    "explanation": "Đáp án đúng theo bộ Ngân hàng 270 câu ôn tập môn Lịch sử Đảng là: \"Chống giặc dốt, xoá nạn mù chữ\"."
+  },
+  {
+    "id": "bank-099",
+    "bankNum": 99,
+    "chapter": "ch2",
+    "source": "bank270",
+    "topic": "Chương II · Kháng chiến chống Pháp (1945–1954) (NH 270)",
+    "question": "Sau Cách mạng Tháng Tám, Đảng và Chính phủ lâm thời đã phát động toàn dân xây dựng nếp sống văn hóa mới nhằm:",
+    "options": [
+      "Phát triển đất nước theo văn minh phương Tây",
+      "Hội nhập văn hoá quốc tế",
+      "Nâng cao tinh thần chống giặc trong tầng lớp thanh niên",
+      "Đẩy lùi các tệ nạn, hủ tục, thói quen cũ, lạc hậu cản trở tiến bộ"
+    ],
+    "correct": 3,
+    "ref": "Ngân hàng 270 câu ôn tập LSĐ (Câu 99/270)",
+    "explanation": "Đáp án đúng theo bộ Ngân hàng 270 câu ôn tập môn Lịch sử Đảng là: \"Đẩy lùi các tệ nạn, hủ tục, thói quen cũ, lạc hậu cản trở tiến bộ\"."
+  },
+  {
+    "id": "bank-100",
+    "bankNum": 100,
+    "chapter": "ch2",
+    "source": "bank270",
+    "topic": "Chương II · Kháng chiến chống Pháp (1945–1954) (NH 270)",
+    "question": "Để khẳng định địa vị pháp lý của Nhà nước Việt Nam Dân chủ Cộng hoà, Đảng đã chủ trương tổ chức hoạt động nào dưới đây?",
+    "options": [
+      "Bầu cử toàn quốc để bầu ra Quốc hội và Chính phủ chính thức",
+      "Xây dựng các trụ sở làm việc trong khu vực tản cư",
+      "Đổi tên Đảng ta thành Liên Việt Cách mạng Đảng",
+      "Đổi tên nước ta thành Cộng hoà xã hội chủ nghĩa Việt Nam"
+    ],
+    "correct": 0,
+    "ref": "Ngân hàng 270 câu ôn tập LSĐ (Câu 100/270)",
+    "explanation": "Đáp án đúng theo bộ Ngân hàng 270 câu ôn tập môn Lịch sử Đảng là: \"Bầu cử toàn quốc để bầu ra Quốc hội và Chính phủ chính thức\"."
+  },
+  {
+    "id": "bank-101",
+    "bankNum": 101,
+    "chapter": "ch2",
+    "source": "bank270",
+    "topic": "Chương II · Kháng chiến chống Pháp (1945–1954) (NH 270)",
+    "question": "Cuộc Tổng tuyển cử toàn quốc đầu tiên của nước Việt Nam Dân chủ Cộng hoà được diễn ra vào thời gian nào?",
+    "options": [
+      "5/1/1945",
+      "6/1/1946",
+      "7/1/1947",
+      "8/1/1948"
+    ],
+    "correct": 1,
+    "ref": "Ngân hàng 270 câu ôn tập LSĐ (Câu 101/270 · Đã đối chiếu Giáo trình PTIT)",
+    "explanation": "Ngày 6/1/1946, cuộc Tổng tuyển cử bầu Quốc hội khóa I nước Việt Nam Dân chủ Cộng hòa diễn ra trong cả nước theo nguyên tắc phổ thông đầu phiếu."
+  },
+  {
+    "id": "bank-102",
+    "bankNum": 102,
+    "chapter": "ch2",
+    "source": "bank270",
+    "topic": "Chương II · Kháng chiến chống Pháp (1945–1954) (NH 270)",
+    "question": "Hình thức bầu cử nào dưới đây được Đảng đề ra để người dân bầu Quốc hội và thành lập Chính phủ chính thức vào ngày 6/1/1946?",
+    "options": [
+      "Giơ tay bầu trực tiếp",
+      "Phổ thông đầu phiếu",
+      "Chấp chính quan",
+      "Đại cử tri đoàn"
+    ],
+    "correct": 1,
+    "ref": "Ngân hàng 270 câu ôn tập LSĐ (Câu 102/270)",
+    "explanation": "Đáp án đúng theo bộ Ngân hàng 270 câu ôn tập môn Lịch sử Đảng là: \"Phổ thông đầu phiếu\"."
+  },
+  {
+    "id": "bank-103",
+    "bankNum": 103,
+    "chapter": "ch2",
+    "source": "bank270",
+    "topic": "Chương II · Kháng chiến chống Pháp (1945–1954) (NH 270)",
+    "question": "Điền từ còn thiếu vào chỗ trống để hoàn thành câu nói sau đây của Chủ tịch Hồ Chí Minh: “Các cơ quan của Chính phủ từ toàn quốc đến các làng, đều là …… của dân, nghĩa là để gánh việc chung cho dân, chứ không phải đè đầu dân như trong thời kỳ dưới quyền thống trị của Pháp, Nhật.” (Trích Thư gửi Uỷ ban nhân dân các kỳ, tỉnh, huyện và làng 17/10/1945)",
+    "options": [
+      "Công bộc",
+      "Bạn hữu",
+      "Đồng minh",
+      "Giúp việc"
+    ],
+    "correct": 0,
+    "ref": "Ngân hàng 270 câu ôn tập LSĐ (Câu 103/270)",
+    "explanation": "Đáp án đúng theo bộ Ngân hàng 270 câu ôn tập môn Lịch sử Đảng là: \"Công bộc\"."
+  },
+  {
+    "id": "bank-104",
+    "bankNum": 104,
+    "chapter": "ch2",
+    "source": "bank270",
+    "topic": "Chương II · Kháng chiến chống Pháp (1945–1954) (NH 270)",
+    "question": "Quốc hội thông qua bản Hiến pháp đầu tiên của nước Việt Nam Dân chủ Cộng hoà vào năm:",
+    "options": [
+      "1946",
+      "1954",
+      "1975",
+      "1992"
+    ],
+    "correct": 0,
+    "ref": "Ngân hàng 270 câu ôn tập LSĐ (Câu 104/270 · Đã đối chiếu Giáo trình PTIT)",
+    "explanation": "Ngày 9/11/1946, tại kỳ họp thứ hai, Quốc hội khóa I đã thông qua bản Hiến pháp đầu tiên của nước Việt Nam Dân chủ Cộng hòa (Hiến pháp năm 1946)."
+  },
+  {
+    "id": "bank-105",
+    "bankNum": 105,
+    "chapter": "ch2",
+    "source": "bank270",
+    "topic": "Chương II · Kháng chiến chống Pháp (1945–1954) (NH 270)",
+    "question": "Bản Hiến pháp đầu tiên của nước Việt Nam Dân chủ Cộng hoà do ai chủ trì soạn thảo?",
+    "options": [
+      "Nguyễn Văn Tố",
+      "Võ Nguyên Giáp",
+      "Huỳnh Thúc Kháng",
+      "Hồ Chí Minh"
+    ],
+    "correct": 3,
+    "ref": "Ngân hàng 270 câu ôn tập LSĐ (Câu 105/270)",
+    "explanation": "Đáp án đúng theo bộ Ngân hàng 270 câu ôn tập môn Lịch sử Đảng là: \"Hồ Chí Minh\"."
+  },
+  {
+    "id": "bank-106",
+    "bankNum": 106,
+    "chapter": "ch2",
+    "source": "bank270",
+    "topic": "Chương II · Kháng chiến chống Pháp (1945–1954) (NH 270)",
+    "question": "Trước yêu cầu tăng cường lực lượng cho cách mạng và tập trung chống Pháp ở Nam Bộ đã dẫn đến sự ra đời của tổ chức:",
+    "options": [
+      "Hội Liên hiệp Quốc dân Việt Nam",
+      "Liên hiệp các tổ chức hữu nghị Việt Nam",
+      "Hội Liên hiệp các dân tộc bị áp bức ở Á Đông",
+      "Hội Liên hiệp thuộc địa ở Pa-ri"
+    ],
+    "correct": 0,
+    "ref": "Ngân hàng 270 câu ôn tập LSĐ (Câu 106/270)",
+    "explanation": "Đáp án đúng theo bộ Ngân hàng 270 câu ôn tập môn Lịch sử Đảng là: \"Hội Liên hiệp Quốc dân Việt Nam\"."
+  },
+  {
+    "id": "bank-107",
+    "bankNum": 107,
+    "chapter": "ch2",
+    "source": "bank270",
+    "topic": "Chương II · Kháng chiến chống Pháp (1945–1954) (NH 270)",
+    "question": "Sau ngày bầu cử Quốc hội (1/1946), nước ta đã làm gì để xây dựng chính quyền địa phương?",
+    "options": [
+      "Thành lập các đơn vị lực lượng vũ trang mới",
+      "Thành lập các tổ du kích làm nhiệm vụ bảo đảm an ninh",
+      "Bầu cử Hội đồng nhân dân các cấp",
+      "Thành lập đội dân quân tự vệ ở các làng xã"
+    ],
+    "correct": 2,
+    "ref": "Ngân hàng 270 câu ôn tập LSĐ (Câu 107/270)",
+    "explanation": "Đáp án đúng theo bộ Ngân hàng 270 câu ôn tập môn Lịch sử Đảng là: \"Bầu cử Hội đồng nhân dân các cấp\"."
+  },
+  {
+    "id": "bank-108",
+    "bankNum": 108,
+    "chapter": "ch2",
+    "source": "bank270",
+    "topic": "Chương II · Kháng chiến chống Pháp (1945–1954) (NH 270)",
+    "question": "Phiên họp đầu tiên của Quốc hội khóa I nước Việt Nam Dân chủ Cộng hoà (2/3/1946) đã được diễn ra tại:",
+    "options": [
+      "Nhà hát lớn Hà Nội",
+      "Nhà văn hóa thiếu nhi Hà Nội",
+      "Sân khấu kịch Hà Nội",
+      "Quảng trường Ba Đình"
+    ],
+    "correct": 0,
+    "ref": "Ngân hàng 270 câu ôn tập LSĐ (Câu 108/270)",
+    "explanation": "Đáp án đúng theo bộ Ngân hàng 270 câu ôn tập môn Lịch sử Đảng là: \"Nhà hát lớn Hà Nội\"."
+  },
+  {
+    "id": "bank-109",
+    "bankNum": 109,
+    "chapter": "ch2",
+    "source": "bank270",
+    "topic": "Chương II · Kháng chiến chống Pháp (1945–1954) (NH 270)",
+    "question": "Một trong những biện pháp củng cố lực lượng vũ trang cách mạng được Chính phủ lâm thời đề ra sau ngày bầu cử Quốc hội là:",
+    "options": [
+      "Tích cực mua sắm vũ khí, lương thực",
+      "Giải tán các đội dân quân tự vệ địa phương",
+      "Sát nhập quân đội Việt Nam vào quân đội Hoàng gia Anh",
+      "Thực hiện các cuộc diễn tập hải quân trên quy mô lớn với các nước xã hội chủ nghĩa"
+    ],
+    "correct": 0,
+    "ref": "Ngân hàng 270 câu ôn tập LSĐ (Câu 109/270)",
+    "explanation": "Đáp án đúng theo bộ Ngân hàng 270 câu ôn tập môn Lịch sử Đảng là: \"Tích cực mua sắm vũ khí, lương thực\"."
+  },
+  {
+    "id": "bank-110",
+    "bankNum": 110,
+    "chapter": "ch2",
+    "source": "bank270",
+    "topic": "Chương II · Kháng chiến chống Pháp (1945–1954) (NH 270)",
+    "question": "Để xây dựng chính quyền thực sự trong sạch, vững mạnh, Chủ tịch Hồ Chí Minh yêu cầu cán bộ các cấp chính quyền phải:",
+    "options": [
+      "Duy trì lối làm việc theo hướng tả khuynh, giáo điều trong công sở",
+      "Khắc phục và bỏ ngay những thói hư, tật xấu",
+      "Khai trừ ra khỏi Đảng những Đảng viên yếu kém về năng lực",
+      "Tạm dừng kiện toàn bộ máy chính quyền các cấp"
+    ],
+    "correct": 1,
+    "ref": "Ngân hàng 270 câu ôn tập LSĐ (Câu 110/270)",
+    "explanation": "Đáp án đúng theo bộ Ngân hàng 270 câu ôn tập môn Lịch sử Đảng là: \"Khắc phục và bỏ ngay những thói hư, tật xấu\"."
+  },
+  {
+    "id": "bank-111",
+    "bankNum": 111,
+    "chapter": "ch2",
+    "source": "bank270",
+    "topic": "Chương II · Kháng chiến chống Pháp (1945–1954) (NH 270)",
+    "question": "Sau ngày bầu cử (6/1/1946), Quốc hội mới đã tập trung vào công việc quan trọng nhất lúc bấy giờ là:",
+    "options": [
+      "Tổ chức những cuộc khai hoang, xây dựng cuộc sống mới cho dân nghèo",
+      "Kêu gọi người dân góp tiền và hiện vật để ủng hộ cho ngân khố quốc gia",
+      "Tổ chức cuộc kháng chiến chống thực dân Pháp xâm lược ở Nam Bộ",
+      "Xây dựng hệ thống các trường đại học, cao đẳng hiện đại"
+    ],
+    "correct": 2,
+    "ref": "Ngân hàng 270 câu ôn tập LSĐ (Câu 111/270)",
+    "explanation": "Đáp án đúng theo bộ Ngân hàng 270 câu ôn tập môn Lịch sử Đảng là: \"Tổ chức cuộc kháng chiến chống thực dân Pháp xâm lược ở Nam Bộ\"."
+  },
+  {
+    "id": "bank-112",
+    "bankNum": 112,
+    "chapter": "ch2",
+    "source": "bank270",
+    "topic": "Chương II · Kháng chiến chống Pháp (1945–1954) (NH 270)",
+    "question": "Hội đồng cố vấn Chính phủ Cách mạng lâm thời được thành lập năm 1945 do ai đứng đầu?",
+    "options": [
+      "Vĩnh Thụy",
+      "Phạm Văn Đồng",
+      "Hồ Chí Minh",
+      "Nguyễn Hải Thần"
+    ],
+    "correct": 0,
+    "ref": "Ngân hàng 270 câu ôn tập LSĐ (Câu 112/270)",
+    "explanation": "Đáp án đúng theo bộ Ngân hàng 270 câu ôn tập môn Lịch sử Đảng là: \"Vĩnh Thụy\"."
+  },
+  {
+    "id": "bank-113",
+    "bankNum": 113,
+    "chapter": "ch2",
+    "source": "bank270",
+    "topic": "Chương II · Kháng chiến chống Pháp (1945–1954) (NH 270)",
+    "question": "Cuộc kháng chiến chống Pháp xâm lược lần thứ hai của nhân dân ta được diễn ra vào thời gian nào?",
+    "options": [
+      "1930 - 1945",
+      "1945 - 1975",
+      "1858 - 1930",
+      "1946 - 1954"
+    ],
+    "correct": 3,
+    "ref": "Ngân hàng 270 câu ôn tập LSĐ (Câu 113/270)",
+    "explanation": "Đáp án đúng theo bộ Ngân hàng 270 câu ôn tập môn Lịch sử Đảng là: \"1946 - 1954\"."
+  },
+  {
+    "id": "bank-114",
+    "bankNum": 114,
+    "chapter": "ch2",
+    "source": "bank270",
+    "topic": "Chương II · Kháng chiến chống Pháp (1945–1954) (NH 270)",
+    "question": "Hội nghị toàn xứ Đảng bộ Nam Kỳ (ngày 25/10/1945) được tổ chức tại đâu?",
+    "options": [
+      "Dinh Độc lập (Sài Gòn)",
+      "Cái Bè (Mỹ Tho)",
+      "Năm Căn (Cà Mau)",
+      "Rạch Giá (Kiên Giang)"
+    ],
+    "correct": 1,
+    "ref": "Ngân hàng 270 câu ôn tập LSĐ (Câu 114/270)",
+    "explanation": "Đáp án đúng theo bộ Ngân hàng 270 câu ôn tập môn Lịch sử Đảng là: \"Cái Bè (Mỹ Tho)\"."
+  },
+  {
+    "id": "bank-115",
+    "bankNum": 115,
+    "chapter": "ch2",
+    "source": "bank270",
+    "topic": "Chương II · Kháng chiến chống Pháp (1945–1954) (NH 270)",
+    "question": "Hội nghị toàn xứ Đảng bộ Nam Kỳ (ngày 25/10/1945) đã quyết định:",
+    "options": [
+      "Đưa cách mạng Việt Nam rút lui vào hoạt động bí mật",
+      "Tạm thời giải tán các tổ chức Đảng",
+      "Tiếp tục hòa hoãn, kéo dài thời gian với Pháp để xây dựng lực lượng",
+      "Củng cố lực lượng, kiên quyết đẩy lùi cuộc tấn công của quân Pháp"
+    ],
+    "correct": 3,
+    "ref": "Ngân hàng 270 câu ôn tập LSĐ (Câu 115/270)",
+    "explanation": "Đáp án đúng theo bộ Ngân hàng 270 câu ôn tập môn Lịch sử Đảng là: \"Củng cố lực lượng, kiên quyết đẩy lùi cuộc tấn công của quân Pháp\"."
+  },
+  {
+    "id": "bank-116",
+    "bankNum": 116,
+    "chapter": "ch2",
+    "source": "bank270",
+    "topic": "Chương II · Kháng chiến chống Pháp (1945–1954) (NH 270)",
+    "question": "“Thành đồng Tổ quốc” là danh hiệu Chủ tịch Hồ Chí Minh tặng nhân dân vùng nào?",
+    "options": [
+      "Bắc Bộ",
+      "Trung Bộ",
+      "Nam Bộ",
+      "Tây Nguyên"
+    ],
+    "correct": 2,
+    "ref": "Ngân hàng 270 câu ôn tập LSĐ (Câu 116/270)",
+    "explanation": "Đáp án đúng theo bộ Ngân hàng 270 câu ôn tập môn Lịch sử Đảng là: \"Nam Bộ\"."
+  },
+  {
+    "id": "bank-117",
+    "bankNum": 117,
+    "chapter": "ch2",
+    "source": "bank270",
+    "topic": "Chương II · Kháng chiến chống Pháp (1945–1954) (NH 270)",
+    "question": "Để làm thất bại âm mưu “Diệt Cộng, cầm Hồ, phá Việt Minh” của quân Tưởng và tay sai, Đảng và Chính phủ ta đã thực hiện sách lược:",
+    "options": [
+      "Ký nhiều hòa ước có lợi cho quân Nhật",
+      "Tiến hành các cuộc xung đột vũ trang với quân Tưởng",
+      "Đưa ra nhiều yêu sách đòi quân Tưởng phải rút quân khỏi Việt Nam",
+      "Triệt để lợi dụng mâu thuẫn kẻ thù, hòa hoãn, nhân nhượng có nguyên tắc với quân Tưởng"
+    ],
+    "correct": 3,
+    "ref": "Ngân hàng 270 câu ôn tập LSĐ (Câu 117/270)",
+    "explanation": "Đáp án đúng theo bộ Ngân hàng 270 câu ôn tập môn Lịch sử Đảng là: \"Triệt để lợi dụng mâu thuẫn kẻ thù, hòa hoãn, nhân nhượng có nguyên tắc với quân Tưởng\"."
+  },
+  {
+    "id": "bank-118",
+    "bankNum": 118,
+    "chapter": "ch2",
+    "source": "bank270",
+    "topic": "Chương II · Kháng chiến chống Pháp (1945–1954) (NH 270)",
+    "question": "Đâu là chính sách được Đảng và Chủ tịch Hồ Chí Minh dùng để đối phó với quân Tưởng?",
+    "options": [
+      "Giao thiệp thân thiện, ứng xử mềm dẻo, linh hoạt với yêu sách của quân Tưởng và tay sai",
+      "Mời Tưởng Giới Thạch làm chủ tịch Quốc hội nước Việt Nam Dân chủ Cộng hoà",
+      "Liên minh với quân đội Pháp để đuổi quân Tưởng về nước",
+      "Giao chính phủ cho quân đội của Tưởng, Đảng rút lui vào hoạt động bí mật"
+    ],
+    "correct": 0,
+    "ref": "Ngân hàng 270 câu ôn tập LSĐ (Câu 118/270)",
+    "explanation": "Đáp án đúng theo bộ Ngân hàng 270 câu ôn tập môn Lịch sử Đảng là: \"Giao thiệp thân thiện, ứng xử mềm dẻo, linh hoạt với yêu sách của quân Tưởng và tay sai\"."
+  },
+  {
+    "id": "bank-119",
+    "bankNum": 119,
+    "chapter": "ch2",
+    "source": "bank270",
+    "topic": "Chương II · Kháng chiến chống Pháp (1945–1954) (NH 270)",
+    "question": "Ngày 11/11/1945, Đảng chủ trương rút vào hoạt động bí mật bằng thông cáo tự giải tán, mục đích là để:",
+    "options": [
+      "Đảng từ bỏ quyền lãnh đạo cách mạng Việt Nam",
+      "Giao lại quyền lãnh đạo Đảng cho thực dân Pháp",
+      "Tránh mũi nhọn tấn công của Pháp và Tưởng",
+      "Thừa nhận sự cai trị hợp pháp của quân đội Tưởng ở Việt Nam"
+    ],
+    "correct": 2,
+    "ref": "Ngân hàng 270 câu ôn tập LSĐ (Câu 119/270)",
+    "explanation": "Đáp án đúng theo bộ Ngân hàng 270 câu ôn tập môn Lịch sử Đảng là: \"Tránh mũi nhọn tấn công của Pháp và Tưởng\"."
+  },
+  {
+    "id": "bank-120",
+    "bankNum": 120,
+    "chapter": "ch2",
+    "source": "bank270",
+    "topic": "Chương II · Kháng chiến chống Pháp (1945–1954) (NH 270)",
+    "question": "Đảng chủ trương rút vào hoạt động bí mật năm 1945, chỉ để lại một bộ phận hoạt động công khai với danh nghĩa là:",
+    "options": [
+      "Hội nghiên cứu văn hóa Đông Dương",
+      "Hội nghiên cứu chủ nghĩa Mác ở Đông Dương",
+      "Hội nhà báo Đông Dương",
+      "Hội những người yêu thiên nhiên Đông Dương"
+    ],
+    "correct": 1,
+    "ref": "Ngân hàng 270 câu ôn tập LSĐ (Câu 120/270)",
+    "explanation": "Đáp án đúng theo bộ Ngân hàng 270 câu ôn tập môn Lịch sử Đảng là: \"Hội nghiên cứu chủ nghĩa Mác ở Đông Dương\"."
+  },
+  {
+    "id": "bank-121",
+    "bankNum": 121,
+    "chapter": "ch2",
+    "source": "bank270",
+    "topic": "Chương II · Kháng chiến chống Pháp (1945–1954) (NH 270)",
+    "question": "Khẩu hiệu được nhân dân các tỉnh Nam Bộ dùng để nâng cao tinh thần chiến đấu trong những ngày đầu chống thực dân Pháp xâm lược lần thứ hai là:",
+    "options": [
+      "Thà chết tự do còn hơn sống nô lệ",
+      "Quyết tử để Tổ quốc quyết sinh",
+      "Thóc không thiếu một cân, quân không thiếu một người",
+      "Vững tay súng, chắc tay cày"
+    ],
+    "correct": 0,
+    "ref": "Ngân hàng 270 câu ôn tập LSĐ (Câu 121/270)",
+    "explanation": "Đáp án đúng theo bộ Ngân hàng 270 câu ôn tập môn Lịch sử Đảng là: \"Thà chết tự do còn hơn sống nô lệ\"."
+  },
+  {
+    "id": "bank-122",
+    "bankNum": 122,
+    "chapter": "ch2",
+    "source": "bank270",
+    "topic": "Chương II · Kháng chiến chống Pháp (1945–1954) (NH 270)",
+    "question": "Để hạn chế sự chống phá của các tổ chức chính trị tay sai thân Tưởng là Việt Quốc, Việt Cách, Đảng đã thực hiện chủ trương nào dưới đây?",
+    "options": [
+      "Đồng ý bổ sung thêm 70 ghế trong Quốc hội cho các tổ chức này không qua bầu cử",
+      "Điều động các đơn vị lực lượng vũ trang bao vây các tổ chức này, buộc rút quân về nước",
+      "Cung cấp thuốc men, đạn dược và nhu yếu phẩm theo yêu cầu của các tổ chức này",
+      "Chấp nhận bỏ sử dụng đồng bạc Đông Dương, chuyển hoàn toàn sang sử dụng đồng tiền Quan kim, Quốc tệ"
+    ],
+    "correct": 0,
+    "ref": "Ngân hàng 270 câu ôn tập LSĐ (Câu 122/270)",
+    "explanation": "Đáp án đúng theo bộ Ngân hàng 270 câu ôn tập môn Lịch sử Đảng là: \"Đồng ý bổ sung thêm 70 ghế trong Quốc hội cho các tổ chức này không qua bầu cử\"."
+  },
+  {
+    "id": "bank-123",
+    "bankNum": 123,
+    "chapter": "ch2",
+    "source": "bank270",
+    "topic": "Chương II · Kháng chiến chống Pháp (1945–1954) (NH 270)",
+    "question": "Hiệp ước Trùng Khánh (Hiệp ước Hoa - Pháp) đã được ký kết vào năm nào?",
+    "options": [
+      "1930",
+      "1946",
+      "1954",
+      "1975"
+    ],
+    "correct": 1,
+    "ref": "Ngân hàng 270 câu ôn tập LSĐ (Câu 123/270 · Đã đối chiếu Giáo trình PTIT)",
+    "explanation": "Ngày 28/2/1946, thực dân Pháp và chính phủ Tưởng Giới Thạch ký Hiệp ước Hoa – Pháp (Hiệp ước Trùng Khánh), đặt cách mạng Việt Nam vào tình thế phải đối phó khôn khéo bằng Hiệp định Sơ bộ 6/3/1946."
+  },
+  {
+    "id": "bank-124",
+    "bankNum": 124,
+    "chapter": "ch2",
+    "source": "bank270",
+    "topic": "Chương II · Kháng chiến chống Pháp (1945–1954) (NH 270)",
+    "question": "Bản chất của Hiệp ước Hoa - Pháp (28/2/1946) đã chà đạp lên nền độc lập của Việt Nam và hợp pháp hoá hành động xâm lược của:",
+    "options": [
+      "Thực dân Pháp",
+      "Quân đội Trung Quốc",
+      "Quân đội Nhật Bản",
+      "Đế quốc Mỹ"
+    ],
+    "correct": 0,
+    "ref": "Ngân hàng 270 câu ôn tập LSĐ (Câu 124/270)",
+    "explanation": "Đáp án đúng theo bộ Ngân hàng 270 câu ôn tập môn Lịch sử Đảng là: \"Thực dân Pháp\"."
+  },
+  {
+    "id": "bank-125",
+    "bankNum": 125,
+    "chapter": "ch2",
+    "source": "bank270",
+    "topic": "Chương II · Kháng chiến chống Pháp (1945–1954) (NH 270)",
+    "question": "Đảng chủ trương hòa hoãn với Pháp nhằm:",
+    "options": [
+      "Tiêu diệt giặc nội xâm, phát triển kinh tế",
+      "Có thời gian tìm các liên minh quân sự để đối phó với Pháp",
+      "Tiêu diệt tay sai, thúc đẩy nhanh quân Tưởng về nước",
+      "Lôi kéo sự ủng hộ của chính phủ Pháp"
+    ],
+    "correct": 2,
+    "ref": "Ngân hàng 270 câu ôn tập LSĐ (Câu 125/270)",
+    "explanation": "Đáp án đúng theo bộ Ngân hàng 270 câu ôn tập môn Lịch sử Đảng là: \"Tiêu diệt tay sai, thúc đẩy nhanh quân Tưởng về nước\"."
+  },
+  {
+    "id": "bank-126",
+    "bankNum": 126,
+    "chapter": "ch2",
+    "source": "bank270",
+    "topic": "Chương II · Kháng chiến chống Pháp (1945–1954) (NH 270)",
+    "question": "Ngày 6/3/1946, Chủ tịch Hồ Chí Minh đã ký với Pháp văn bản nào?",
+    "options": [
+      "Tạm ước",
+      "Tạm ước sơ bộ",
+      "Hiệp ước sơ bộ",
+      "Hiệp định sơ bộ"
+    ],
+    "correct": 3,
+    "ref": "Ngân hàng 270 câu ôn tập LSĐ (Câu 126/270)",
+    "explanation": "Đáp án đúng theo bộ Ngân hàng 270 câu ôn tập môn Lịch sử Đảng là: \"Hiệp định sơ bộ\"."
+  },
+  {
+    "id": "bank-127",
+    "bankNum": 127,
+    "chapter": "ch2",
+    "source": "bank270",
+    "topic": "Chương II · Kháng chiến chống Pháp (1945–1954) (NH 270)",
+    "question": "Hiệp ước Hoa - Pháp được ký kết ngày 28/2/1946 đã đẩy cách mạng Việt Nam vào tình thế:",
+    "options": [
+      "Cùng lúc đối mặt trực tiếp với hai kẻ thù lớn là Pháp và Tưởng",
+      "Chính phủ phải giao lại Quốc hội cho quân Tưởng",
+      "Quốc hội có nguy cơ giải tán",
+      "Nạn đói có thể bùng phát trở lại"
+    ],
+    "correct": 0,
+    "ref": "Ngân hàng 270 câu ôn tập LSĐ (Câu 127/270)",
+    "explanation": "Đáp án đúng theo bộ Ngân hàng 270 câu ôn tập môn Lịch sử Đảng là: \"Cùng lúc đối mặt trực tiếp với hai kẻ thù lớn là Pháp và Tưởng\"."
+  },
+  {
+    "id": "bank-128",
+    "bankNum": 128,
+    "chapter": "ch2",
+    "source": "bank270",
+    "topic": "Chương II · Kháng chiến chống Pháp (1945–1954) (NH 270)",
+    "question": "Một trong những nội dung của bản Hiệp định Sơ bộ được Hồ Chí Minh ký kết với Pháp ngày 6/3/1946 là:",
+    "options": [
+      "Thực dân Pháp có toàn quyền khai thác các mỏ khoáng sản ở Việt Nam trong thời hạn 30 năm",
+      "Việt Nam đồng ý cho quân đội Pháp đóng quân ở các khu vực quân sự trọng điểm",
+      "Quân Pháp phải rút quân dần ra khỏi Việt Nam trong thời hạn 5 năm",
+      "Việt Nam sẽ cung cấp lương thực, thuốc men và vũ khí cho quân đội Pháp để đánh Tưởng"
+    ],
+    "correct": 2,
+    "ref": "Ngân hàng 270 câu ôn tập LSĐ (Câu 128/270)",
+    "explanation": "Đáp án đúng theo bộ Ngân hàng 270 câu ôn tập môn Lịch sử Đảng là: \"Quân Pháp phải rút quân dần ra khỏi Việt Nam trong thời hạn 5 năm\"."
+  },
+  {
+    "id": "bank-129",
+    "bankNum": 129,
+    "chapter": "ch2",
+    "source": "bank270",
+    "topic": "Chương II · Kháng chiến chống Pháp (1945–1954) (NH 270)",
+    "question": "Bản Hiệp định Sơ bộ được ký ngày 6/3/1946 có ý nghĩa to lớn với cách mạng Việt Nam bởi vì sẽ giúp chúng ta có thêm thời gian:",
+    "options": [
+      "Chuẩn bị lực lượng mọi mặt cho cuộc kháng chiến với Pháp",
+      "Xây dựng chủ nghĩa xã hội",
+      "Khai hoang các vùng đất phía Nam",
+      "Tổ chức bầu cử"
+    ],
+    "correct": 0,
+    "ref": "Ngân hàng 270 câu ôn tập LSĐ (Câu 129/270)",
+    "explanation": "Đáp án đúng theo bộ Ngân hàng 270 câu ôn tập môn Lịch sử Đảng là: \"Chuẩn bị lực lượng mọi mặt cho cuộc kháng chiến với Pháp\"."
+  },
+  {
+    "id": "bank-130",
+    "bankNum": 130,
+    "chapter": "ch2",
+    "source": "bank270",
+    "topic": "Chương II · Kháng chiến chống Pháp (1945–1954) (NH 270)",
+    "question": "Chủ trương hoà hoãn, nhân nhượng với Pháp để kéo dài thời gian hoà bình xây dựng đất nước được thể hiện rõ trong bản Chỉ thị nào dưới đây?",
+    "options": [
+      "Kháng chiến kiến quốc",
+      "Hoà để tiến",
+      "Nhật - Pháp bắn nhau và hành động của chúng ta",
+      "Toàn dân kháng chiến"
+    ],
+    "correct": 1,
+    "ref": "Ngân hàng 270 câu ôn tập LSĐ (Câu 130/270)",
+    "explanation": "Đáp án đúng theo bộ Ngân hàng 270 câu ôn tập môn Lịch sử Đảng là: \"Hoà để tiến\"."
+  },
+  {
+    "id": "bank-131",
+    "bankNum": 131,
+    "chapter": "ch2",
+    "source": "bank270",
+    "topic": "Chương II · Kháng chiến chống Pháp (1945–1954) (NH 270)",
+    "question": "Nguyên nhân sâu xa nào dẫn đến sự kiện Toàn quốc kháng chiến vào cuối năm 1946 của cách mạng Việt Nam?",
+    "options": [
+      "Việt Nam đã có lực lượng hải quân và không quân đủ mạnh để chống Pháp",
+      "Quân Pháp ở Việt Nam liên tục bội ước với mong muốn dâng nước ta cho Nhật",
+      "Quân Pháp ở Việt Nam đình chiến, kéo dài thời gian rút quân khỏi Việt Nam",
+      "Quân Pháp ở Việt Nam bộc lộ rõ thái độ bội ước, quyết tâm muốn xâm lược nước ta một lần nữa"
+    ],
+    "correct": 3,
+    "ref": "Ngân hàng 270 câu ôn tập LSĐ (Câu 131/270)",
+    "explanation": "Đáp án đúng theo bộ Ngân hàng 270 câu ôn tập môn Lịch sử Đảng là: \"Quân Pháp ở Việt Nam bộc lộ rõ thái độ bội ước, quyết tâm muốn xâm lược nước ta một lần nữa\"."
+  },
+  {
+    "id": "bank-132",
+    "bankNum": 132,
+    "chapter": "ch2",
+    "source": "bank270",
+    "topic": "Chương II · Kháng chiến chống Pháp (1945–1954) (NH 270)",
+    "question": "Tại Hà Nội, cuộc kháng chiến toàn quốc bắt đầu bằng sự kiện nào?",
+    "options": [
+      "Loạt đại bác bắn vào thành Hà Nội từ pháo đài Láng",
+      "Pháp đơn phương tuyên bố cắt đứt liên hệ với Chính phủ Việt Nam",
+      "Hồ Chí Minh ra lời kêu gọi Toàn quốc kháng chiến",
+      "Quân Pháp tấn công vào Đại Nội Huế"
+    ],
+    "correct": 0,
+    "ref": "Ngân hàng 270 câu ôn tập LSĐ (Câu 132/270)",
+    "explanation": "Đáp án đúng theo bộ Ngân hàng 270 câu ôn tập môn Lịch sử Đảng là: \"Loạt đại bác bắn vào thành Hà Nội từ pháo đài Láng\"."
+  },
+  {
+    "id": "bank-133",
+    "bankNum": 133,
+    "chapter": "ch2",
+    "source": "bank270",
+    "topic": "Chương II · Kháng chiến chống Pháp (1945–1954) (NH 270)",
+    "question": "Cuộc kháng chiến toàn quốc tại mặt trận Hà Nội (1946) kéo dài trong bao nhiêu ngày đêm?",
+    "options": [
+      "54 ngày đêm",
+      "60 ngày đêm",
+      "72 ngày đêm",
+      "80 ngày đêm"
+    ],
+    "correct": 1,
+    "ref": "Ngân hàng 270 câu ôn tập LSĐ (Câu 133/270)",
+    "explanation": "Đáp án đúng theo bộ Ngân hàng 270 câu ôn tập môn Lịch sử Đảng là: \"60 ngày đêm\"."
+  },
+  {
+    "id": "bank-134",
+    "bankNum": 134,
+    "chapter": "ch2",
+    "source": "bank270",
+    "topic": "Chương II · Kháng chiến chống Pháp (1945–1954) (NH 270)",
+    "question": "Đâu là phương châm kháng chiến được Đảng đề ra trong cuộc kháng chiến chống Pháp, giai đoạn 1945 - 1947?",
+    "options": [
+      "Dựa trên sức mạnh toàn dân, tiến hành kháng chiến đánh nhanh, thắng nhanh",
+      "Chiến đấu cầm chừng, tiến hành kháng chiến đánh chắc, tiến chắc",
+      "Dựa trên sức mạnh toàn dân, tiến hành kháng chiến toàn dân, toàn diện, lâu dài và dựa vào sức mình là chính",
+      "Chiến đấu cầm chừng, tranh thủ thời gian xây dựng và phát triển kinh tế"
+    ],
+    "correct": 2,
+    "ref": "Ngân hàng 270 câu ôn tập LSĐ (Câu 134/270)",
+    "explanation": "Đáp án đúng theo bộ Ngân hàng 270 câu ôn tập môn Lịch sử Đảng là: \"Dựa trên sức mạnh toàn dân, tiến hành kháng chiến toàn dân, toàn diện, lâu dài và dựa vào sức mình là chính\"."
+  },
+  {
+    "id": "bank-135",
+    "bankNum": 135,
+    "chapter": "ch2",
+    "source": "bank270",
+    "topic": "Chương II · Kháng chiến chống Pháp (1945–1954) (NH 270)",
+    "question": "Tác phẩm “Kháng chiến nhất định thắng lợi” là do ai viết?",
+    "options": [
+      "Hồ Chí Minh",
+      "Phạm Văn Đồng",
+      "Võ Nguyên Giáp",
+      "Trường Chinh"
+    ],
+    "correct": 3,
+    "ref": "Ngân hàng 270 câu ôn tập LSĐ (Câu 135/270)",
+    "explanation": "Đáp án đúng theo bộ Ngân hàng 270 câu ôn tập môn Lịch sử Đảng là: \"Trường Chinh\"."
+  },
+  {
+    "id": "bank-136",
+    "bankNum": 136,
+    "chapter": "ch2",
+    "source": "bank270",
+    "topic": "Chương II · Kháng chiến chống Pháp (1945–1954) (NH 270)",
+    "question": "Tính đến năm 1950, những nhà nước nào đã công nhận và đặt quan hệ ngoại giao với Nhà nước Việt Nam Dân chủ Cộng hoà?",
+    "options": [
+      "Trung Quốc, Liên Xô, Lào, Triều Tiên",
+      "Trung Quốc, Liên Xô, các nước Đông Âu, Triều Tiên",
+      "Trung Quốc, Liên Xô, Lào, Campuchia",
+      "Trung Quốc, Liên Xô, các nước Đông Âu, Lào"
+    ],
+    "correct": 1,
+    "ref": "Ngân hàng 270 câu ôn tập LSĐ (Câu 136/270)",
+    "explanation": "Đáp án đúng theo bộ Ngân hàng 270 câu ôn tập môn Lịch sử Đảng là: \"Trung Quốc, Liên Xô, các nước Đông Âu, Triều Tiên\"."
+  },
+  {
+    "id": "bank-137",
+    "bankNum": 137,
+    "chapter": "ch2",
+    "source": "bank270",
+    "topic": "Chương II · Kháng chiến chống Pháp (1945–1954) (NH 270)",
+    "question": "Một trong những mục đích của Trung ương Đảng khi chủ động mở Chiến dịch Biên giới Thu Đông 1950 là:",
+    "options": [
+      "Mở rộng căn cứ địa Việt Bắc",
+      "Khai thông biên giới Việt Nam - Lào - Campuchia",
+      "Ngăn chặn sự tiếp viện của Mỹ cho quân đội Pháp",
+      "Để giành thắng lợi quan trọng nhằm kết thúc chiến tranh với Pháp"
+    ],
+    "correct": 0,
+    "ref": "Ngân hàng 270 câu ôn tập LSĐ (Câu 137/270)",
+    "explanation": "Đáp án đúng theo bộ Ngân hàng 270 câu ôn tập môn Lịch sử Đảng là: \"Mở rộng căn cứ địa Việt Bắc\"."
+  },
+  {
+    "id": "bank-138",
+    "bankNum": 138,
+    "chapter": "ch2",
+    "source": "bank270",
+    "topic": "Chương II · Kháng chiến chống Pháp (1945–1954) (NH 270)",
+    "question": "Trong Sắc lệnh về nghĩa vụ quân sự được Hồ Chí Minh ký ban hành tháng 11/1949 đã đề cập đến việc ưu tiên phát triển lực lượng ba thứ quân. Ba thứ quân đó gồm:",
+    "options": [
+      "Bộ đội chủ lực, bộ đội địa phương, dân quân du kích",
+      "Bộ đội chủ lực, bộ đội địa phương, thanh niên xung phong",
+      "Thanh niên xung phong, bộ đội địa phương, dân quân du kích",
+      "Thanh niên xung phong, bộ đội chủ lực, dân quân du kích"
+    ],
+    "correct": 0,
+    "ref": "Ngân hàng 270 câu ôn tập LSĐ (Câu 138/270)",
+    "explanation": "Đáp án đúng theo bộ Ngân hàng 270 câu ôn tập môn Lịch sử Đảng là: \"Bộ đội chủ lực, bộ đội địa phương, dân quân du kích\"."
+  },
+  {
+    "id": "bank-139",
+    "bankNum": 139,
+    "chapter": "ch2",
+    "source": "bank270",
+    "topic": "Chương II · Kháng chiến chống Pháp (1945–1954) (NH 270)",
+    "question": "Chiến thắng trong Chiến dịch Biên giới Thu Đông năm 1950 có ý nghĩa lớn với cách mạng Việt Nam bởi vì:",
+    "options": [
+      "Kết thúc thời kì chiến đấu trong vòng vây",
+      "Pháp phải trao trả lại các vùng tạm chiếm cho quân đội Việt Nam",
+      "Đóng cửa hoàn toàn biên giới Việt Trung",
+      "Việt Nam được giải phóng hoàn toàn"
+    ],
+    "correct": 0,
+    "ref": "Ngân hàng 270 câu ôn tập LSĐ (Câu 139/270)",
+    "explanation": "Đáp án đúng theo bộ Ngân hàng 270 câu ôn tập môn Lịch sử Đảng là: \"Kết thúc thời kì chiến đấu trong vòng vây\"."
+  },
+  {
+    "id": "bank-140",
+    "bankNum": 140,
+    "chapter": "ch2",
+    "source": "bank270",
+    "topic": "Chương II · Kháng chiến chống Pháp (1945–1954) (NH 270)",
+    "question": "Đại hội đại biểu toàn quốc lần thứ II của Đảng (2/1951) đã diễn ra ở đâu?",
+    "options": [
+      "Chiêm Hoá (Tuyên Quang)",
+      "Võ Nhai (Thái Nguyên)",
+      "Bắc Sơn (Lạng Sơn)",
+      "Pác Bó (Cao Bằng)"
+    ],
+    "correct": 0,
+    "ref": "Ngân hàng 270 câu ôn tập LSĐ (Câu 140/270)",
+    "explanation": "Đáp án đúng theo bộ Ngân hàng 270 câu ôn tập môn Lịch sử Đảng là: \"Chiêm Hoá (Tuyên Quang)\"."
+  },
+  {
+    "id": "bank-141",
+    "bankNum": 141,
+    "chapter": "ch2",
+    "source": "bank270",
+    "topic": "Chương II · Kháng chiến chống Pháp (1945–1954) (NH 270)",
+    "question": "Đại hội đại biểu toàn quốc lần thứ II của Đảng (2/1951) đã quyết định việc Đảng ra hoạt động công khai và lấy tên là:",
+    "options": [
+      "Đảng Cộng sản Việt Nam",
+      "Đảng Cộng sản Đông Dương",
+      "Đảng Lao động Việt Nam",
+      "Đông Dương Cộng sản Đảng"
+    ],
+    "correct": 2,
+    "ref": "Ngân hàng 270 câu ôn tập LSĐ (Câu 141/270)",
+    "explanation": "Đáp án đúng theo bộ Ngân hàng 270 câu ôn tập môn Lịch sử Đảng là: \"Đảng Lao động Việt Nam\"."
+  },
+  {
+    "id": "bank-142",
+    "bankNum": 142,
+    "chapter": "ch2",
+    "source": "bank270",
+    "topic": "Chương II · Kháng chiến chống Pháp (1945–1954) (NH 270)",
+    "question": "Từ cuối năm 1950, Đảng quyết định tạm thời ngừng phát triển Đảng bởi vì:",
+    "options": [
+      "Ở nhiều nơi, việc phát triển Đảng quá nhanh dẫn đến việc mắc sai lầm về tiêu chuẩn Đảng viên",
+      "Đảng muốn tập trung sức lực cho cuộc kháng chiến chống Pháp",
+      "Các Đảng viên tập trung vào làm kinh tế tư nhân, lơ là với nhiệm vụ cách mạng",
+      "Số lượng Đảng viên đã đủ"
+    ],
+    "correct": 0,
+    "ref": "Ngân hàng 270 câu ôn tập LSĐ (Câu 142/270)",
+    "explanation": "Đáp án đúng theo bộ Ngân hàng 270 câu ôn tập môn Lịch sử Đảng là: \"Ở nhiều nơi, việc phát triển Đảng quá nhanh dẫn đến việc mắc sai lầm về tiêu chuẩn Đảng viên\"."
+  },
+  {
+    "id": "bank-143",
+    "bankNum": 143,
+    "chapter": "ch2",
+    "source": "bank270",
+    "topic": "Chương II · Kháng chiến chống Pháp (1945–1954) (NH 270)",
+    "question": "Chiến dịch nào đã được Đảng phát động từ năm 1951?",
+    "options": [
+      "Chiến dịch Tây Bắc Thu Đông",
+      "Chiến dịch Hoà Bình",
+      "Chiến dịch Thượng Lào",
+      "Chiến dịch Nam Lào"
+    ],
+    "correct": 1,
+    "ref": "Ngân hàng 270 câu ôn tập LSĐ (Câu 143/270)",
+    "explanation": "Đáp án đúng theo bộ Ngân hàng 270 câu ôn tập môn Lịch sử Đảng là: \"Chiến dịch Hoà Bình\"."
+  },
+  {
+    "id": "bank-144",
+    "bankNum": 144,
+    "chapter": "ch2",
+    "source": "bank270",
+    "topic": "Chương II · Kháng chiến chống Pháp (1945–1954) (NH 270)",
+    "question": "Động lực của cách mạng Việt Nam được xác định trong Đại hội đại biểu toàn quốc lần thứ II của Đảng (2/1951) gồm các giai cấp và tầng lớp nào?",
+    "options": [
+      "Công nhân, nông dân, tiểu tư sản và tư sản mại bản",
+      "Phong kiến, nông dân, công nhân và tư sản dân tộc",
+      "Công nhân, nông dân, tiểu tư sản và tư sản dân tộc",
+      "Phong kiến, nông dân, tư sản dân tộc và tư sản mại bản"
+    ],
+    "correct": 2,
+    "ref": "Ngân hàng 270 câu ôn tập LSĐ (Câu 144/270)",
+    "explanation": "Đáp án đúng theo bộ Ngân hàng 270 câu ôn tập môn Lịch sử Đảng là: \"Công nhân, nông dân, tiểu tư sản và tư sản dân tộc\"."
+  },
+  {
+    "id": "bank-145",
+    "bankNum": 145,
+    "chapter": "ch2",
+    "source": "bank270",
+    "topic": "Chương II · Kháng chiến chống Pháp (1945–1954) (NH 270)",
+    "question": "Đâu là mặt hạn chế của cuộc cải cách ruộng đất (1957) do Đảng phát động?",
+    "options": [
+      "Chia ruộng đất chưa đồng đều cho người nông dân",
+      "Độc đoán, quan liêu, gây ra oan sai không đáng có",
+      "Gây cản trở trong việc nâng cao năng suất cây trồng, vật nuôi",
+      "Không chia lại ruộng đất cho các gia đình bần, cố nông"
+    ],
+    "correct": 1,
+    "ref": "Ngân hàng 270 câu ôn tập LSĐ (Câu 145/270)",
+    "explanation": "Đáp án đúng theo bộ Ngân hàng 270 câu ôn tập môn Lịch sử Đảng là: \"Độc đoán, quan liêu, gây ra oan sai không đáng có\"."
+  },
+  {
+    "id": "bank-146",
+    "bankNum": 146,
+    "chapter": "ch2",
+    "source": "bank270",
+    "topic": "Chương II · Kháng chiến chống Pháp (1945–1954) (NH 270)",
+    "question": "Tính chất của xã hội Việt Nam được xác định trong Đại hội đại biểu toàn quốc lần thứ II của Đảng (2/1951) là:",
+    "options": [
+      "Dân chủ nhân dân, một phần thuộc địa và nửa phong kiến",
+      "Cộng sản chủ nghĩa, nửa phong kiến",
+      "Nửa phong kiến, nửa tư bản",
+      "Thuộc địa kiểu mới, nửa xã hội chủ nghĩa"
+    ],
+    "correct": 0,
+    "ref": "Ngân hàng 270 câu ôn tập LSĐ (Câu 146/270)",
+    "explanation": "Đáp án đúng theo bộ Ngân hàng 270 câu ôn tập môn Lịch sử Đảng là: \"Dân chủ nhân dân, một phần thuộc địa và nửa phong kiến\"."
+  },
+  {
+    "id": "bank-147",
+    "bankNum": 147,
+    "chapter": "ch2",
+    "source": "bank270",
+    "topic": "Chương II · Kháng chiến chống Pháp (1945–1954) (NH 270)",
+    "question": "Thực dân Pháp dưới sự hỗ trợ tài chính của Mỹ, đã xây dựng Điện Biên Phủ trở thành một căn cứ quân sự khổng lồ và được giới quân sự, chính trị thế giới ca ngợi là một:",
+    "options": [
+      "Pháo đài không thể công phá",
+      "Cỗ máy không thể công phá",
+      "Trận địa thép không thể công phá",
+      "Căn cứ không thể công phá"
+    ],
+    "correct": 0,
+    "ref": "Ngân hàng 270 câu ôn tập LSĐ (Câu 147/270)",
+    "explanation": "Đáp án đúng theo bộ Ngân hàng 270 câu ôn tập môn Lịch sử Đảng là: \"Pháo đài không thể công phá\"."
+  },
+  {
+    "id": "bank-148",
+    "bankNum": 148,
+    "chapter": "ch2",
+    "source": "bank270",
+    "topic": "Chương II · Kháng chiến chống Pháp (1945–1954) (NH 270)",
+    "question": "Ai đã được Bộ Chính trị giao chức vụ Tư lệnh kiêm Bí thư Đảng uỷ chiến dịch Điện Biên Phủ?",
+    "options": [
+      "Hồ Chí Minh",
+      "Nguyễn Chí Thanh",
+      "Nguyễn Vịnh",
+      "Võ Nguyên Giáp"
+    ],
+    "correct": 3,
+    "ref": "Ngân hàng 270 câu ôn tập LSĐ (Câu 148/270)",
+    "explanation": "Đáp án đúng theo bộ Ngân hàng 270 câu ôn tập môn Lịch sử Đảng là: \"Võ Nguyên Giáp\"."
+  },
+  {
+    "id": "bank-149",
+    "bankNum": 149,
+    "chapter": "ch2",
+    "source": "bank270",
+    "topic": "Chương II · Kháng chiến chống Pháp (1945–1954) (NH 270)",
+    "question": "Chủ tịch Hồ Chí Minh đã nói: “Chiến dịch này là một chiến dịch rất quan trọng, không những về quân sự mà cả về chính trị, không những đối với trong nước mà đối với quốc tế. Vì vậy, toàn quân, toàn dân, toàn Đảng phải tập trung hoàn thành cho kỳ được”. Chiến dịch được Hồ Chí Minh nhắc đến trong câu nói trên là:",
+    "options": [
+      "Chiến dịch Hoàng Hoa Thám",
+      "Chiến dịch Việt Bắc - Thu Đông 1947",
+      "Chiến dịch Hồ Chí Minh",
+      "Chiến dịch Điện Biên Phủ"
+    ],
+    "correct": 3,
+    "ref": "Ngân hàng 270 câu ôn tập LSĐ (Câu 149/270)",
+    "explanation": "Đáp án đúng theo bộ Ngân hàng 270 câu ôn tập môn Lịch sử Đảng là: \"Chiến dịch Điện Biên Phủ\"."
+  },
+  {
+    "id": "bank-150",
+    "bankNum": 150,
+    "chapter": "ch2",
+    "source": "bank270",
+    "topic": "Chương II · Kháng chiến chống Pháp (1945–1954) (NH 270)",
+    "question": "Phương châm kháng chiến của quân đội Việt Minh trong chiến dịch Điện Biên Phủ là:",
+    "options": [
+      "Đánh chắc, tiến chắc",
+      "Thần tốc, bất ngờ",
+      "Táo bạo, thần tốc",
+      "Táo bạo, chắc thắng"
+    ],
+    "correct": 0,
+    "ref": "Ngân hàng 270 câu ôn tập LSĐ (Câu 150/270)",
+    "explanation": "Đáp án đúng theo bộ Ngân hàng 270 câu ôn tập môn Lịch sử Đảng là: \"Đánh chắc, tiến chắc\"."
+  },
+  {
+    "id": "bank-151",
+    "bankNum": 151,
+    "chapter": "ch2",
+    "source": "bank270",
+    "topic": "Chương II · Kháng chiến chống Pháp (1945–1954) (NH 270)",
+    "question": "Trận Điện Biên Phủ (7/1954) thắng lợi đã mang lại ý nghĩa rất lớn không chỉ đối với cách mạng Việt Nam, mà còn cả đối với cách mạng thế giới vì:",
+    "options": [
+      "Báo hiệu sự thắng lợi của nhân dân các dân tộc bị áp bức, sự sụp đổ của chủ nghĩa thực dân",
+      "Báo hiệu sự sụp đổ không thể tránh khỏi của chủ nghĩa tư bản",
+      "Làm sụp đổ hệ thống phát-xít ở các nước châu Âu",
+      "Giúp các quốc gia tư bản ở Châu Á - Âu - Mỹ Latinh tự giải phóng cho mình"
+    ],
+    "correct": 0,
+    "ref": "Ngân hàng 270 câu ôn tập LSĐ (Câu 151/270)",
+    "explanation": "Đáp án đúng theo bộ Ngân hàng 270 câu ôn tập môn Lịch sử Đảng là: \"Báo hiệu sự thắng lợi của nhân dân các dân tộc bị áp bức, sự sụp đổ của chủ nghĩa thực dân\"."
+  },
+  {
+    "id": "bank-152",
+    "bankNum": 152,
+    "chapter": "ch2",
+    "source": "bank270",
+    "topic": "Chương II · Kháng chiến chống Pháp (1945–1954) (NH 270)",
+    "question": "Một trong những ý nghĩa quan trọng của Hiệp định Giơ-ne-vơ (21/7/1954) đối với cách mạng Việt Nam là:",
+    "options": [
+      "Đánh dấu mốc cuộc kháng chiến chống Pháp kết thúc thắng lợi, miền Bắc được hoàn toàn giải phóng",
+      "Đánh dấu mốc cuộc kháng chiến chống Pháp kết thúc thắng lợi, miền Nam được hoàn toàn giải phóng",
+      "Đánh dấu mốc cuộc kháng chiến chống Mỹ kết thúc thắng lợi, nước ta hoàn toàn được giải phóng",
+      "Đánh dấu mốc cuộc kháng chiến chống Pháp bước sang một giai đoạn mới, non sông thu về một mối, cả nước bước vào thời kỳ quá độ"
+    ],
+    "correct": 0,
+    "ref": "Ngân hàng 270 câu ôn tập LSĐ (Câu 152/270)",
+    "explanation": "Đáp án đúng theo bộ Ngân hàng 270 câu ôn tập môn Lịch sử Đảng là: \"Đánh dấu mốc cuộc kháng chiến chống Pháp kết thúc thắng lợi, miền Bắc được hoàn toàn giải phóng\"."
+  },
+  {
+    "id": "bank-153",
+    "bankNum": 153,
+    "chapter": "ch2",
+    "source": "bank270",
+    "topic": "Chương II · Kháng chiến chống Pháp (1945–1954) (NH 270)",
+    "question": "Bản Hiệp định đình chỉ chiến sự ở Việt Nam (Hiệp định Giơ-ne-vơ) đã được các bên đồng ý kí kết vào thời gian nào?",
+    "options": [
+      "27/1/1954",
+      "21/7/1954",
+      "21/1/1954",
+      "27/7/1954"
+    ],
+    "correct": 1,
+    "ref": "Ngân hàng 270 câu ôn tập LSĐ (Câu 153/270 · Đã đối chiếu Giáo trình PTIT)",
+    "explanation": "Ngày 21/7/1954, Hiệp định đình chỉ chiến sự ở Việt Nam (Hiệp định Giơ-ne-vơ) được ký kết, công nhận độc lập, chủ quyền, thống nhất và toàn vẹn lãnh thổ của Việt Nam (Giáo trình PTIT, tr. 60)."
+  },
+  {
+    "id": "bank-154",
+    "bankNum": 154,
+    "chapter": "ch2",
+    "source": "bank270",
+    "topic": "Chương II · Kháng chiến chống Pháp (1945–1954) (NH 270)",
+    "question": "Sau ngày Hiệp định Giơ-ne-vơ được ký kết (7/1954), cách mạng miền Bắc có đặc điểm là:",
+    "options": [
+      "Trở thành thuộc địa kiểu mới của đế quốc Mỹ",
+      "Được hoàn toàn giải phóng, phát triển theo con đường xã hội chủ nghĩa",
+      "Bị thực dân Pháp tái chiếm",
+      "Nằm dưới sự kiểm soát của chính quyền Ngô Đình Diệm"
+    ],
+    "correct": 1,
+    "ref": "Ngân hàng 270 câu ôn tập LSĐ (Câu 154/270)",
+    "explanation": "Đáp án đúng theo bộ Ngân hàng 270 câu ôn tập môn Lịch sử Đảng là: \"Được hoàn toàn giải phóng, phát triển theo con đường xã hội chủ nghĩa\"."
+  },
+  {
+    "id": "bank-155",
+    "bankNum": 155,
+    "chapter": "ch2",
+    "source": "bank270",
+    "topic": "Chương II · Kháng chiến chống Pháp (1945–1954) (NH 270)",
+    "question": "Yếu tố nào dưới đây được xem như là kinh nghiệm của Đảng trong lãnh đạo kháng chiến chống Pháp và can thiệp Mỹ giai đoạn 1945 - 1954?",
+    "options": [
+      "Kết hợp chặt chẽ và giải quyết đúng đắn mối quan hệ giữ hai nhiệm vụ cơ bản vừa kháng chiến vừa kiến quốc",
+      "Tập trung toàn bộ sức lực của toàn Đảng, toàn dân vào xây dựng và phát triển lực lượng vũ trang",
+      "Có những sách lược ngoại giao khôn khéo để tranh thủ sự ủng hộ của các nước xã hội chủ nghĩa anh em",
+      "Đề ra được phương châm xuyên suốt trong cuộc kháng chiến là lối đánh nhanh, thắng nhanh"
+    ],
+    "correct": 0,
+    "ref": "Ngân hàng 270 câu ôn tập LSĐ (Câu 155/270)",
+    "explanation": "Đáp án đúng theo bộ Ngân hàng 270 câu ôn tập môn Lịch sử Đảng là: \"Kết hợp chặt chẽ và giải quyết đúng đắn mối quan hệ giữ hai nhiệm vụ cơ bản vừa kháng chiến vừa kiến quốc\"."
+  },
+  {
+    "id": "bank-156",
+    "bankNum": 156,
+    "chapter": "ch2",
+    "source": "bank270",
+    "topic": "Chương II · Kháng chiến chống Mỹ (1954–1975) (NH 270)",
+    "question": "Trong giai đoạn 1954 - 1965, Đảng đã gặp khó khăn gì trong lãnh đạo cách mạng ở hai miền Nam Bắc?",
+    "options": [
+      "Thực dân Pháp vẫn chưa chịu rút quân về nước",
+      "Đế quốc Mỹ mang quân ra miền Bắc Việt Nam",
+      "Cục diện Chiến tranh lạnh trên thế giới diễn ra rất căng thẳng",
+      "Đất nước ta bị chia làm hai miền với hai chế độ khác biệt"
+    ],
+    "correct": 3,
+    "ref": "Ngân hàng 270 câu ôn tập LSĐ (Câu 156/270)",
+    "explanation": "Đáp án đúng theo bộ Ngân hàng 270 câu ôn tập môn Lịch sử Đảng là: \"Đất nước ta bị chia làm hai miền với hai chế độ khác biệt\"."
+  },
+  {
+    "id": "bank-157",
+    "bankNum": 157,
+    "chapter": "ch2",
+    "source": "bank270",
+    "topic": "Chương II · Kháng chiến chống Mỹ (1954–1975) (NH 270)",
+    "question": "Nguyên nhân nào dưới đây được xem là nguyên nhân gây ra một số sai lầm trong cải cách ruộng đất ở miền Bắc?",
+    "options": [
+      "Do chủ quan, giáo điều, không xuất phát từ tình hình thực tiễn ở nông thôn miền Bắc sau ngày giải phóng",
+      "Do không có sự chuẩn bị kĩ lưỡng trước khi tiến hành cải cách",
+      "Do có sự chống đối quyết liệt từ người dân, đặc biệt là nông dân",
+      "Do miền Bắc còn nhiều ruộng đất bỏ hoang, vô chủ"
+    ],
+    "correct": 0,
+    "ref": "Ngân hàng 270 câu ôn tập LSĐ (Câu 157/270)",
+    "explanation": "Đáp án đúng theo bộ Ngân hàng 270 câu ôn tập môn Lịch sử Đảng là: \"Do chủ quan, giáo điều, không xuất phát từ tình hình thực tiễn ở nông thôn miền Bắc sau ngày giải phóng\"."
+  },
+  {
+    "id": "bank-158",
+    "bankNum": 158,
+    "chapter": "ch2",
+    "source": "bank270",
+    "topic": "Chương II · Kháng chiến chống Mỹ (1954–1975) (NH 270)",
+    "question": "Một trong những kết quả nổi bật trong phát triển kinh tế - văn hoá và cải tạo xã hội chủ nghĩa ở miền Bắc trong ba năm (1958 - 1960) là:",
+    "options": [
+      "Miền Bắc có nền kinh tế tư bản phát triển cao, đời sống người dân được cải thiện rõ nét",
+      "Miền Bắc từng bước đi lên chủ nghĩa xã hội và trở thành hậu phương ổn định của tiền tuyến miền Nam",
+      "Nạn đói được đẩy lùi, người dân tự tổ chức những đợt di cư vào miền Nam",
+      "Miền Bắc đã xây dựng được những cơ sở sản xuất vũ khí hiện đại, đáp ứng đủ cho nhu cầu của miền Nam"
+    ],
+    "correct": 1,
+    "ref": "Ngân hàng 270 câu ôn tập LSĐ (Câu 158/270)",
+    "explanation": "Đáp án đúng theo bộ Ngân hàng 270 câu ôn tập môn Lịch sử Đảng là: \"Miền Bắc từng bước đi lên chủ nghĩa xã hội và trở thành hậu phương ổn định của tiền tuyến miền Nam\"."
+  },
+  {
+    "id": "bank-159",
+    "bankNum": 159,
+    "chapter": "ch2",
+    "source": "bank270",
+    "topic": "Chương II · Kháng chiến chống Mỹ (1954–1975) (NH 270)",
+    "question": "Bản dự thảo “Đề cương cách mạng miền Nam” do đồng chí Lê Duẩn soạn thảo vào tháng 8/1956 được xem là một trong những văn kiện quan trọng bởi vì:",
+    "options": [
+      "Góp phần hình thành đường lối cách mạng ở miền Nam của Đảng",
+      "Giúp cách mạng miền Nam chuyển từ thế phòng ngự sang tiến công",
+      "Khích lệ tinh thần những người cộng sản đang bị giam giữ, tù đày",
+      "Cổ vũ người dân miền Nam đứng lên lật đổ chính quyền Ngô Đình Diệm"
+    ],
+    "correct": 0,
+    "ref": "Ngân hàng 270 câu ôn tập LSĐ (Câu 159/270)",
+    "explanation": "Đáp án đúng theo bộ Ngân hàng 270 câu ôn tập môn Lịch sử Đảng là: \"Góp phần hình thành đường lối cách mạng ở miền Nam của Đảng\"."
+  },
+  {
+    "id": "bank-160",
+    "bankNum": 160,
+    "chapter": "ch2",
+    "source": "bank270",
+    "topic": "Chương II · Kháng chiến chống Mỹ (1954–1975) (NH 270)",
+    "question": "Điền cụm từ còn thiếu vào chỗ trống: Hội nghị lần thứ 6 Ban Chấp hành Trung ương Đảng (từ ngày 15 đến 17/7/1954) đã chỉ rõ: “Hiện nay …… là kẻ thù chính của nhân dân thế giới, và nó đang trở thành kẻ thù chính và trực tiếp của nhân dân Đông Dương, cho nên mọi việc của ta đều nhằm chống ……”",
+    "options": [
+      "Phát-xít",
+      "Thực dân Pháp",
+      "Đế quốc Mỹ",
+      "Chủ nghĩa tư bản"
+    ],
+    "correct": 2,
+    "ref": "Ngân hàng 270 câu ôn tập LSĐ (Câu 160/270)",
+    "explanation": "Đáp án đúng theo bộ Ngân hàng 270 câu ôn tập môn Lịch sử Đảng là: \"Đế quốc Mỹ\"."
+  },
+  {
+    "id": "bank-161",
+    "bankNum": 161,
+    "chapter": "ch2",
+    "source": "bank270",
+    "topic": "Chương II · Kháng chiến chống Mỹ (1954–1975) (NH 270)",
+    "question": "Nghị quyết Bộ Chính trị tháng 9/1954 đã đề ra nhiệm vụ cụ thể, trước mắt cho cách mạng miền Nam là:",
+    "options": [
+      "Bằng mọi cách yêu cầu quân đội Pháp rút hết quân về nước",
+      "Giúp miền Bắc xây dựng chủ nghĩa xã hội nhanh, mạnh, vững chắc",
+      "Tập hợp mọi lực lượng đấu tranh nhằm lật đổ chính quyền bù nhìn thân Mỹ, hoàn thành thống nhất Tổ quốc",
+      "Đề ra kế hoạch phát triển kinh tế miền Nam theo hướng tư bản chủ nghĩa"
+    ],
+    "correct": 2,
+    "ref": "Ngân hàng 270 câu ôn tập LSĐ (Câu 161/270)",
+    "explanation": "Đáp án đúng theo bộ Ngân hàng 270 câu ôn tập môn Lịch sử Đảng là: \"Tập hợp mọi lực lượng đấu tranh nhằm lật đổ chính quyền bù nhìn thân Mỹ, hoàn thành thống nhất Tổ quốc\"."
+  },
+  {
+    "id": "bank-162",
+    "bankNum": 162,
+    "chapter": "ch2",
+    "source": "bank270",
+    "topic": "Chương II · Kháng chiến chống Mỹ (1954–1975) (NH 270)",
+    "question": "Tháng 3/1959, chính quyền Ngô Đình Diệm đã:",
+    "options": [
+      "Thông qua luật 10/59, đặt những người cộng sản ra khỏi vòng pháp luật",
+      "Tuyên bố đặt miền Nam trong tình trạng chiến tranh",
+      "Mang quân ra xâm lược miền Bắc Việt Nam",
+      "Tự giải tán, đưa Ngô Đình Nhu lên cầm quyền"
+    ],
+    "correct": 1,
+    "ref": "Ngân hàng 270 câu ôn tập LSĐ (Câu 162/270)",
+    "explanation": "Đáp án đúng theo bộ Ngân hàng 270 câu ôn tập môn Lịch sử Đảng là: \"Tuyên bố đặt miền Nam trong tình trạng chiến tranh\"."
+  },
+  {
+    "id": "bank-163",
+    "bankNum": 163,
+    "chapter": "ch2",
+    "source": "bank270",
+    "topic": "Chương II · Kháng chiến chống Mỹ (1954–1975) (NH 270)",
+    "question": "Ngày 6/5/1959 chính quyền tay sai Ngô Đình Diệm đã ký ban hành Luật 10/59 nhằm mục đích:",
+    "options": [
+      "Dùng toà án quân sự đặc biệt để đưa những người bị bắt ra xét xử và bắn giết tại chỗ",
+      "Gây sức ép với Chính phủ Mỹ tăng viện trợ cho cuộc chiến ở miền Nam Việt Nam",
+      "Hợp pháp hoá việc mang quân ra miền Bắc Việt Nam",
+      "Chuẩn bị cho một cuộc đảo chính nhằm hất cẳng quân đội Mỹ ra khỏi miền Nam"
+    ],
+    "correct": 0,
+    "ref": "Ngân hàng 270 câu ôn tập LSĐ (Câu 163/270)",
+    "explanation": "Đáp án đúng theo bộ Ngân hàng 270 câu ôn tập môn Lịch sử Đảng là: \"Dùng toà án quân sự đặc biệt để đưa những người bị bắt ra xét xử và bắn giết tại chỗ\"."
+  },
+  {
+    "id": "bank-164",
+    "bankNum": 164,
+    "chapter": "ch2",
+    "source": "bank270",
+    "topic": "Chương II · Kháng chiến chống Mỹ (1954–1975) (NH 270)",
+    "question": "Dưới tác động của các chính sách khủng bố của chính quyền tay sai Ngô Đình Diệm, Hội nghị Trung ương lần thứ 15 của Đảng (1/1959) đã ra nghị quyết về cách mạng miền Nam với tinh thần cơ bản là:",
+    "options": [
+      "Tiếp tục cuộc cách mạng dân tộc dân chủ nhân dân",
+      "Tạm thời dừng cuộc cách mạng dân tộc dân chủ nhân dân",
+      "Tiến hành các cuộc bạo động để giành lại chính quyền",
+      "Dừng sử dụng bạo lực cách mạng, chuyển hướng sang đấu tranh trên mặt trận ngoại giao"
+    ],
+    "correct": 0,
+    "ref": "Ngân hàng 270 câu ôn tập LSĐ (Câu 164/270)",
+    "explanation": "Đáp án đúng theo bộ Ngân hàng 270 câu ôn tập môn Lịch sử Đảng là: \"Tiếp tục cuộc cách mạng dân tộc dân chủ nhân dân\"."
+  },
+  {
+    "id": "bank-165",
+    "bankNum": 165,
+    "chapter": "ch2",
+    "source": "bank270",
+    "topic": "Chương II · Kháng chiến chống Mỹ (1954–1975) (NH 270)",
+    "question": "Hình thức “Đồng Khởi” của nhân dân miền Nam (1960) lần đầu tiên diễn ra ở tỉnh:",
+    "options": [
+      "Cà Mau",
+      "Tiền Giang",
+      "Cần Thơ",
+      "Bến Tre"
+    ],
+    "correct": 3,
+    "ref": "Ngân hàng 270 câu ôn tập LSĐ (Câu 165/270)",
+    "explanation": "Đáp án đúng theo bộ Ngân hàng 270 câu ôn tập môn Lịch sử Đảng là: \"Bến Tre\"."
+  },
+  {
+    "id": "bank-166",
+    "bankNum": 166,
+    "chapter": "ch2",
+    "source": "bank270",
+    "topic": "Chương II · Kháng chiến chống Mỹ (1954–1975) (NH 270)",
+    "question": "Một trong những thủ đoạn được chính quyền tay sai Ngô Đình Diệm sử dụng để thi hành chính sách thực dân mới của Mỹ ở miền Nam Việt Nam là:",
+    "options": [
+      "Tăng cường thực hiện chính sách “tố cộng, diệt cộng”",
+      "Lập ra chính quyền tự quản",
+      "Giải tán các ấp chiến lược",
+      "Giải tán các khu trù mật, khu dinh điền"
+    ],
+    "correct": 0,
+    "ref": "Ngân hàng 270 câu ôn tập LSĐ (Câu 166/270)",
+    "explanation": "Đáp án đúng theo bộ Ngân hàng 270 câu ôn tập môn Lịch sử Đảng là: \"Tăng cường thực hiện chính sách “tố cộng, diệt cộng”\"."
+  },
+  {
+    "id": "bank-167",
+    "bankNum": 167,
+    "chapter": "ch2",
+    "source": "bank270",
+    "topic": "Chương II · Kháng chiến chống Mỹ (1954–1975) (NH 270)",
+    "question": "Mặt trận Dân tộc giải phóng miền Nam Việt Nam được thành lập ngày 20/12/1960 có ý nghĩa như là:",
+    "options": [
+      "Một tổ chức chính trị để tập hợp rộng rãi quần chúng nhân dân đoàn kết đấu tranh chống lại chính quyền độc tài của Ngô Đình Diệm",
+      "Một tổ chức vũ trang với nhiệm vụ huấn luyện, đào tạo quân đội Việt Minh",
+      "Một tổ chức xã hội với nhiệm vụ chăm lo đời sống cho con em những người cộng sản",
+      "Một tổ chức ngoại giao với nhiệm vụ kêu gọi sự ủng hộ của những người yêu chuộng hoà bình thế giới đối với cuộc kháng chiến chống Mỹ của nhân dân ta"
+    ],
+    "correct": 0,
+    "ref": "Ngân hàng 270 câu ôn tập LSĐ (Câu 167/270)",
+    "explanation": "Đáp án đúng theo bộ Ngân hàng 270 câu ôn tập môn Lịch sử Đảng là: \"Một tổ chức chính trị để tập hợp rộng rãi quần chúng nhân dân đoàn kết đấu tranh chống lại chính quyền độc tài của Ngô Đình Diệm\"."
+  },
+  {
+    "id": "bank-168",
+    "bankNum": 168,
+    "chapter": "ch2",
+    "source": "bank270",
+    "topic": "Chương II · Kháng chiến chống Mỹ (1954–1975) (NH 270)",
+    "question": "Phong trào nào dưới đây đã được phát triển mạnh và nhận được sự ủng hộ của hàng triệu người dân miền Nam trong giai đoạn đầu của cuộc kháng chiến chống Mỹ?",
+    "options": [
+      "Đấu tranh đòi hiệp thương tổng tuyển cử",
+      "Di dân ra miền Bắc Việt Nam",
+      "Dồn dân, lập ấp",
+      "Đưa cộng sản ra ngoài vòng pháp luật"
+    ],
+    "correct": 0,
+    "ref": "Ngân hàng 270 câu ôn tập LSĐ (Câu 168/270)",
+    "explanation": "Đáp án đúng theo bộ Ngân hàng 270 câu ôn tập môn Lịch sử Đảng là: \"Đấu tranh đòi hiệp thương tổng tuyển cử\"."
+  },
+  {
+    "id": "bank-169",
+    "bankNum": 169,
+    "chapter": "ch2",
+    "source": "bank270",
+    "topic": "Chương II · Kháng chiến chống Mỹ (1954–1975) (NH 270)",
+    "question": "Thắng lợi của phong trào Đồng khởi (1960) có ý nghĩa như thế nào đối với cách mạng miền Nam?",
+    "options": [
+      "Khiến cho Mỹ phải xuống thang chiến tranh ở miền Nam",
+      "Khiến cho Mỹ phải rút quân ra khỏi miền Nam Việt Nam",
+      "Chuyển cách mạng miền Nam từ thế giữ gìn lực lượng sang thế tiến công",
+      "Chuyển cách mạng miền Nam sang lối đánh thần tốc, táo bạo"
+    ],
+    "correct": 2,
+    "ref": "Ngân hàng 270 câu ôn tập LSĐ (Câu 169/270)",
+    "explanation": "Đáp án đúng theo bộ Ngân hàng 270 câu ôn tập môn Lịch sử Đảng là: \"Chuyển cách mạng miền Nam từ thế giữ gìn lực lượng sang thế tiến công\"."
+  },
+  {
+    "id": "bank-170",
+    "bankNum": 170,
+    "chapter": "ch2",
+    "source": "bank270",
+    "topic": "Chương II · Kháng chiến chống Mỹ (1954–1975) (NH 270)",
+    "question": "Đại hội đại biểu toàn quốc lần thứ III (9/1960) của Đảng họp ở đâu?",
+    "options": [
+      "Tuyên Quang",
+      "Hà Giang",
+      "Bắc Ninh",
+      "Hà Nội"
+    ],
+    "correct": 3,
+    "ref": "Ngân hàng 270 câu ôn tập LSĐ (Câu 170/270)",
+    "explanation": "Đáp án đúng theo bộ Ngân hàng 270 câu ôn tập môn Lịch sử Đảng là: \"Hà Nội\"."
+  },
+  {
+    "id": "bank-171",
+    "bankNum": 171,
+    "chapter": "ch2",
+    "source": "bank270",
+    "topic": "Chương II · Kháng chiến chống Mỹ (1954–1975) (NH 270)",
+    "question": "Chủ đề của Đại hội đại biểu toàn quốc lần thứ III của Đảng (9/1960) là:",
+    "options": [
+      "Xây dựng chủ nghĩa xã hội ở miền Bắc và đấu tranh hoà bình thống nhất nước nhà",
+      "Cả nước bước vào thời kỳ quá độ, bỏ qua giai đoạn tư bản chủ nghĩa",
+      "Phát huy sức mạnh toàn dân tộc, đẩy mạnh công nghiệp hoá - hiện đại hoá",
+      "Nâng cao năng lực lãnh đạo và sức chiến đấu của Đảng, sớm đưa nước ta ra khỏi tình trạng kém phát triển"
+    ],
+    "correct": 0,
+    "ref": "Ngân hàng 270 câu ôn tập LSĐ (Câu 171/270)",
+    "explanation": "Đáp án đúng theo bộ Ngân hàng 270 câu ôn tập môn Lịch sử Đảng là: \"Xây dựng chủ nghĩa xã hội ở miền Bắc và đấu tranh hoà bình thống nhất nước nhà\"."
+  },
+  {
+    "id": "bank-172",
+    "bankNum": 172,
+    "chapter": "ch2",
+    "source": "bank270",
+    "topic": "Chương II · Kháng chiến chống Mỹ (1954–1975) (NH 270)",
+    "question": "Đại Hội III của Đảng (9/1960) đã xác định nhiệm vụ của cách mạng Việt Nam trong giai đoạn mới là:",
+    "options": [
+      "Thực hiện cách mạng xã hội chủ nghĩa ở miền Bắc, cách mạng dân tộc dân chủ nhân dân ở miền Nam",
+      "Làm nghĩa vụ quốc tế ở khu vực Đông Nam Á",
+      "Xoá bỏ những tàn tích phong kiến và nửa phong kiến làm cho người cày có ruộng",
+      "Phát triển chế độ dân chủ nhân dân, gây dựng cơ sở cho chủ nghĩa xã hội"
+    ],
+    "correct": 0,
+    "ref": "Ngân hàng 270 câu ôn tập LSĐ (Câu 172/270)",
+    "explanation": "Đáp án đúng theo bộ Ngân hàng 270 câu ôn tập môn Lịch sử Đảng là: \"Thực hiện cách mạng xã hội chủ nghĩa ở miền Bắc, cách mạng dân tộc dân chủ nhân dân ở miền Nam\"."
+  },
+  {
+    "id": "bank-173",
+    "bankNum": 173,
+    "chapter": "ch2",
+    "source": "bank270",
+    "topic": "Chương II · Kháng chiến chống Mỹ (1954–1975) (NH 270)",
+    "question": "Đặc điểm nào dưới đây được Đại hội III của Đảng (9/1960) xem như là nổi bật nhất trong quá trình xây dựng chủ nghĩa xã hội ở miền Bắc thời kỳ 1961 - 1965?",
+    "options": [
+      "Từ một nền kinh tế nông nghiệp lạc hậu tiến thẳng lên chủ nghĩa xã hội, bỏ qua giai đoạn tư bản chủ nghĩa",
+      "Từ một nền kinh tế nông nghiệp lạc hậu tiến thẳng lên chủ nghĩa tư bản",
+      "Từ một nền kinh tế nông nghiệp lạc hậu, tiến hành công nghiệp hoá trên quy mô toàn miền",
+      "Từ một nền kinh tế nông nghiệp lạc hậu chuyển sang xây dựng một nền kinh tế thương mại đa ngành"
+    ],
+    "correct": 0,
+    "ref": "Ngân hàng 270 câu ôn tập LSĐ (Câu 173/270)",
+    "explanation": "Đáp án đúng theo bộ Ngân hàng 270 câu ôn tập môn Lịch sử Đảng là: \"Từ một nền kinh tế nông nghiệp lạc hậu tiến thẳng lên chủ nghĩa xã hội, bỏ qua giai đoạn tư bản chủ nghĩa\"."
+  },
+  {
+    "id": "bank-174",
+    "bankNum": 174,
+    "chapter": "ch2",
+    "source": "bank270",
+    "topic": "Chương II · Kháng chiến chống Mỹ (1954–1975) (NH 270)",
+    "question": "Thành công to lớn nhất của Đại hội lần thứ III của Đảng (9/1960) là:",
+    "options": [
+      "Hoàn chỉnh đường lối chiến lược chung của cách mạng Việt Nam trong giai đoạn mới",
+      "Đã lập ra nhà nước Việt Nam Dân chủ Cộng hoà",
+      "Lần đầu tiên Đảng đề ra bản Hiến pháp",
+      "Chuyển từ nền kinh tế quan liêu, bao cấp sang hạch toán kinh tế"
+    ],
+    "correct": 0,
+    "ref": "Ngân hàng 270 câu ôn tập LSĐ (Câu 174/270)",
+    "explanation": "Đáp án đúng theo bộ Ngân hàng 270 câu ôn tập môn Lịch sử Đảng là: \"Hoàn chỉnh đường lối chiến lược chung của cách mạng Việt Nam trong giai đoạn mới\"."
+  },
+  {
+    "id": "bank-175",
+    "bankNum": 175,
+    "chapter": "ch2",
+    "source": "bank270",
+    "topic": "Chương II · Kháng chiến chống Mỹ (1954–1975) (NH 270)",
+    "question": "Kế hoạch 5 năm lần thứ nhất được Đại hội III của Đảng (9/1960) đề ra cho cách mạng miền Bắc được thực hiện vào thời gian nào?",
+    "options": [
+      "1956 - 1960",
+      "1961 - 1965",
+      "1966 - 1970",
+      "1971 - 1975"
+    ],
+    "correct": 1,
+    "ref": "Ngân hàng 270 câu ôn tập LSĐ (Câu 175/270)",
+    "explanation": "Đáp án đúng theo bộ Ngân hàng 270 câu ôn tập môn Lịch sử Đảng là: \"1961 - 1965\"."
+  },
+  {
+    "id": "bank-176",
+    "bankNum": 176,
+    "chapter": "ch2",
+    "source": "bank270",
+    "topic": "Chương II · Kháng chiến chống Mỹ (1954–1975) (NH 270)",
+    "question": "“Tàu không số” là khái niệm dùng để chỉ:",
+    "options": [
+      "Những con tàu vận chuyển hàng hoá trái phép trong thời kì kháng chiến chống Mỹ",
+      "Những con tàu do Liên Xô viện trợ để giúp Việt Nam chống Mỹ",
+      "Những con tàu bí mật chở vũ khí, hàng hoá từ miền Bắc vào chi viện cho miền Nam chống Mỹ",
+      "Những con tàu gián điệp Mỹ dùng để xâm nhập các cơ sở cách mạng bí mật ở miền Nam Việt Nam"
+    ],
+    "correct": 2,
+    "ref": "Ngân hàng 270 câu ôn tập LSĐ (Câu 176/270)",
+    "explanation": "Đáp án đúng theo bộ Ngân hàng 270 câu ôn tập môn Lịch sử Đảng là: \"Những con tàu bí mật chở vũ khí, hàng hoá từ miền Bắc vào chi viện cho miền Nam chống Mỹ\"."
+  },
+  {
+    "id": "bank-177",
+    "bankNum": 177,
+    "chapter": "ch2",
+    "source": "bank270",
+    "topic": "Chương II · Kháng chiến chống Mỹ (1954–1975) (NH 270)",
+    "question": "Chiến lược “Chiến tranh đặc biệt” của đế quốc Mỹ ở miền Nam đã diễn ra trong thời gian nào?",
+    "options": [
+      "1961 - 1965",
+      "1960 - 1965",
+      "1965 - 1971",
+      "1971 - 1975"
+    ],
+    "correct": 0,
+    "ref": "Ngân hàng 270 câu ôn tập LSĐ (Câu 177/270)",
+    "explanation": "Đáp án đúng theo bộ Ngân hàng 270 câu ôn tập môn Lịch sử Đảng là: \"1961 - 1965\"."
+  },
+  {
+    "id": "bank-178",
+    "bankNum": 178,
+    "chapter": "ch2",
+    "source": "bank270",
+    "topic": "Chương II · Kháng chiến chống Mỹ (1954–1975) (NH 270)",
+    "question": "Chiến thuật quân sự “trực thăng vận” và “thiết xa vận” được Mỹ áp dụng trong chiến lược chiến tranh nào ở miền Nam Việt Nam?",
+    "options": [
+      "Chiến tranh đơn phương",
+      "Chiến tranh cục bộ",
+      "Chiến tranh đặc biệt",
+      "Việt Nam hoá chiến tranh"
+    ],
+    "correct": 2,
+    "ref": "Ngân hàng 270 câu ôn tập LSĐ (Câu 178/270)",
+    "explanation": "Đáp án đúng theo bộ Ngân hàng 270 câu ôn tập môn Lịch sử Đảng là: \"Chiến tranh đặc biệt\"."
+  },
+  {
+    "id": "bank-179",
+    "bankNum": 179,
+    "chapter": "ch2",
+    "source": "bank270",
+    "topic": "Chương II · Kháng chiến chống Mỹ (1954–1975) (NH 270)",
+    "question": "Một trong những kết quả miền Bắc đạt được sau 10 năm thực hiện khôi phục, cải tạo và xây dựng chế độ mới (1954 - 1964) là:",
+    "options": [
+      "Trở thành hậu phương vững chắc, đủ sức cung cấp nhân lực, tài lực, vật lực cho tiền tuyến miền Nam",
+      "Trở thành thị trường xuất khẩu lúa gạo lớn nhất ở Đông Nam Á",
+      "Xây dựng được một nền công nghiệp hiện đại với cơ cấu đa ngành",
+      "Hoàn thành giai đoạn quá độ lên chủ nghĩa xã hội, chính thức bước vào xã hội cộng sản"
+    ],
+    "correct": 0,
+    "ref": "Ngân hàng 270 câu ôn tập LSĐ (Câu 179/270)",
+    "explanation": "Đáp án đúng theo bộ Ngân hàng 270 câu ôn tập môn Lịch sử Đảng là: \"Trở thành hậu phương vững chắc, đủ sức cung cấp nhân lực, tài lực, vật lực cho tiền tuyến miền Nam\"."
+  },
+  {
+    "id": "bank-180",
+    "bankNum": 180,
+    "chapter": "ch2",
+    "source": "bank270",
+    "topic": "Chương II · Kháng chiến chống Mỹ (1954–1975) (NH 270)",
+    "question": "Ngày 15/2/1961, các lực lượng vũ trang ở miền Nam được thống nhất với tên gọi mới là:",
+    "options": [
+      "Đội giải phóng miền Nam Việt Nam",
+      "Hội giải phóng miền Nam Việt Nam",
+      "Quân giải phóng miền Nam Việt Nam",
+      "Cục giải phóng miền Nam Việt Nam"
+    ],
+    "correct": 2,
+    "ref": "Ngân hàng 270 câu ôn tập LSĐ (Câu 180/270)",
+    "explanation": "Đáp án đúng theo bộ Ngân hàng 270 câu ôn tập môn Lịch sử Đảng là: \"Quân giải phóng miền Nam Việt Nam\"."
+  },
+  {
+    "id": "bank-181",
+    "bankNum": 181,
+    "chapter": "ch2",
+    "source": "bank270",
+    "topic": "Chương II · Kháng chiến chống Mỹ (1954–1975) (NH 270)",
+    "question": "“Thóc không thiếu một cân, quân không thiếu một người” là khẩu hiệu dùng để chỉ:",
+    "options": [
+      "Sự chi viện nhiệt tình của hậu phương miền Bắc cho tiền tuyến miền Nam trong cuộc kháng chiến chống Mỹ",
+      "Sự tự cung tự cấp trong đời sống hàng ngày của người dân miền Bắc",
+      "Sự phát triển về các mặt kinh tế, quân sự của miền Bắc",
+      "Sự gian khổ trong đời sống của người dân miền Bắc trong những ngày chiến tranh phá hoại của đế quốc Mỹ"
+    ],
+    "correct": 0,
+    "ref": "Ngân hàng 270 câu ôn tập LSĐ (Câu 181/270)",
+    "explanation": "Đáp án đúng theo bộ Ngân hàng 270 câu ôn tập môn Lịch sử Đảng là: \"Sự chi viện nhiệt tình của hậu phương miền Bắc cho tiền tuyến miền Nam trong cuộc kháng chiến chống Mỹ\"."
+  },
+  {
+    "id": "bank-182",
+    "bankNum": 182,
+    "chapter": "ch2",
+    "source": "bank270",
+    "topic": "Chương II · Kháng chiến chống Mỹ (1954–1975) (NH 270)",
+    "question": "Tháng 12/1967, Bộ Chính trị đã ra một nghị quyết lịch sử, chuyển cuộc chiến tranh cách mạng miền Nam sang thời kỳ mới, thời kỳ tiến lên giành thắng lợi quyết định bằng phương pháp:",
+    "options": [
+      "Mít-tinh, biểu tình",
+      "Tổng công kích, tổng khởi nghĩa",
+      "Đàm phán ngoại giao với chính Phủ Mỹ",
+      "Khởi nghĩa từng phần"
+    ],
+    "correct": 1,
+    "ref": "Ngân hàng 270 câu ôn tập LSĐ (Câu 182/270)",
+    "explanation": "Đáp án đúng theo bộ Ngân hàng 270 câu ôn tập môn Lịch sử Đảng là: \"Tổng công kích, tổng khởi nghĩa\"."
+  },
+  {
+    "id": "bank-183",
+    "bankNum": 183,
+    "chapter": "ch2",
+    "source": "bank270",
+    "topic": "Chương II · Kháng chiến chống Mỹ (1954–1975) (NH 270)",
+    "question": "Cuộc tập kích chiến lược bằng máy bay B52 của Mỹ vào Hà Nội, Hải Phòng và một số tỉnh ở miền Bắc cuối năm 1972 đã diễn ra trong bao nhiêu ngày đêm?",
+    "options": [
+      "10 ngày đêm",
+      "12 ngày đêm",
+      "15 ngày đêm",
+      "30 ngày đêm"
+    ],
+    "correct": 1,
+    "ref": "Ngân hàng 270 câu ôn tập LSĐ (Câu 183/270)",
+    "explanation": "Đáp án đúng theo bộ Ngân hàng 270 câu ôn tập môn Lịch sử Đảng là: \"12 ngày đêm\"."
+  },
+  {
+    "id": "bank-184",
+    "bankNum": 184,
+    "chapter": "ch2",
+    "source": "bank270",
+    "topic": "Chương II · Kháng chiến chống Mỹ (1954–1975) (NH 270)",
+    "question": "Sau thất bại của chiến lược “Chiến tranh cục bộ”, Mỹ đã dùng chiến lược nào thay thế để tiếp tục cuộc chiến tranh xâm lược thực dân mới của Mỹ ở miền Nam?",
+    "options": [
+      "Chiến tranh đơn phương",
+      "Chiến tranh đặc biệt",
+      "Chiến tranh cục bộ",
+      "Việt Nam hoá chiến tranh"
+    ],
+    "correct": 3,
+    "ref": "Ngân hàng 270 câu ôn tập LSĐ (Câu 184/270)",
+    "explanation": "Đáp án đúng theo bộ Ngân hàng 270 câu ôn tập môn Lịch sử Đảng là: \"Việt Nam hoá chiến tranh\"."
+  },
+  {
+    "id": "bank-185",
+    "bankNum": 185,
+    "chapter": "ch2",
+    "source": "bank270",
+    "topic": "Chương II · Kháng chiến chống Mỹ (1954–1975) (NH 270)",
+    "question": "Đâu là điểm nổi bật của chiến lược Việt Nam hoá chiến tranh mà Mỹ thực hiện ở miền Nam Việt Nam (1969 - 1973)?",
+    "options": [
+      "Sử dụng lính đánh thuê từ Úc và Thái Lan",
+      "Sử dụng hoàn toàn quân lính Mỹ",
+      "Dùng người Việt Nam đánh người Việt Nam",
+      "Sử dụng quân tình nguyện quốc tế"
+    ],
+    "correct": 2,
+    "ref": "Ngân hàng 270 câu ôn tập LSĐ (Câu 185/270)",
+    "explanation": "Đáp án đúng theo bộ Ngân hàng 270 câu ôn tập môn Lịch sử Đảng là: \"Dùng người Việt Nam đánh người Việt Nam\"."
+  },
+  {
+    "id": "bank-186",
+    "bankNum": 186,
+    "chapter": "ch2",
+    "source": "bank270",
+    "topic": "Chương II · Kháng chiến chống Mỹ (1954–1975) (NH 270)",
+    "question": "Điền từ thích hợp vào chỗ trống để hoàn thành đoạn thơ chúc tết năm 1969 của Chủ tịch Hồ Chí Minh: “Năm qua thắng lợi vẻ vang Năm nay tiền tuyến chắc càng thắng to Vì độc lập, vì tự do Đánh cho …… cút, đánh cho …… nhào.”",
+    "options": [
+      "Mỹ - Ngụy",
+      "Mỹ - Mỹ",
+      "Giặc - Ngụy",
+      "Mỹ - giặc"
+    ],
+    "correct": 0,
+    "ref": "Ngân hàng 270 câu ôn tập LSĐ (Câu 186/270)",
+    "explanation": "Đáp án đúng theo bộ Ngân hàng 270 câu ôn tập môn Lịch sử Đảng là: \"Mỹ - Ngụy\"."
+  },
+  {
+    "id": "bank-187",
+    "bankNum": 187,
+    "chapter": "ch2",
+    "source": "bank270",
+    "topic": "Chương II · Kháng chiến chống Mỹ (1954–1975) (NH 270)",
+    "question": "Năm 1971, quân và dân Việt Nam đã phối hợp với quân và dân Lào chủ động đánh bại cuộc hành quân quy mô lớn nào của Mỹ?",
+    "options": [
+      "Ánh sáng sao",
+      "Lam Sơn 719",
+      "Tây Sơn thần tốc",
+      "Gian-xơn-xi-ti"
+    ],
+    "correct": 1,
+    "ref": "Ngân hàng 270 câu ôn tập LSĐ (Câu 187/270)",
+    "explanation": "Đáp án đúng theo bộ Ngân hàng 270 câu ôn tập môn Lịch sử Đảng là: \"Lam Sơn 719\"."
+  },
+  {
+    "id": "bank-188",
+    "bankNum": 188,
+    "chapter": "ch2",
+    "source": "bank270",
+    "topic": "Chương II · Kháng chiến chống Mỹ (1954–1975) (NH 270)",
+    "question": "Hiệp định về chấm dứt chiến tranh, lập lại hoà bình ở Việt Nam (Hiệp định Pa-ri) đã được kí kết vào thời gian nào?",
+    "options": [
+      "27/1/1973",
+      "21/7/1973",
+      "21/7/1954",
+      "27/1/1954"
+    ],
+    "correct": 0,
+    "ref": "Ngân hàng 270 câu ôn tập LSĐ (Câu 188/270 · Đã đối chiếu Giáo trình PTIT)",
+    "explanation": "Ngày 27/1/1973, Hiệp định Pa-ri về chấm dứt chiến tranh, lập lại hòa bình ở Việt Nam được ký kết, buộc Mỹ phải chấm dứt chiến tranh và rút hết quân đội về nước (Giáo trình PTIT, tr. 80)."
+  },
+  {
+    "id": "bank-189",
+    "bankNum": 189,
+    "chapter": "ch2",
+    "source": "bank270",
+    "topic": "Chương II · Kháng chiến chống Mỹ (1954–1975) (NH 270)",
+    "question": "Cuộc tổng tiến công và nổi dậy mùa Xuân năm 1975 bắt đầu bằng chiến dịch nào?",
+    "options": [
+      "Chiến dịch Huế - Đà Nẵng",
+      "Chiến dịch đường số 14",
+      "Chiến dịch đường 9 - Nam Lào",
+      "Chiến dịch Tây Nguyên"
+    ],
+    "correct": 3,
+    "ref": "Ngân hàng 270 câu ôn tập LSĐ (Câu 189/270)",
+    "explanation": "Đáp án đúng theo bộ Ngân hàng 270 câu ôn tập môn Lịch sử Đảng là: \"Chiến dịch Tây Nguyên\"."
+  },
+  {
+    "id": "bank-190",
+    "bankNum": 190,
+    "chapter": "ch2",
+    "source": "bank270",
+    "topic": "Chương II · Kháng chiến chống Mỹ (1954–1975) (NH 270)",
+    "question": "Cuộc họp của Bộ chính trị ngày 18/3/1975 đã quyết định điều gì?",
+    "options": [
+      "Đưa miền Bắc lên chủ nghĩa xã hội",
+      "Kêu gọi Mỹ ngừng rải chất độc màu da cam xuống các cánh rừng miền Nam Việt Nam",
+      "Giải phóng miền Nam trong năm 1975",
+      "Xây dựng miền Nam Việt Nam trung tâm tài chính đất nước"
+    ],
+    "correct": 2,
+    "ref": "Ngân hàng 270 câu ôn tập LSĐ (Câu 190/270)",
+    "explanation": "Đáp án đúng theo bộ Ngân hàng 270 câu ôn tập môn Lịch sử Đảng là: \"Giải phóng miền Nam trong năm 1975\"."
+  },
+  {
+    "id": "bank-191",
+    "bankNum": 191,
+    "chapter": "ch2",
+    "source": "bank270",
+    "topic": "Chương II · Kháng chiến chống Mỹ (1954–1975) (NH 270)",
+    "question": "“Thần tốc, táo bạo, bất ngờ, chắc thắng” là tinh thần và khí thế của ta trong chiến dịch:",
+    "options": [
+      "Điên Biên Phủ",
+      "Huế - Đà Nẵng",
+      "Hồ Chí Minh",
+      "Tây Nguyên"
+    ],
+    "correct": 2,
+    "ref": "Ngân hàng 270 câu ôn tập LSĐ (Câu 191/270)",
+    "explanation": "Đáp án đúng theo bộ Ngân hàng 270 câu ôn tập môn Lịch sử Đảng là: \"Hồ Chí Minh\"."
+  },
+  {
+    "id": "bank-192",
+    "bankNum": 192,
+    "chapter": "ch2",
+    "source": "bank270",
+    "topic": "Chương II · Kháng chiến chống Mỹ (1954–1975) (NH 270)",
+    "question": "Ai là Tổng tư lệnh của cuộc Tổng tiến công và nổi dậy mùa Xuân 1975?",
+    "options": [
+      "Hồ Chí Minh",
+      "Nguyễn Chí Thanh",
+      "Phạm Văn Đồng",
+      "Võ Nguyên Giáp"
+    ],
+    "correct": 3,
+    "ref": "Ngân hàng 270 câu ôn tập LSĐ (Câu 192/270)",
+    "explanation": "Đáp án đúng theo bộ Ngân hàng 270 câu ôn tập môn Lịch sử Đảng là: \"Võ Nguyên Giáp\"."
+  },
+  {
+    "id": "bank-193",
+    "bankNum": 193,
+    "chapter": "ch2",
+    "source": "bank270",
+    "topic": "Chương II · Kháng chiến chống Mỹ (1954–1975) (NH 270)",
+    "question": "Hiệp định Pa-ri về chấm dứt chiến tranh, lập lại hoà bình ở Việt Nam đã tạo ra bước ngoặt mới trong cuộc kháng chiến chống Mỹ cứu nước của dân tộc Việt Nam vì từ Hiệp định này, quân Mỹ đã phải:",
+    "options": [
+      "Rút quân khỏi Việt Nam, tạo thế xoay chuyển có lợi cho cách mạng",
+      "Rút quân hoàn toàn ra khỏi miền Bắc Việt Nam",
+      "Ngừng ném bom tất cả các thành phố trọng điểm ở miền Nam",
+      "Bồi thường chiến phí cho các Cựu chiến binh Việt Nam"
+    ],
+    "correct": 0,
+    "ref": "Ngân hàng 270 câu ôn tập LSĐ (Câu 193/270)",
+    "explanation": "Đáp án đúng theo bộ Ngân hàng 270 câu ôn tập môn Lịch sử Đảng là: \"Rút quân khỏi Việt Nam, tạo thế xoay chuyển có lợi cho cách mạng\"."
+  },
+  {
+    "id": "bank-194",
+    "bankNum": 194,
+    "chapter": "ch2",
+    "source": "bank270",
+    "topic": "Chương II · Kháng chiến chống Mỹ (1954–1975) (NH 270)",
+    "question": "Ngày 2/5/1975, những địa phương cuối cùng ở miền Nam được giải phóng là:",
+    "options": [
+      "Đồng bằng sông Cửu Long và các đảo, quần đảo ở Biển Đông",
+      "Đông Nam Bộ và các đảo, quần đảo ở Biển Đông",
+      "Nam Trung Bộ và các đảo, quần đảo ở Biển Đông",
+      "Tây Nguyên và các đảo, quần đảo ở Biển Đông"
+    ],
+    "correct": 0,
+    "ref": "Ngân hàng 270 câu ôn tập LSĐ (Câu 194/270)",
+    "explanation": "Đáp án đúng theo bộ Ngân hàng 270 câu ôn tập môn Lịch sử Đảng là: \"Đồng bằng sông Cửu Long và các đảo, quần đảo ở Biển Đông\"."
+  },
+  {
+    "id": "bank-195",
+    "bankNum": 195,
+    "chapter": "ch2",
+    "source": "bank270",
+    "topic": "Chương II · Kháng chiến chống Mỹ (1954–1975) (NH 270)",
+    "question": "Yếu tố nào được xem là kinh nghiệm quý giá được rút ra từ sự lãnh đạo của Đảng trong cuộc kháng chiến chống Mỹ cứu nước giai đoạn 1954 - 1975?",
+    "options": [
+      "Giải quyết hài hoà nhiệm vụ của hai miền Nam Bắc trong bối cảnh nước ta bị chia cắt làm hai miền",
+      "Luôn luôn duy trì lối đánh táo bạo, thần tốc, bất ngờ",
+      "Đảng phải huy động mọi tầng lớp, giai cấp tham gia vào mặt trận quân sự",
+      "Kiên trì mục tiêu giải phóng miền Nam trong trước năm 1975 trong mọi tình huống"
+    ],
+    "correct": 0,
+    "ref": "Ngân hàng 270 câu ôn tập LSĐ (Câu 195/270)",
+    "explanation": "Đáp án đúng theo bộ Ngân hàng 270 câu ôn tập môn Lịch sử Đảng là: \"Giải quyết hài hoà nhiệm vụ của hai miền Nam Bắc trong bối cảnh nước ta bị chia cắt làm hai miền\"."
+  },
+  {
+    "id": "bank-196",
+    "bankNum": 196,
+    "chapter": "ch2",
+    "source": "bank270",
+    "topic": "Chương II · Kháng chiến chống Mỹ (1954–1975) (NH 270)",
+    "question": "Ý nghĩa to lớn nhất về sự thắng lợi của cuộc kháng chiến chống Mỹ cứu nước (1954 - 1975) đối với cách mạng Việt Nam là:",
+    "options": [
+      "Giành lại nền độc lập, thống nhất, toàn vẹn lãnh thổ cho đất nước",
+      "Đưa miền Nam Việt Nam trở thành khu đô thị kinh tế mới",
+      "Vị thế của Việt Nam trong khối ASEAN được nâng cao rõ rệt",
+      "Buộc Mỹ phải bồi thường chiến tranh cho Việt Nam"
+    ],
+    "correct": 0,
+    "ref": "Ngân hàng 270 câu ôn tập LSĐ (Câu 196/270)",
+    "explanation": "Đáp án đúng theo bộ Ngân hàng 270 câu ôn tập môn Lịch sử Đảng là: \"Giành lại nền độc lập, thống nhất, toàn vẹn lãnh thổ cho đất nước\"."
+  },
+  {
+    "id": "bank-197",
+    "bankNum": 197,
+    "chapter": "ch2",
+    "source": "bank270",
+    "topic": "Chương II · Kháng chiến chống Mỹ (1954–1975) (NH 270)",
+    "question": "Nguyên nhân mang tính quyết định tới sự thắng lợi của cuộc kháng chiến chống Mỹ cứu nước của nhân dân ta (1954 - 1975) là:",
+    "options": [
+      "Sự trợ giúp, hy sinh quên mình của hậu phương lớn miền Bắc xã hội chủ nghĩa",
+      "Sự ủng hộ của các nước xã hội chủ nghĩa, đặc biệt là Liên Xô",
+      "Sự ủng hộ của các lực lượng yêu chuộng hoà bình trên thế giới",
+      "Sự ủng hộ của người dân Mỹ"
+    ],
+    "correct": 0,
+    "ref": "Ngân hàng 270 câu ôn tập LSĐ (Câu 197/270)",
+    "explanation": "Đáp án đúng theo bộ Ngân hàng 270 câu ôn tập môn Lịch sử Đảng là: \"Sự trợ giúp, hy sinh quên mình của hậu phương lớn miền Bắc xã hội chủ nghĩa\"."
+  },
+  {
+    "id": "bank-198",
+    "bankNum": 198,
+    "chapter": "ch2",
+    "source": "bank270",
+    "topic": "Chương II · Kháng chiến chống Mỹ (1954–1975) (NH 270)",
+    "question": "Điền cụm từ còn thiếu vào chỗ trống: “Năm tháng sẽ trôi qua nhưng thắng lợi của nhân dân ta trong sự nghiệp kháng chiến chống Mỹ cứu nước mãi mãi được ghi vào lịch sử dân tộc ta như một trong những trang chói lọi nhất, một biểu tượng sáng ngời về sự toàn thắng của …… và trí tuệ con người và đi vào lịch sử thế giới như một chiến công vĩ đại của thế kỉ XX, một sự kiện có tầm quan trọng quốc tế to lớn và có tính thời đại sâu sắc.” (Trích Bài diễn văn tại lễ khai mạc Đại hội IV của Đảng)",
+    "options": [
+      "Chủ nghĩa xã hội chân chính",
+      "Chủ nghĩa nhân đạo",
+      "Chủ nghĩa anh hùng cách mạng",
+      "Chủ nghĩa dân tộc nhược tiểu"
+    ],
+    "correct": 2,
+    "ref": "Ngân hàng 270 câu ôn tập LSĐ (Câu 198/270)",
+    "explanation": "Đáp án đúng theo bộ Ngân hàng 270 câu ôn tập môn Lịch sử Đảng là: \"Chủ nghĩa anh hùng cách mạng\"."
+  },
+  {
+    "id": "bank-199",
+    "bankNum": 199,
+    "chapter": "ch3",
+    "source": "bank270",
+    "topic": "Chương III · Quá độ & Bảo vệ Tổ quốc (1975–1986) (NH 270)",
+    "question": "Hoàn cảnh lịch sử nổi bật của đất nước ta sau năm 1975 là:",
+    "options": [
+      "Đã có hoà bình, độc lập, thống nhất, cả nước quá độ lên chủ nghĩa xã hội",
+      "Bị chia cắt làm hai miền, miền Bắc đi lên chủ nghĩa xã hội",
+      "Bị các nước trong khối xã hội chủ nghĩa bao vây, cấm vận",
+      "Đã cơ bản trở thành một nước công nghiệp theo hướng hiện đại"
+    ],
+    "correct": 0,
+    "ref": "Ngân hàng 270 câu ôn tập LSĐ (Câu 199/270)",
+    "explanation": "Đáp án đúng theo bộ Ngân hàng 270 câu ôn tập môn Lịch sử Đảng là: \"Đã có hoà bình, độc lập, thống nhất, cả nước quá độ lên chủ nghĩa xã hội\"."
+  },
+  {
+    "id": "bank-200",
+    "bankNum": 200,
+    "chapter": "ch3",
+    "source": "bank270",
+    "topic": "Chương III · Quá độ & Bảo vệ Tổ quốc (1975–1986) (NH 270)",
+    "question": "Một trong những hoạt động cấp bách của cách mạng Việt Nam phải được xúc tiến ngay sau cuộc kháng chiến chống Mỹ kết thúc thắng lợi là:",
+    "options": [
+      "Yêu cầu chính phủ Mỹ bồi thường chiến phí cho nhân dân Việt Nam",
+      "Tìm công ăn việc làm cho các Cựu chiến binh đã tham gia cuộc kháng chiến chống Mỹ",
+      "Hoàn thành việc thống nhất đất nước về mặt nhà nước",
+      "Điều quân tình nguyện Việt Nam sang giúp Campuchia đối phó với nạn diệt chủng"
+    ],
+    "correct": 2,
+    "ref": "Ngân hàng 270 câu ôn tập LSĐ (Câu 200/270)",
+    "explanation": "Đáp án đúng theo bộ Ngân hàng 270 câu ôn tập môn Lịch sử Đảng là: \"Hoàn thành việc thống nhất đất nước về mặt nhà nước\"."
+  },
+  {
+    "id": "bank-201",
+    "bankNum": 201,
+    "chapter": "ch3",
+    "source": "bank270",
+    "topic": "Chương III · Quá độ & Bảo vệ Tổ quốc (1975–1986) (NH 270)",
+    "question": "Để hoàn thành chủ trương thống nhất đất nước về mặt nhà nước, cách mạng miền Nam phải:",
+    "options": [
+      "Đồng thời tiến hành cải tạo xã hội chủ nghĩa và xây dựng chủ nghĩa xã hội",
+      "Thiết lập các cấp chính quyền theo chế độ phong kiến",
+      "Hoàn thiện quan hệ tư bản chủ nghĩa tiến tới xây dựng chủ nghĩa cộng sản",
+      "Bỏ qua giai đoạn cải tạo xã hội chủ nghĩa, tiến thẳng lên quá trình xây dựng chủ nghĩa xã hội"
+    ],
+    "correct": 0,
+    "ref": "Ngân hàng 270 câu ôn tập LSĐ (Câu 201/270)",
+    "explanation": "Đáp án đúng theo bộ Ngân hàng 270 câu ôn tập môn Lịch sử Đảng là: \"Đồng thời tiến hành cải tạo xã hội chủ nghĩa và xây dựng chủ nghĩa xã hội\"."
+  },
+  {
+    "id": "bank-202",
+    "bankNum": 202,
+    "chapter": "ch3",
+    "source": "bank270",
+    "topic": "Chương III · Quá độ & Bảo vệ Tổ quốc (1975–1986) (NH 270)",
+    "question": "Thành phố Sài Gòn được đổi tên là Thành phố Hồ Chí Minh vào năm nào?",
+    "options": [
+      "Năm 1945",
+      "Năm 1954",
+      "Năm 1976",
+      "Năm 1990"
+    ],
+    "correct": 2,
+    "ref": "Ngân hàng 270 câu ôn tập LSĐ (Câu 202/270)",
+    "explanation": "Đáp án đúng theo bộ Ngân hàng 270 câu ôn tập môn Lịch sử Đảng là: \"Năm 1976\"."
+  },
+  {
+    "id": "bank-203",
+    "bankNum": 203,
+    "chapter": "ch3",
+    "source": "bank270",
+    "topic": "Chương III · Quá độ & Bảo vệ Tổ quốc (1975–1986) (NH 270)",
+    "question": "Vì sao việc thống nhất đất nước về mặt nhà nước lại cần phải được xúc tiến một cách khẩn trương, càng sớm càng tốt?",
+    "options": [
+      "Để mau chóng phát huy toàn bộ sức mạnh mới của đất nước",
+      "Để Đảng và Chính phủ tăng thêm quyền lực",
+      "Để nhận được sự viện trợ từ các nước xã hội chủ nghĩa",
+      "Để thúc đẩy quá trình Việt Nam gia nhập vào Tổ chức Thương mại thế giới"
+    ],
+    "correct": 0,
+    "ref": "Ngân hàng 270 câu ôn tập LSĐ (Câu 203/270)",
+    "explanation": "Đáp án đúng theo bộ Ngân hàng 270 câu ôn tập môn Lịch sử Đảng là: \"Để mau chóng phát huy toàn bộ sức mạnh mới của đất nước\"."
+  },
+  {
+    "id": "bank-204",
+    "bankNum": 204,
+    "chapter": "ch3",
+    "source": "bank270",
+    "topic": "Chương III · Quá độ & Bảo vệ Tổ quốc (1975–1986) (NH 270)",
+    "question": "Quốc hội đã quyết định đặt tên nước ta là nước Cộng hoà xã hội chủ nghĩa Việt Nam vào năm:",
+    "options": [
+      "1976",
+      "1980",
+      "1985",
+      "1990"
+    ],
+    "correct": 0,
+    "ref": "Ngân hàng 270 câu ôn tập LSĐ (Câu 204/270 · Đã đối chiếu Giáo trình PTIT)",
+    "explanation": "Tại kỳ họp thứ nhất Quốc hội khóa VI (tháng 7/1976), Quốc hội quyết định đổi tên nước thành Cộng hòa xã hội chủ nghĩa Việt Nam."
+  },
+  {
+    "id": "bank-205",
+    "bankNum": 205,
+    "chapter": "ch3",
+    "source": "bank270",
+    "topic": "Chương III · Quá độ & Bảo vệ Tổ quốc (1975–1986) (NH 270)",
+    "question": "Ai là tác giả của bài hát “Tiến quân ca”?",
+    "options": [
+      "Phan Huỳnh Điểu",
+      "Văn Cao",
+      "Đinh Nhu",
+      "Nguyễn Đình Thi"
+    ],
+    "correct": 1,
+    "ref": "Ngân hàng 270 câu ôn tập LSĐ (Câu 205/270)",
+    "explanation": "Đáp án đúng theo bộ Ngân hàng 270 câu ôn tập môn Lịch sử Đảng là: \"Văn Cao\"."
+  },
+  {
+    "id": "bank-206",
+    "bankNum": 206,
+    "chapter": "ch3",
+    "source": "bank270",
+    "topic": "Chương III · Quá độ & Bảo vệ Tổ quốc (1975–1986) (NH 270)",
+    "question": "Đại hội IV của Đảng (12/1976) đã nêu ra đặc điểm nổi bật của cách mạng Việt Nam trong giai đoạn mới là:",
+    "options": [
+      "Nước ta đang trong quá trình phát triển kinh tế một cách bền vững, đa nghề, đa ngành",
+      "Nước ta đang trong quá trình từ sản xuất nhỏ tiến thẳng lên chủ nghĩa xã hội, bỏ qua giai đoạn phát triển tư bản chủ nghĩa",
+      "Nước ta đang trong quá trình hoàn thành giai đoạn quá độ, chuẩn bị tiến lên chủ nghĩa xã hội",
+      "Nước ta đã hoàn thành giai đoạn xây dựng chủ nghĩa xã hội, chuẩn bị tiến lên xã hội Cộng sản"
+    ],
+    "correct": 1,
+    "ref": "Ngân hàng 270 câu ôn tập LSĐ (Câu 206/270)",
+    "explanation": "Đáp án đúng theo bộ Ngân hàng 270 câu ôn tập môn Lịch sử Đảng là: \"Nước ta đang trong quá trình từ sản xuất nhỏ tiến thẳng lên chủ nghĩa xã hội, bỏ qua giai đoạn phát triển tư bản chủ nghĩa\"."
+  },
+  {
+    "id": "bank-207",
+    "bankNum": 207,
+    "chapter": "ch3",
+    "source": "bank270",
+    "topic": "Chương III · Quá độ & Bảo vệ Tổ quốc (1975–1986) (NH 270)",
+    "question": "Điền từ thích hợp vào chỗ trống: Đại hội IV của Đảng đã xác định đường lối chung của cách mạng xã hội chủ nghĩa trong giai đoạn mới là: “Nắm vững ……, phát huy quyền làm chủ của nhân dân và tiến hành đồng thời ba cuộc cách mạng: cách mạng về quan hệ sản xuất, cách mạng khoa học - kỹ thuật và cách mạng tư tưởng, văn hoá.”",
+    "options": [
+      "Quyền lực nhà nước",
+      "Chuyên chính vô sản",
+      "Ngọn cờ độc lập",
+      "Tài chính quốc gia"
+    ],
+    "correct": 1,
+    "ref": "Ngân hàng 270 câu ôn tập LSĐ (Câu 207/270)",
+    "explanation": "Đáp án đúng theo bộ Ngân hàng 270 câu ôn tập môn Lịch sử Đảng là: \"Chuyên chính vô sản\"."
+  },
+  {
+    "id": "bank-208",
+    "bankNum": 208,
+    "chapter": "ch3",
+    "source": "bank270",
+    "topic": "Chương III · Quá độ & Bảo vệ Tổ quốc (1975–1986) (NH 270)",
+    "question": "Vào thập niên 70 của thế kỉ XX, Việt Nam buộc phải tiến hành cuộc chiến tranh bảo vệ biên giới phía Tây Nam để chống lại:",
+    "options": [
+      "Quân Khmer Đỏ",
+      "Quân xâm lược Trung Quốc",
+      "Quân xâm lược Campuchia",
+      "Quân xâm lược Lào"
+    ],
+    "correct": 0,
+    "ref": "Ngân hàng 270 câu ôn tập LSĐ (Câu 208/270)",
+    "explanation": "Đáp án đúng theo bộ Ngân hàng 270 câu ôn tập môn Lịch sử Đảng là: \"Quân Khmer Đỏ\"."
+  },
+  {
+    "id": "bank-209",
+    "bankNum": 209,
+    "chapter": "ch3",
+    "source": "bank270",
+    "topic": "Chương III · Quá độ & Bảo vệ Tổ quốc (1975–1986) (NH 270)",
+    "question": "Đại hội V của Đảng được tổ chức ở Hà Nội vào năm nào?",
+    "options": [
+      "1952",
+      "1862",
+      "1972",
+      "1982"
+    ],
+    "correct": 3,
+    "ref": "Ngân hàng 270 câu ôn tập LSĐ (Câu 209/270 · Đã đối chiếu Giáo trình PTIT)",
+    "explanation": "Đại hội đại biểu toàn quốc lần thứ V của Đảng được tổ chức tại Hà Nội từ ngày 27 đến 31/3/1982."
+  },
+  {
+    "id": "bank-210",
+    "bankNum": 210,
+    "chapter": "ch3",
+    "source": "bank270",
+    "topic": "Chương III · Quá độ & Bảo vệ Tổ quốc (1975–1986) (NH 270)",
+    "question": "Điền từ thích hợp vào chỗ trống: Đại hội V của Đảng (1982) đã xác định nội dung, bước đi, cách làm thực hiện công nghiệp hoá xã hội chủ nghĩa trong chặng đường đầu tiên là: “Tập trung phát triển mạnh ……, coi …… là mặt trận hàng đầu, đưa …… một bước lên sản xuất lớn xã hội chủ nghĩa, ra sức đẩy mạnh phát triển hàng tiêu dùng và hàng xuất khẩu.”",
+    "options": [
+      "Công nghiệp nặng",
+      "Công nghiệp nhẹ",
+      "Nông nghiệp",
+      "Thương nghiệp"
+    ],
+    "correct": 2,
+    "ref": "Ngân hàng 270 câu ôn tập LSĐ (Câu 210/270)",
+    "explanation": "Đáp án đúng theo bộ Ngân hàng 270 câu ôn tập môn Lịch sử Đảng là: \"Nông nghiệp\"."
+  },
+  {
+    "id": "bank-211",
+    "bankNum": 211,
+    "chapter": "ch3",
+    "source": "bank270",
+    "topic": "Chương III · Quá độ & Bảo vệ Tổ quốc (1975–1986) (NH 270)",
+    "question": "Hội nghị Trung ương 8 (6/1985) được coi là bước đột phá thứ hai trong quá trình tìm tòi, đổi mới kinh tế của Đảng vì tại Hội nghị này, Trung ương đã quyết định:",
+    "options": [
+      "Đổi mới đất nước một cách toàn diện trên tất các ngành và lĩnh vực",
+      "Xoá bỏ cơ chế tập trung quan liêu, bao cấp chuyển sang cơ chế hạch toán kinh doanh",
+      "Đề ra mục tiêu đến năm 2020 nước ta cơ bản trở thành một nước công nghiệp theo hướng hiện đại",
+      "Chủ trương chuyển dùng tem phiếu sang dùng hoàn toàn tiền mặt"
+    ],
+    "correct": 1,
+    "ref": "Ngân hàng 270 câu ôn tập LSĐ (Câu 211/270)",
+    "explanation": "Đáp án đúng theo bộ Ngân hàng 270 câu ôn tập môn Lịch sử Đảng là: \"Xoá bỏ cơ chế tập trung quan liêu, bao cấp chuyển sang cơ chế hạch toán kinh doanh\"."
+  },
+  {
+    "id": "bank-212",
+    "bankNum": 212,
+    "chapter": "ch3",
+    "source": "bank270",
+    "topic": "Chương III · Quá độ & Bảo vệ Tổ quốc (1975–1986) (NH 270)",
+    "question": "Đại hội V của Đảng (3/1982) đã xác định cách mạng Việt Nam có hai nhiệm vụ chiến lược là:",
+    "options": [
+      "Xây dựng thành công chế độ làm chủ tập thể, bao cấp và bảo vệ vững chắc Tổ quốc Việt Nam xã hội chủ nghĩa",
+      "Xây dựng thành công chủ nghĩa xã hội và bảo vệ vững chắc Tổ quốc Việt Nam xã hội chủ nghĩa",
+      "Thực hiện chuyên chính tư sản và bảo vệ vững chắc Tổ quốc Việt Nam xã hội chủ nghĩa",
+      "Vạch ra chiến lược kinh tế xã hội cho chặng đường đầu tiên và bảo vệ vững chắc Tổ quốc Việt Nam xã hội chủ nghĩa"
+    ],
+    "correct": 1,
+    "ref": "Ngân hàng 270 câu ôn tập LSĐ (Câu 212/270)",
+    "explanation": "Đáp án đúng theo bộ Ngân hàng 270 câu ôn tập môn Lịch sử Đảng là: \"Xây dựng thành công chủ nghĩa xã hội và bảo vệ vững chắc Tổ quốc Việt Nam xã hội chủ nghĩa\"."
+  },
+  {
+    "id": "bank-213",
+    "bankNum": 213,
+    "chapter": "ch3",
+    "source": "bank270",
+    "topic": "Chương III · Quá độ & Bảo vệ Tổ quốc (1975–1986) (NH 270)",
+    "question": "Hội nghị Bộ Chính trị khoá V (8/1986) đã nhận định đặc trưng của thời kỳ quá độ lên chủ nghĩa xã hội ở nước ta là:",
+    "options": [
+      "Nền kinh tế có cơ cấu nhiều thành phần",
+      "Nền kinh tế chủ yếu dựa vào các doanh nghiệp nhà nước",
+      "Nền kinh tế lấy tự cung, tự cấp làm nền tảng",
+      "Nền kinh tế sản xuất hàng hoá nhỏ nên được loại bỏ"
+    ],
+    "correct": 0,
+    "ref": "Ngân hàng 270 câu ôn tập LSĐ (Câu 213/270)",
+    "explanation": "Đáp án đúng theo bộ Ngân hàng 270 câu ôn tập môn Lịch sử Đảng là: \"Nền kinh tế có cơ cấu nhiều thành phần\"."
+  },
+  {
+    "id": "bank-214",
+    "bankNum": 214,
+    "chapter": "ch3",
+    "source": "bank270",
+    "topic": "Chương III · Quá độ & Bảo vệ Tổ quốc (1975–1986) (NH 270)",
+    "question": "Tổng kết thời kỳ 10 năm (1976 - 1986), cách mạng Việt Nam đã đạt được một số thành tựu nổi bật. Một trong số đó là:",
+    "options": [
+      "Nền kinh tế có bước phát triển vượt bậc, đời sống người dân ngày càng được cải thiện",
+      "Đưa tỉ lệ lạm phát thấp xuống mức kỷ lục",
+      "Đạt được những thắng lợi to lớn trong sự nghiệp bảo vệ Tổ quốc và làm nghĩa vụ quốc tế",
+      "Có mối quan hệ ngoại giao với hầu hết các quốc gia trên thế giới"
+    ],
+    "correct": 2,
+    "ref": "Ngân hàng 270 câu ôn tập LSĐ (Câu 214/270)",
+    "explanation": "Đáp án đúng theo bộ Ngân hàng 270 câu ôn tập môn Lịch sử Đảng là: \"Đạt được những thắng lợi to lớn trong sự nghiệp bảo vệ Tổ quốc và làm nghĩa vụ quốc tế\"."
+  },
+  {
+    "id": "bank-215",
+    "bankNum": 215,
+    "chapter": "ch3",
+    "source": "bank270",
+    "topic": "Chương III · Công cuộc Đổi mới (1986–nay) (NH 270)",
+    "question": "Đại hội VI của Đảng (12/1986) diễn ra trong bối cảnh lịch sử nào?",
+    "options": [
+      "Xu thế đối đầu chi phối các mối quan hệ quốc tế",
+      "Thế giới bắt đầu bước vào cục diện “Chiến tranh lạnh”",
+      "Việt Nam đang ở trong tình trạng khủng hoảng kinh tế - xã hội",
+      "Việt Nam đã thoát ra khỏi tình trạng khủng hoảng kinh tế - xã hội"
+    ],
+    "correct": 2,
+    "ref": "Ngân hàng 270 câu ôn tập LSĐ (Câu 215/270)",
+    "explanation": "Đáp án đúng theo bộ Ngân hàng 270 câu ôn tập môn Lịch sử Đảng là: \"Việt Nam đang ở trong tình trạng khủng hoảng kinh tế - xã hội\"."
+  },
+  {
+    "id": "bank-216",
+    "bankNum": 216,
+    "chapter": "ch3",
+    "source": "bank270",
+    "topic": "Chương III · Công cuộc Đổi mới (1986–nay) (NH 270)",
+    "question": "Điền từ thích hợp vào chỗ trống: Đại hội VI của Đảng đã nhìn thẳng vào ……, đánh giá đúng ..…, nói rõ ….., đánh giá thành tựu, nghiêm túc kiểm điểm, chỉ rõ những sai lầm, khuyết điểm của Đảng trong thời kì 1975 - 1986",
+    "options": [
+      "Hiện trạng",
+      "Thực tế",
+      "Tình hình",
+      "Sự thật"
+    ],
+    "correct": 3,
+    "ref": "Ngân hàng 270 câu ôn tập LSĐ (Câu 216/270)",
+    "explanation": "Đáp án đúng theo bộ Ngân hàng 270 câu ôn tập môn Lịch sử Đảng là: \"Sự thật\"."
+  },
+  {
+    "id": "bank-217",
+    "bankNum": 217,
+    "chapter": "ch3",
+    "source": "bank270",
+    "topic": "Chương III · Công cuộc Đổi mới (1986–nay) (NH 270)",
+    "question": "Đại hội VI của Đảng (12/1986) đã nghiêm túc nhìn nhận những hạn chế, sai lầm và khuyết điểm của thời kì 1975 - 1986 là do:",
+    "options": [
+      "Có những khuyết điểm trong hoạt động tư tưởng, tổ chức và công tác cán bộ của Đảng",
+      "Ảnh hưởng bởi sự bao vây cấm vận của các nước tư bản chủ nghĩa",
+      "Không nhận được sự viện trợ kịp thời từ hệ thống các nước xã hội chủ nghĩa",
+      "Người dân không có sự hợp tác đối với các chủ trương, đường lối của Đảng"
+    ],
+    "correct": 0,
+    "ref": "Ngân hàng 270 câu ôn tập LSĐ (Câu 217/270)",
+    "explanation": "Đáp án đúng theo bộ Ngân hàng 270 câu ôn tập môn Lịch sử Đảng là: \"Có những khuyết điểm trong hoạt động tư tưởng, tổ chức và công tác cán bộ của Đảng\"."
+  },
+  {
+    "id": "bank-218",
+    "bankNum": 218,
+    "chapter": "ch3",
+    "source": "bank270",
+    "topic": "Chương III · Công cuộc Đổi mới (1986–nay) (NH 270)",
+    "question": "Ba chương trình kinh tế lớn được Đại hội VI (12/1986) đề ra bao gồm:",
+    "options": [
+      "Hàng lương thực - thực phẩm, hàng tiêu dùng và hàng nhập khẩu",
+      "Hàng lương thực - thực phẩm, hàng sản xuất và hàng nhập khẩu",
+      "Hàng lương thực - thực phẩm, hàng tiêu dùng và hàng xuất khẩu",
+      "Hàng lương thực - thực phẩm, hàng sản xuất và hàng xuất khẩu"
+    ],
+    "correct": 2,
+    "ref": "Ngân hàng 270 câu ôn tập LSĐ (Câu 218/270)",
+    "explanation": "Đáp án đúng theo bộ Ngân hàng 270 câu ôn tập môn Lịch sử Đảng là: \"Hàng lương thực - thực phẩm, hàng tiêu dùng và hàng xuất khẩu\"."
+  },
+  {
+    "id": "bank-219",
+    "bankNum": 219,
+    "chapter": "ch3",
+    "source": "bank270",
+    "topic": "Chương III · Công cuộc Đổi mới (1986–nay) (NH 270)",
+    "question": "Đại hội VI của Đảng (12/1986) đã xác định cần phải tăng cường tình hữu nghị và hợp tác toàn diện với:",
+    "options": [
+      "Trung Quốc",
+      "Mỹ",
+      "Liên Xô",
+      "Châu Âu"
+    ],
+    "correct": 2,
+    "ref": "Ngân hàng 270 câu ôn tập LSĐ (Câu 219/270)",
+    "explanation": "Đáp án đúng theo bộ Ngân hàng 270 câu ôn tập môn Lịch sử Đảng là: \"Liên Xô\"."
+  },
+  {
+    "id": "bank-220",
+    "bankNum": 220,
+    "chapter": "ch3",
+    "source": "bank270",
+    "topic": "Chương III · Công cuộc Đổi mới (1986–nay) (NH 270)",
+    "question": "Đại hội VI của Đảng (1986) đã rút ra bài học quý báu, đó là trong toàn bộ hoạt động của mình, Đảng phải quán triệt tư tưởng:",
+    "options": [
+      "Lấy dân làm gốc",
+      "Lấy nông làm chính",
+      "Lấy nước làm đầu",
+      "Lấy Đảng làm trọng"
+    ],
+    "correct": 0,
+    "ref": "Ngân hàng 270 câu ôn tập LSĐ (Câu 220/270)",
+    "explanation": "Đáp án đúng theo bộ Ngân hàng 270 câu ôn tập môn Lịch sử Đảng là: \"Lấy dân làm gốc\"."
+  },
+  {
+    "id": "bank-221",
+    "bankNum": 221,
+    "chapter": "ch3",
+    "source": "bank270",
+    "topic": "Chương III · Công cuộc Đổi mới (1986–nay) (NH 270)",
+    "question": "Ưu điểm nổi bật của Nghị quyết 10 (về khoán sản phẩm cuối cùng đến nhóm hộ và hộ xã viên) đã được Bộ Chính trị (4/1988) thông qua là:",
+    "options": [
+      "Chỉ có những người không nợ thuế nông nghiệp mới được tham gia vào Hợp tác xã",
+      "Người dân được giảm thuế nông nghiệp lên tới 50%",
+      "Người dân được nhận khoán và canh tác trên diện tích ổn định trong vòng 15 năm, đảm bảo có thu nhập từ 40% sản lượng khoán trở lên",
+      "Tất cả các hộ gia đình nông dân đều được chia ruộng theo diện tích bằng nhau"
+    ],
+    "correct": 2,
+    "ref": "Ngân hàng 270 câu ôn tập LSĐ (Câu 221/270)",
+    "explanation": "Đáp án đúng theo bộ Ngân hàng 270 câu ôn tập môn Lịch sử Đảng là: \"Người dân được nhận khoán và canh tác trên diện tích ổn định trong vòng 15 năm, đảm bảo có thu nhập từ 40% sản lượng khoán trở lên\"."
+  },
+  {
+    "id": "bank-222",
+    "bankNum": 222,
+    "chapter": "ch3",
+    "source": "bank270",
+    "topic": "Chương III · Công cuộc Đổi mới (1986–nay) (NH 270)",
+    "question": "Việt Nam đã bình thường hoá quan hệ với Mỹ vào năm nào?",
+    "options": [
+      "1990",
+      "1993",
+      "1995",
+      "1997"
+    ],
+    "correct": 2,
+    "ref": "Ngân hàng 270 câu ôn tập LSĐ (Câu 222/270 · Đã đối chiếu Giáo trình PTIT)",
+    "explanation": "Ngày 11/7/1995, Việt Nam và Hoa Kỳ chính thức tuyên bố bình thường hóa quan hệ ngoại giao."
+  },
+  {
+    "id": "bank-223",
+    "bankNum": 223,
+    "chapter": "ch3",
+    "source": "bank270",
+    "topic": "Chương III · Công cuộc Đổi mới (1986–nay) (NH 270)",
+    "question": "Điền từ còn thiếu vào chỗ trống: “Trong hệ thống chính trị, …… là một bộ phận và là tổ chức lãnh đạo hệ thống đó, lấy Chủ nghĩa Mác - Lênin và Tư tưởng Hồ Chí Minh làm nền tảng tư tưởng, kim chỉ nam cho hành động, lấy …… làm nguyên tắc tổ chức cơ bản.”",
+    "options": [
+      "Nhà nước - đa số thắng tiểu số",
+      "Chính phủ - phê bình và tự phê bình",
+      "Đảng Cộng sản - tập trung dân chủ",
+      "Nhân dân - tập trung dân chủ"
+    ],
+    "correct": 2,
+    "ref": "Ngân hàng 270 câu ôn tập LSĐ (Câu 223/270)",
+    "explanation": "Đáp án đúng theo bộ Ngân hàng 270 câu ôn tập môn Lịch sử Đảng là: \"Đảng Cộng sản - tập trung dân chủ\"."
+  },
+  {
+    "id": "bank-224",
+    "bankNum": 224,
+    "chapter": "ch3",
+    "source": "bank270",
+    "topic": "Chương III · Công cuộc Đổi mới (1986–nay) (NH 270)",
+    "question": "Về phương diện kinh tế, thời kỳ quá độ từ chủ nghĩa tư bản lên chủ nghĩa xã hội ở Việt Nam có đặc điểm gì?",
+    "options": [
+      "Còn tồn tại nhiều giai cấp, tầng lớp xã hội vừa hợp tác, vừa đấu tranh với nhau",
+      "Còn tồn tại nền kinh tế nhiều thành phần, trong đó có thành phần đối lập",
+      "Vận hành theo cơ chế quan liêu bao cấp",
+      "Thực hiện nguyên tắc làm theo năng lực hưởng theo nhu cầu"
+    ],
+    "correct": 1,
+    "ref": "Ngân hàng 270 câu ôn tập LSĐ (Câu 224/270)",
+    "explanation": "Đáp án đúng theo bộ Ngân hàng 270 câu ôn tập môn Lịch sử Đảng là: \"Còn tồn tại nền kinh tế nhiều thành phần, trong đó có thành phần đối lập\"."
+  },
+  {
+    "id": "bank-225",
+    "bankNum": 225,
+    "chapter": "ch3",
+    "source": "bank270",
+    "topic": "Chương III · Công cuộc Đổi mới (1986–nay) (NH 270)",
+    "question": "Tại hội nghị Trung ương 6 (3/1989) Đảng xác định yếu tố nào là nền tảng tư tưởng của Đảng, chỉ đạo toàn bộ sự nghiệp cách mạng của nhân dân ta?",
+    "options": [
+      "Chủ nghĩa tự do",
+      "Chủ nghĩa Mác - Lênin",
+      "Chủ nghĩa Tam dân",
+      "Chủ nghĩa nhân đạo"
+    ],
+    "correct": 1,
+    "ref": "Ngân hàng 270 câu ôn tập LSĐ (Câu 225/270)",
+    "explanation": "Đáp án đúng theo bộ Ngân hàng 270 câu ôn tập môn Lịch sử Đảng là: \"Chủ nghĩa Mác - Lênin\"."
+  },
+  {
+    "id": "bank-226",
+    "bankNum": 226,
+    "chapter": "ch3",
+    "source": "bank270",
+    "topic": "Chương III · Công cuộc Đổi mới (1986–nay) (NH 270)",
+    "question": "Điền từ còn thiếu vào chỗ trống: Nghị quyết Đại hội VII của Đảng đã đưa ra quan điểm coi …… là nhân tố quyết định, là động lực to lớn, là chủ thể sáng tạo mọi nguồn của cải, vật chất là tinh thần của xã hội, là mục tiêu phấn đấu cao nhất của Đảng",
+    "options": [
+      "Nhân dân",
+      "Con người",
+      "Khoa học, kỹ thuật",
+      "Kinh tế"
+    ],
+    "correct": 1,
+    "ref": "Ngân hàng 270 câu ôn tập LSĐ (Câu 226/270)",
+    "explanation": "Đáp án đúng theo bộ Ngân hàng 270 câu ôn tập môn Lịch sử Đảng là: \"Con người\"."
+  },
+  {
+    "id": "bank-227",
+    "bankNum": 227,
+    "chapter": "ch3",
+    "source": "bank270",
+    "topic": "Chương III · Công cuộc Đổi mới (1986–nay) (NH 270)",
+    "question": "Lần đầu tiên Đảng tổ chức Hội nghị đột xuất giữa nhiệm kì (1/1994) để chỉ ra những nguy cơ to lớn mà cách mạng Việt Nam đang phải đối mặt. Đó là:",
+    "options": [
+      "Mất dân chủ, mất quyền lãnh đạo Đảng, chệch hướng chủ nghĩa xã hội",
+      "Tụt hậu về kinh tế, chệch hướng xã hội chủ nghĩa, nạn tham nhũng và nguy cơ “diễn biến hoà bình”",
+      "Mất quyền lãnh đạo Đảng, mất cân đối nền kinh tế, nguy cơ “diễn biến hoà bình”",
+      "Chệch hướng xã hội chủ nghĩa, tụt hậu về kinh tế, mất dân chủ"
+    ],
+    "correct": 1,
+    "ref": "Ngân hàng 270 câu ôn tập LSĐ (Câu 227/270)",
+    "explanation": "Đáp án đúng theo bộ Ngân hàng 270 câu ôn tập môn Lịch sử Đảng là: \"Tụt hậu về kinh tế, chệch hướng xã hội chủ nghĩa, nạn tham nhũng và nguy cơ “diễn biến hoà bình”\"."
+  },
+  {
+    "id": "bank-228",
+    "bankNum": 228,
+    "chapter": "ch3",
+    "source": "bank270",
+    "topic": "Chương III · Công cuộc Đổi mới (1986–nay) (NH 270)",
+    "question": "Báo cáo chính trị của ban Chấp hành Trung ương tại Đại hội VIII (1996) đã bổ sung đặc trưng tổng quát về mục tiêu xây dựng chủ nghĩa xã hội ở Việt Nam là:",
+    "options": [
+      "Dân giàu, nước mạnh, xã hội công bằng, văn minh",
+      "Làm theo năng lực, hưởng theo nhu cầu",
+      "Một xã hội bình yên không bao giờ thay đổi",
+      "Nới rộng khoảng cách giàu nghèo"
+    ],
+    "correct": 0,
+    "ref": "Ngân hàng 270 câu ôn tập LSĐ (Câu 228/270)",
+    "explanation": "Đáp án đúng theo bộ Ngân hàng 270 câu ôn tập môn Lịch sử Đảng là: \"Dân giàu, nước mạnh, xã hội công bằng, văn minh\"."
+  },
+  {
+    "id": "bank-229",
+    "bankNum": 229,
+    "chapter": "ch3",
+    "source": "bank270",
+    "topic": "Chương III · Công cuộc Đổi mới (1986–nay) (NH 270)",
+    "question": "Quan điểm về công nghiệp hoá trong thời kỳ mới được Đại hội VIII thông qua đã xác định công nghiệp hoá, hiện đại hoá là sự nghiệp của toàn dân, của mọi thành phần kinh tế, trong đó thành phần kinh tế giữ vai trò chủ đạo là:",
+    "options": [
+      "Kinh tế nhà nước",
+      "Kinh tế tư nhân",
+      "Kinh tế có vốn đầu tư nước ngoài",
+      "Kinh tế hỗn hợp"
+    ],
+    "correct": 0,
+    "ref": "Ngân hàng 270 câu ôn tập LSĐ (Câu 229/270)",
+    "explanation": "Đáp án đúng theo bộ Ngân hàng 270 câu ôn tập môn Lịch sử Đảng là: \"Kinh tế nhà nước\"."
+  },
+  {
+    "id": "bank-230",
+    "bankNum": 230,
+    "chapter": "ch3",
+    "source": "bank270",
+    "topic": "Chương III · Công cuộc Đổi mới (1986–nay) (NH 270)",
+    "question": "Hội nghị Trung ương 2 khoá VIII (12/1996) đã ban hành hai nghị quyết quan trọng, nhấn mạnh coi những yếu tố nào dưới đây là quốc sách hàng đầu, là nhân tố quyết định tăng trưởng kinh tế và phát triển xã hội?",
+    "options": [
+      "Giáo dục - đào tạo và văn hoá",
+      "Khoa học công nghệ và cơ sở hạ tầng",
+      "Giáo dục - đào tạo và khoa học công nghệ",
+      "Tài nguyên thiên nhiên và khoa học công nghệ"
+    ],
+    "correct": 2,
+    "ref": "Ngân hàng 270 câu ôn tập LSĐ (Câu 230/270)",
+    "explanation": "Đáp án đúng theo bộ Ngân hàng 270 câu ôn tập môn Lịch sử Đảng là: \"Giáo dục - đào tạo và khoa học công nghệ\"."
+  },
+  {
+    "id": "bank-231",
+    "bankNum": 231,
+    "chapter": "ch3",
+    "source": "bank270",
+    "topic": "Chương III · Công cuộc Đổi mới (1986–nay) (NH 270)",
+    "question": "Đại hội IX của Đảng đã đề ra Chiến lược phát triển kinh tế - xã hội 10 năm tiếp theo (2001 - 2010) với mục tiêu tổng quát là:",
+    "options": [
+      "Tạo ra nền tảng cơ bản để đến năm 2020 nước ta cơ bản trở thành một nước công nghiệp theo hướng hiện đại",
+      "Đổi mới mô hình tăng trưởng, cơ cấu lại nền kinh tế",
+      "Hoàn thiện thể chế, phát triển kinh tế thị trường định hướng xã hội chủ nghĩa",
+      "Xây dựng và hoàn thiện nhà nước pháp quyền xã hội chủ nghĩa"
+    ],
+    "correct": 0,
+    "ref": "Ngân hàng 270 câu ôn tập LSĐ (Câu 231/270)",
+    "explanation": "Đáp án đúng theo bộ Ngân hàng 270 câu ôn tập môn Lịch sử Đảng là: \"Tạo ra nền tảng cơ bản để đến năm 2020 nước ta cơ bản trở thành một nước công nghiệp theo hướng hiện đại\"."
+  },
+  {
+    "id": "bank-232",
+    "bankNum": 232,
+    "chapter": "ch3",
+    "source": "bank270",
+    "topic": "Chương III · Công cuộc Đổi mới (1986–nay) (NH 270)",
+    "question": "Hội nghị Trung ương 5 (3/2002) đã thảo luận và thống nhất nhận thức coi yếu tố nào dưới đây là bộ phận cấu thành quan trọng của nền kinh tế quốc dân?",
+    "options": [
+      "Doanh nghiệp nhà nước",
+      "Kinh tế tập thể",
+      "Kinh tế có vốn đầu tư nước ngoài",
+      "Kinh tế tư nhân"
+    ],
+    "correct": 3,
+    "ref": "Ngân hàng 270 câu ôn tập LSĐ (Câu 232/270)",
+    "explanation": "Đáp án đúng theo bộ Ngân hàng 270 câu ôn tập môn Lịch sử Đảng là: \"Kinh tế tư nhân\"."
+  },
+  {
+    "id": "bank-233",
+    "bankNum": 233,
+    "chapter": "ch3",
+    "source": "bank270",
+    "topic": "Chương III · Công cuộc Đổi mới (1986–nay) (NH 270)",
+    "question": "Chủ đề của Đại hội X của Đảng (2006) là: “Nâng cao năng lực lãnh đạo và sức chiến đấu của Đảng, phát huy sức mạnh toàn dân tộc, đẩy mạnh toàn diện công cuộc đổi mới, sớm đưa nước ta .……” . Từ còn thiếu trong chỗ trống là:",
+    "options": [
+      "Trở thành nước công nghiệp hiện đại",
+      "Thoát khỏi nhóm quốc gia nghèo",
+      "Ra khỏi tình trạng kém phát triển",
+      "Gia nhập nhóm các nước phát triển"
+    ],
+    "correct": 2,
+    "ref": "Ngân hàng 270 câu ôn tập LSĐ (Câu 233/270)",
+    "explanation": "Đáp án đúng theo bộ Ngân hàng 270 câu ôn tập môn Lịch sử Đảng là: \"Ra khỏi tình trạng kém phát triển\"."
+  },
+  {
+    "id": "bank-234",
+    "bankNum": 234,
+    "chapter": "ch3",
+    "source": "bank270",
+    "topic": "Chương III · Công cuộc Đổi mới (1986–nay) (NH 270)",
+    "question": "Tại Đại hội X, Đảng đã lần đầu tiên đặt chú trọng đến nhiệm vụ:",
+    "options": [
+      "Xây dựng nhà nước pháp quyền",
+      "Xây dựng, chỉnh đốn Đảng",
+      "Xây dựng nền văn hoá Việt Nam tiên tiến, đậm đà bản sắc dân tộc",
+      "Đổi mới căn bản, toàn diện giáo dục"
+    ],
+    "correct": 1,
+    "ref": "Ngân hàng 270 câu ôn tập LSĐ (Câu 234/270)",
+    "explanation": "Đáp án đúng theo bộ Ngân hàng 270 câu ôn tập môn Lịch sử Đảng là: \"Xây dựng, chỉnh đốn Đảng\"."
+  },
+  {
+    "id": "bank-235",
+    "bankNum": 235,
+    "chapter": "ch3",
+    "source": "bank270",
+    "topic": "Chương III · Công cuộc Đổi mới (1986–nay) (NH 270)",
+    "question": "Hội nghị Trung ương 7 (3/2003) đã thống nhất nhận thức coi yếu tố nào dưới đây là tài nguyên quốc gia vô cùng quý giá, là tư liệu sản xuất đặc biệt, là nguồn nội lực và nguồn vốn to lớn của đất nước?",
+    "options": [
+      "Khoáng sản",
+      "Đất đai",
+      "Rừng nguyên sinh",
+      "Hệ sinh thái"
+    ],
+    "correct": 1,
+    "ref": "Ngân hàng 270 câu ôn tập LSĐ (Câu 235/270)",
+    "explanation": "Đáp án đúng theo bộ Ngân hàng 270 câu ôn tập môn Lịch sử Đảng là: \"Đất đai\"."
+  },
+  {
+    "id": "bank-236",
+    "bankNum": 236,
+    "chapter": "ch3",
+    "source": "bank270",
+    "topic": "Chương III · Công cuộc Đổi mới (1986–nay) (NH 270)",
+    "question": "Quan điểm của Đảng và Nhà nước ta trong vấn đề tôn giáo là:",
+    "options": [
+      "Khuyến khích người dân tham gia đạo Phật",
+      "Công nhận truyền thống cúng ông bà tổ tiên là tôn giáo chính thống",
+      "Tôn trọng và bảo đảm quyền tự do tín ngưỡng",
+      "Khuyến khích người dân tham gia vào các tổ chức tôn giáo"
+    ],
+    "correct": 2,
+    "ref": "Ngân hàng 270 câu ôn tập LSĐ (Câu 236/270)",
+    "explanation": "Đáp án đúng theo bộ Ngân hàng 270 câu ôn tập môn Lịch sử Đảng là: \"Tôn trọng và bảo đảm quyền tự do tín ngưỡng\"."
+  },
+  {
+    "id": "bank-237",
+    "bankNum": 237,
+    "chapter": "ch3",
+    "source": "bank270",
+    "topic": "Chương III · Công cuộc Đổi mới (1986–nay) (NH 270)",
+    "question": "Quan điểm mới nổi bật Đại hội X trong vấn đề Đảng viên là:",
+    "options": [
+      "Cho phép Đảng viên tranh cử ở nước ngoài",
+      "Cho phép Đảng viên làm kinh tế tư nhân",
+      "Cho phép Đảng viên có nhiều hơn một quốc tịch",
+      "Cho phép Đảng viên tham gia nhiều tổ chức cơ sở Đảng cùng một lúc"
+    ],
+    "correct": 1,
+    "ref": "Ngân hàng 270 câu ôn tập LSĐ (Câu 237/270)",
+    "explanation": "Đáp án đúng theo bộ Ngân hàng 270 câu ôn tập môn Lịch sử Đảng là: \"Cho phép Đảng viên làm kinh tế tư nhân\"."
+  },
+  {
+    "id": "bank-238",
+    "bankNum": 238,
+    "chapter": "ch3",
+    "source": "bank270",
+    "topic": "Chương III · Công cuộc Đổi mới (1986–nay) (NH 270)",
+    "question": "Theo số liệu từ Ngân hàng Thế giới, Việt Nam đã ra khỏi tình trạng nước nghèo vào năm nào?",
+    "options": [
+      "2008",
+      "2009",
+      "2010",
+      "2011"
+    ],
+    "correct": 0,
+    "ref": "Ngân hàng 270 câu ôn tập LSĐ (Câu 238/270 · Đã đối chiếu Giáo trình PTIT)",
+    "explanation": "Theo Giáo trình PTIT (tr. 133) và đánh giá của Ngân hàng Thế giới, năm 2008 Việt Nam đã ra khỏi tình trạng nước nghèo, bước vào nhóm các nước đang phát triển có thu nhập trung bình."
+  },
+  {
+    "id": "bank-239",
+    "bankNum": 239,
+    "chapter": "ch3",
+    "source": "bank270",
+    "topic": "Chương III · Công cuộc Đổi mới (1986–nay) (NH 270)",
+    "question": "Hội nghị Trung ương 8 của Đảng (1995) đã đề ra các biện pháp tăng cường pháp chế xã hội chủ nghĩa, theo đó Nhà nước sẽ quản lý xã hội bằng:",
+    "options": [
+      "Đạo luật",
+      "Sắc lệnh",
+      "Pháp luật",
+      "Chỉ thị"
+    ],
+    "correct": 2,
+    "ref": "Ngân hàng 270 câu ôn tập LSĐ (Câu 239/270)",
+    "explanation": "Đáp án đúng theo bộ Ngân hàng 270 câu ôn tập môn Lịch sử Đảng là: \"Pháp luật\"."
+  },
+  {
+    "id": "bank-240",
+    "bankNum": 240,
+    "chapter": "ch3",
+    "source": "bank270",
+    "topic": "Chương III · Công cuộc Đổi mới (1986–nay) (NH 270)",
+    "question": "Theo Nghị quyết Trung ương 4 khoá X (4 /2007), Chính phủ Việt Nam có bao nhiêu bộ và cơ quan ngang bộ?",
+    "options": [
+      "22",
+      "40",
+      "45",
+      "60"
+    ],
+    "correct": 0,
+    "ref": "Ngân hàng 270 câu ôn tập LSĐ (Câu 240/270 · Đã đối chiếu Giáo trình PTIT)",
+    "explanation": "Theo Nghị quyết Hội nghị Trung ương 4 khóa X (4/2007) về đổi mới, kiện toàn tổ chức bộ máy, Chính phủ được sắp xếp tinh gọn còn 22 bộ và cơ quan ngang bộ (18 bộ và 4 cơ quan ngang bộ)."
+  },
+  {
+    "id": "bank-241",
+    "bankNum": 241,
+    "chapter": "ch3",
+    "source": "bank270",
+    "topic": "Chương III · Công cuộc Đổi mới (1986–nay) (NH 270)",
+    "question": "Lực lượng nào trong xã hội được Đảng ta xem như là rường cột của nước nhà và là một trong những nhân tố quyết định sự thành bại của sự nghiệp công nghiệp hoá, hiện đại hoá đất nước?",
+    "options": [
+      "Thanh niên",
+      "Thiếu niên",
+      "Phụ nữ",
+      "Cựu chiến binh"
+    ],
+    "correct": 0,
+    "ref": "Ngân hàng 270 câu ôn tập LSĐ (Câu 241/270)",
+    "explanation": "Đáp án đúng theo bộ Ngân hàng 270 câu ôn tập môn Lịch sử Đảng là: \"Thanh niên\"."
+  },
+  {
+    "id": "bank-242",
+    "bankNum": 242,
+    "chapter": "ch3",
+    "source": "bank270",
+    "topic": "Chương III · Công cuộc Đổi mới (1986–nay) (NH 270)",
+    "question": "Việt Nam chính thức trở thành thành viên thứ 150 của Tổ chức thương mại thế giới (WTO) vào năm nào?",
+    "options": [
+      "2000",
+      "2002",
+      "2004",
+      "2006"
+    ],
+    "correct": 3,
+    "ref": "Ngân hàng 270 câu ôn tập LSĐ (Câu 242/270 · Đã đối chiếu Giáo trình PTIT)",
+    "explanation": "Việt Nam được kết nạp trở thành thành viên thứ 150 của WTO tại lễ ký ngày 7/11/2006 (chính thức có hiệu lực từ 11/1/2007). Trong bộ đề này đáp án đúng là 2006 (tương đồng với câu LMS Q89)."
+  },
+  {
+    "id": "bank-243",
+    "bankNum": 243,
+    "chapter": "ch3",
+    "source": "bank270",
+    "topic": "Chương III · Công cuộc Đổi mới (1986–nay) (NH 270)",
+    "question": "Đến năm 2010, Việt Nam có quan hệ thương mại đầu tư với bao nhiêu quốc gia và vùng lãnh thổ?",
+    "options": [
+      "200",
+      "230",
+      "250",
+      "270"
+    ],
+    "correct": 1,
+    "ref": "Ngân hàng 270 câu ôn tập LSĐ (Câu 243/270 · Đã đối chiếu Giáo trình PTIT)",
+    "explanation": "Đến năm 2010, Việt Nam đã mở rộng quan hệ thương mại và đầu tư với 230 quốc gia và vùng lãnh thổ (Giáo trình PTIT, tr. 133)."
+  },
+  {
+    "id": "bank-244",
+    "bankNum": 244,
+    "chapter": "ch3",
+    "source": "bank270",
+    "topic": "Chương III · Công cuộc Đổi mới (1986–nay) (NH 270)",
+    "question": "Trong giai đoạn 2006 - 2010, quốc gia nào là đối tác thương mại lớn nhất của Việt Nam?",
+    "options": [
+      "Mỹ",
+      "Nhật",
+      "Liên minh Châu Âu",
+      "Trung Quốc"
+    ],
+    "correct": 3,
+    "ref": "Ngân hàng 270 câu ôn tập LSĐ (Câu 244/270)",
+    "explanation": "Đáp án đúng theo bộ Ngân hàng 270 câu ôn tập môn Lịch sử Đảng là: \"Trung Quốc\"."
+  },
+  {
+    "id": "bank-245",
+    "bankNum": 245,
+    "chapter": "ch3",
+    "source": "bank270",
+    "topic": "Chương III · Công cuộc Đổi mới (1986–nay) (NH 270)",
+    "question": "“Hiệp ước về biên giới trên đất liền Việt Nam - Trung Quốc” được ký kết vào năm nào?",
+    "options": [
+      "1989",
+      "1999",
+      "2009",
+      "2019"
+    ],
+    "correct": 1,
+    "ref": "Ngân hàng 270 câu ôn tập LSĐ (Câu 245/270 · Đã đối chiếu Giáo trình PTIT)",
+    "explanation": "Ngày 30/12/1999, Việt Nam và Trung Quốc ký kết Hiệp ước về biên giới trên đất liền (và hoàn thành công tác phân giới cắm mốc vào cuối năm 2008)."
+  },
+  {
+    "id": "bank-246",
+    "bankNum": 246,
+    "chapter": "ch3",
+    "source": "bank270",
+    "topic": "Chương III · Công cuộc Đổi mới (1986–nay) (NH 270)",
+    "question": "Điền từ thích hợp vào chỗ trống: “Trong công tác tư tưởng, lý luận, ……. là lĩnh vực trọng yếu để xây dựng, bồi đắp nền tảng chính trị của chế độ, là tiếng nói của Đảng, Nhà nước, của các tổ chức chính trị - xã hội và là diễn đàn của nhân dân, đặt dưới sự lãnh đạo trực tiếp của Đảng, sự quản lý của Nhà nước và hoạt động trong khuôn khổ của pháp luật.”",
+    "options": [
+      "Văn nghệ",
+      "Nghệ thuật",
+      "Báo chí",
+      "Truyền thông"
+    ],
+    "correct": 2,
+    "ref": "Ngân hàng 270 câu ôn tập LSĐ (Câu 246/270)",
+    "explanation": "Đáp án đúng theo bộ Ngân hàng 270 câu ôn tập môn Lịch sử Đảng là: \"Báo chí\"."
+  },
+  {
+    "id": "bank-247",
+    "bankNum": 247,
+    "chapter": "ch3",
+    "source": "bank270",
+    "topic": "Chương III · Công cuộc Đổi mới (1986–nay) (NH 270)",
+    "question": "Nghị quyết “Về đổi mới căn bản, toàn diện giáo dục đào tạo” đã được thông qua vào năm nào?",
+    "options": [
+      "2010",
+      "2013",
+      "2015",
+      "2017"
+    ],
+    "correct": 1,
+    "ref": "Ngân hàng 270 câu ôn tập LSĐ (Câu 247/270 · Đã đối chiếu Giáo trình PTIT)",
+    "explanation": "Ngày 4/11/2013, Hội nghị Trung ương 8 khóa XI ban hành Nghị quyết số 29-NQ/TW \"Về đổi mới căn bản, toàn diện giáo dục và đào tạo\" (Giáo trình PTIT, tr. 142)."
+  },
+  {
+    "id": "bank-248",
+    "bankNum": 248,
+    "chapter": "ch3",
+    "source": "bank270",
+    "topic": "Chương III · Công cuộc Đổi mới (1986–nay) (NH 270)",
+    "question": "Trong Cương lĩnh 2011, Đảng đã xác định yếu tố nào dưới đây nếu không kịp thời ngăn chặn sẽ dẫn đến những tổn thất khôn lường đối với vận mệnh của đất nước, của chế độ xã hội chủ nghĩa và của Đảng?",
+    "options": [
+      "Quan liêu, mất đoàn kết nội bộ, tả khuynh",
+      "Giáo điều, tham nhũng, cậy quyền",
+      "Quan liêu, tham nhũng, xa rời nhân dân",
+      "Xa rời nhân dân, tả khuynh, tham nhũng"
+    ],
+    "correct": 2,
+    "ref": "Ngân hàng 270 câu ôn tập LSĐ (Câu 248/270)",
+    "explanation": "Đáp án đúng theo bộ Ngân hàng 270 câu ôn tập môn Lịch sử Đảng là: \"Quan liêu, tham nhũng, xa rời nhân dân\"."
+  },
+  {
+    "id": "bank-249",
+    "bankNum": 249,
+    "chapter": "ch3",
+    "source": "bank270",
+    "topic": "Chương III · Công cuộc Đổi mới (1986–nay) (NH 270)",
+    "question": "Điền từ còn thiếu vào chỗ trống: Chủ đề của Đại hội XII của Đảng (2016) là: “Tăng cường xây dựng Đảng trong sạch, vững mạnh; phát huy sức mạnh toàn dân tộc, dân chủ xã hội chủ nghĩa, đẩy mạnh toàn diện, đồng bộ công cuộc đổi mới; bảo vệ vững chắc Tổ quốc, giữ vững môi trường hoà bình, ổn định; phấn đấu sớm đưa nước ta cơ bản trở thành: …….”",
+    "options": [
+      "Nước có nền nông nghiệp phát triển",
+      "Nước công nghiệp theo hướng hiện đại",
+      "Nước có nền kinh tế dựa vào lâm nghiệp",
+      "Nước có tốc độ phát triển kinh tế nhanh"
+    ],
+    "correct": 1,
+    "ref": "Ngân hàng 270 câu ôn tập LSĐ (Câu 249/270)",
+    "explanation": "Đáp án đúng theo bộ Ngân hàng 270 câu ôn tập môn Lịch sử Đảng là: \"Nước công nghiệp theo hướng hiện đại\"."
+  },
+  {
+    "id": "bank-250",
+    "bankNum": 250,
+    "chapter": "ch3",
+    "source": "bank270",
+    "topic": "Chương III · Công cuộc Đổi mới (1986–nay) (NH 270)",
+    "question": "Điền từ thích hợp vào chỗ trống: “…… là tổ chức liên minh chính trị, tổ chức xã hội và các cá nhân tiêu biểu trong các giai cấp, tầng lớp xã hội, các dân tộc, các tôn giáo và người Việt Nam định cư ở nước ngoài, là một bộ phận của hệ thống chính trị, là cơ sở chính trị của chính quyền nhân dân.”",
+    "options": [
+      "Hội Chữ thập đỏ Việt Nam",
+      "Hội Liên hiệp Phụ nữ Việt Nam",
+      "Mặt trận Tổ quốc Việt Nam",
+      "Hội Cựu chiến binh Việt Nam"
+    ],
+    "correct": 2,
+    "ref": "Ngân hàng 270 câu ôn tập LSĐ (Câu 250/270)",
+    "explanation": "Đáp án đúng theo bộ Ngân hàng 270 câu ôn tập môn Lịch sử Đảng là: \"Mặt trận Tổ quốc Việt Nam\"."
+  },
+  {
+    "id": "bank-251",
+    "bankNum": 251,
+    "chapter": "ch3",
+    "source": "bank270",
+    "topic": "Chương III · Công cuộc Đổi mới (1986–nay) (NH 270)",
+    "question": "Trong năm 2012, ASEAN và Trung Quốc đã xây dựng Tuyên bố chung về điều gì?",
+    "options": [
+      "Phân định biên giới trên bộ",
+      "Ứng xử của các bên ở biển Đông",
+      "Hợp tác toàn diện về thương mại",
+      "Phân định lãnh hải"
+    ],
+    "correct": 1,
+    "ref": "Ngân hàng 270 câu ôn tập LSĐ (Câu 251/270)",
+    "explanation": "Đáp án đúng theo bộ Ngân hàng 270 câu ôn tập môn Lịch sử Đảng là: \"Ứng xử của các bên ở biển Đông\"."
+  },
+  {
+    "id": "bank-252",
+    "bankNum": 252,
+    "chapter": "ch3",
+    "source": "bank270",
+    "topic": "Chương III · Công cuộc Đổi mới (1986–nay) (NH 270)",
+    "question": "Trong Hội nghị nhìn lại mười năm thực hiện Chiến lược phát triển kinh tế - xã hội 2001 - 2010, Đảng đã rút ra bài học kinh nghiệm sâu sắc. Đó là:",
+    "options": [
+      "Trong bất kỳ điều kiện, tình huống nào cũng phải luôn kiên trì thực hiện đường lối và mục tiêu đổi mới",
+      "Luôn phải có sự sáng tạo, thay đổi chủ nghĩa Mác - Lênin, Tư tưởng Hồ Chí Minh",
+      "Thay đổi mục tiêu độc lập dân tộc và chủ nghĩa xã hội cho phù hợp với hoàn cảnh mới",
+      "Ưu tiên tăng trưởng kinh tế so với việc thực hiện tiến bộ và công bằng xã hội"
+    ],
+    "correct": 0,
+    "ref": "Ngân hàng 270 câu ôn tập LSĐ (Câu 252/270)",
+    "explanation": "Đáp án đúng theo bộ Ngân hàng 270 câu ôn tập môn Lịch sử Đảng là: \"Trong bất kỳ điều kiện, tình huống nào cũng phải luôn kiên trì thực hiện đường lối và mục tiêu đổi mới\"."
+  },
+  {
+    "id": "bank-253",
+    "bankNum": 253,
+    "chapter": "ch3",
+    "source": "bank270",
+    "topic": "Chương III · Công cuộc Đổi mới (1986–nay) (NH 270)",
+    "question": "Theo số liệu từ Tổng cục Thống kê, GDP bình quân đầu người năm 2010 của Việt Nam đạt:",
+    "options": [
+      "1.100USD",
+      "2.100USD",
+      "3.100USD",
+      "4.100USD"
+    ],
+    "correct": 0,
+    "ref": "Ngân hàng 270 câu ôn tập LSĐ (Câu 253/270 · Đã đối chiếu Giáo trình PTIT)",
+    "explanation": "Năm 2010, GDP bình quân đầu người của Việt Nam đạt khoảng 1.100 USD (theo số liệu tổng hợp giai đoạn 2006–2010; Giáo trình PTIT tr. 133 ghi cụ thể là 1.168 USD)."
+  },
+  {
+    "id": "bank-254",
+    "bankNum": 254,
+    "chapter": "ch3",
+    "source": "bank270",
+    "topic": "Chương III · Công cuộc Đổi mới (1986–nay) (NH 270)",
+    "question": "Quan điểm chủ đạo của Hội nghị Trung ương 9 khoá XI đã coi văn hoá phải được đặt ngang hàng với:",
+    "options": [
+      "Kinh tế, chính trị, xã hội",
+      "Khoa học, công nghệ và giáo dục",
+      "Y tế, giáo dục",
+      "Khoa học, giáo dục"
+    ],
+    "correct": 0,
+    "ref": "Ngân hàng 270 câu ôn tập LSĐ (Câu 254/270)",
+    "explanation": "Đáp án đúng theo bộ Ngân hàng 270 câu ôn tập môn Lịch sử Đảng là: \"Kinh tế, chính trị, xã hội\"."
+  },
+  {
+    "id": "bank-255",
+    "bankNum": 255,
+    "chapter": "ch3",
+    "source": "bank270",
+    "topic": "Chương III · Công cuộc Đổi mới (1986–nay) (NH 270)",
+    "question": "Trong xây dựng văn hoá, trọng tâm là:",
+    "options": [
+      "Tăng cường dạy ngoại ngữ cho nhân dân",
+      "Xây dựng thêm các chùa để mở rộng không gian sinh hoạt tâm linh",
+      "Chăm lo xây dựng con người có nhân cách và lối sống tốt đẹp",
+      "Tuyên truyền, phổ biến đạo Phật vào trong đời sống người dân"
+    ],
+    "correct": 2,
+    "ref": "Ngân hàng 270 câu ôn tập LSĐ (Câu 255/270)",
+    "explanation": "Đáp án đúng theo bộ Ngân hàng 270 câu ôn tập môn Lịch sử Đảng là: \"Chăm lo xây dựng con người có nhân cách và lối sống tốt đẹp\"."
+  },
+  {
+    "id": "bank-256",
+    "bankNum": 256,
+    "chapter": "ch3",
+    "source": "bank270",
+    "topic": "Chương III · Công cuộc Đổi mới (1986–nay) (NH 270)",
+    "question": "Đâu là mục tiêu Thiên niên kỷ mà Việt Nam đã hoàn thành trước năm 2015?",
+    "options": [
+      "Xoá bỏ tình trạng nghèo đói cùng cực",
+      "Tăng cường bình đẳng giới và nâng cao vị thế cho phụ nữ",
+      "Nâng cao sức khoẻ bà mẹ trẻ em",
+      "Ngăn chặn HIV/AIDS, sốt rét và các bệnh dịch khác"
+    ],
+    "correct": 0,
+    "ref": "Ngân hàng 270 câu ôn tập LSĐ (Câu 256/270)",
+    "explanation": "Đáp án đúng theo bộ Ngân hàng 270 câu ôn tập môn Lịch sử Đảng là: \"Xoá bỏ tình trạng nghèo đói cùng cực\"."
+  },
+  {
+    "id": "bank-257",
+    "bankNum": 257,
+    "chapter": "ch3",
+    "source": "bank270",
+    "topic": "Chương III · Công cuộc Đổi mới (1986–nay) (NH 270)",
+    "question": "Quan điểm chỉ đạo của Đảng trong Nghị quyết Trung ương 4 khoá X đã chỉ rõ yếu tố nào dưới đây là bộ phận cấu thành chủ quyền thiêng liêng của Tổ quốc, là không gian sinh tồn, cửa ngõ giao lưu quốc tế?",
+    "options": [
+      "Đất",
+      "Biển",
+      "Biên giới",
+      "Rừng"
+    ],
+    "correct": 1,
+    "ref": "Ngân hàng 270 câu ôn tập LSĐ (Câu 257/270 · Đã đối chiếu Giáo trình PTIT)",
+    "explanation": "Nghị quyết Hội nghị Trung ương 4 khóa X (Nghị quyết số 09-NQ/TW ngày 9/2/2007 về Chiến lược biển Việt Nam đến năm 2020) khẳng định biển là bộ phận cấu thành chủ quyền thiêng liêng của Tổ quốc, là không gian sinh tồn và cửa ngõ giao lưu quốc tế."
+  },
+  {
+    "id": "bank-258",
+    "bankNum": 258,
+    "chapter": "ch3",
+    "source": "bank270",
+    "topic": "Chương III · Công cuộc Đổi mới (1986–nay) (NH 270)",
+    "question": "Đâu là vấn đề được hội nghị Trung ương 4 khoá XI (1/2012) coi là nhiệm vụ cơ bản, lâu dài, phải thực hiện thường xuyên, có hiệu quả?",
+    "options": [
+      "Thay đổi tên Đảng",
+      "Thay đổi giai cấp lãnh đạo cách mạng cho phù hợp",
+      "Tự diễn biến, tự chuyển hoá",
+      "Phòng chống tham nhũng"
+    ],
+    "correct": 3,
+    "ref": "Ngân hàng 270 câu ôn tập LSĐ (Câu 258/270)",
+    "explanation": "Đáp án đúng theo bộ Ngân hàng 270 câu ôn tập môn Lịch sử Đảng là: \"Phòng chống tham nhũng\"."
+  },
+  {
+    "id": "bank-259",
+    "bankNum": 259,
+    "chapter": "ch3",
+    "source": "bank270",
+    "topic": "Chương III · Công cuộc Đổi mới (1986–nay) (NH 270)",
+    "question": "Tổ chức nào dưới đây là cơ quan thường trực của Ban Chỉ đạo Trung ương về phòng, chống tham nhũng?",
+    "options": [
+      "Ban Kinh tế",
+      "Ban Nội chính Trung ương",
+      "Uỷ ban kiểm tra Trung ương",
+      "Văn phòng Chính phủ"
+    ],
+    "correct": 1,
+    "ref": "Ngân hàng 270 câu ôn tập LSĐ (Câu 259/270)",
+    "explanation": "Đáp án đúng theo bộ Ngân hàng 270 câu ôn tập môn Lịch sử Đảng là: \"Ban Nội chính Trung ương\"."
+  },
+  {
+    "id": "bank-260",
+    "bankNum": 260,
+    "chapter": "ch3",
+    "source": "bank270",
+    "topic": "Chương III · Công cuộc Đổi mới (1986–nay) (NH 270)",
+    "question": "Một trong những thành tựu quan trọng nhất mà Đảng và nước ta đã đạt được trong hơn 30 năm tiến hành công cuộc đổi mới là:",
+    "options": [
+      "Đã xây dựng và hoàn thiện từng bước nền kinh tế thị trường định hướng xã hội chủ nghĩa",
+      "Đã cơ bản hoàn thành việc phổ cập giáo dục bậc Đại học trong nhân dân",
+      "Xoá bỏ hoàn toàn sự phân hoá giàu nghèo",
+      "Đa số người dân hiện nay đều sống ở khu vực thành thị"
+    ],
+    "correct": 0,
+    "ref": "Ngân hàng 270 câu ôn tập LSĐ (Câu 260/270)",
+    "explanation": "Đáp án đúng theo bộ Ngân hàng 270 câu ôn tập môn Lịch sử Đảng là: \"Đã xây dựng và hoàn thiện từng bước nền kinh tế thị trường định hướng xã hội chủ nghĩa\"."
+  },
+  {
+    "id": "bank-261",
+    "bankNum": 261,
+    "chapter": "ch3",
+    "source": "bank270",
+    "topic": "Chương III · Công cuộc Đổi mới (1986–nay) (NH 270)",
+    "question": "Thành tựu nào dưới đây của Việt Nam trong những năm vừa qua đã được Liên Hợp Quốc và cộng đồng quốc tế công nhận, đánh giá cao?",
+    "options": [
+      "Bảo vệ môi trường",
+      "Đột phá trong giáo dục",
+      "Giảm nghèo",
+      "Giảm tệ nạn xã hội"
+    ],
+    "correct": 2,
+    "ref": "Ngân hàng 270 câu ôn tập LSĐ (Câu 261/270)",
+    "explanation": "Đáp án đúng theo bộ Ngân hàng 270 câu ôn tập môn Lịch sử Đảng là: \"Giảm nghèo\"."
+  },
+  {
+    "id": "bank-262",
+    "bankNum": 262,
+    "chapter": "ch3",
+    "source": "bank270",
+    "topic": "Chương III · Công cuộc Đổi mới (1986–nay) (NH 270)",
+    "question": "Một trong những kinh nghiệm mà Đảng đã nhận thức sâu sắc trong quá trình hơn 30 năm lãnh đạo công cuộc đổi mới là:",
+    "options": [
+      "Quán triệt tinh thần lấy dân làm gốc, vì lợi ích của nhân dân",
+      "Thay đổi mục tiêu độc lập dân tộc và chủ nghĩa xã hội",
+      "Làm từng phần, chia nhỏ từng ngành, từng lĩnh vực",
+      "Đặt lợi ích của Đảng, của Nhà nước lên trên hết"
+    ],
+    "correct": 0,
+    "ref": "Ngân hàng 270 câu ôn tập LSĐ (Câu 262/270)",
+    "explanation": "Đáp án đúng theo bộ Ngân hàng 270 câu ôn tập môn Lịch sử Đảng là: \"Quán triệt tinh thần lấy dân làm gốc, vì lợi ích của nhân dân\"."
+  },
+  {
+    "id": "bank-263",
+    "bankNum": 263,
+    "chapter": "ch3",
+    "source": "bank270",
+    "topic": "Chương III · Công cuộc Đổi mới (1986–nay) (NH 270)",
+    "question": "Trong xây dựng Đảng, nhân tố nào được xem là mang tính quyết định sự thành bại của cách mạng, là khâu then chốt?",
+    "options": [
+      "Đào tạo nhân tài",
+      "Bồi dưỡng trí thức",
+      "Kết nạp đảng viên",
+      "Công tác cán bộ"
+    ],
+    "correct": 3,
+    "ref": "Ngân hàng 270 câu ôn tập LSĐ (Câu 263/270)",
+    "explanation": "Đáp án đúng theo bộ Ngân hàng 270 câu ôn tập môn Lịch sử Đảng là: \"Công tác cán bộ\"."
+  },
+  {
+    "id": "bank-264",
+    "bankNum": 264,
+    "chapter": "ch3",
+    "source": "bank270",
+    "topic": "Chương III · Công cuộc Đổi mới (1986–nay) (NH 270)",
+    "question": "Cơ chế vận hành của hệ thống chính trị ở nước ta hiện nay là:",
+    "options": [
+      "Chính phủ lãnh đạo, Nhà nước quản lý, Đảng làm chủ",
+      "Chính phủ lãnh đạo, người dân quản lý, Nhà nước làm chủ",
+      "Đảng lãnh đạo, Nhà nước quản lý, nhân dân làm chủ",
+      "Đảng lãnh đạo, nhân dân quản lý, Nhà nước làm chủ"
+    ],
+    "correct": 2,
+    "ref": "Ngân hàng 270 câu ôn tập LSĐ (Câu 264/270)",
+    "explanation": "Đáp án đúng theo bộ Ngân hàng 270 câu ôn tập môn Lịch sử Đảng là: \"Đảng lãnh đạo, Nhà nước quản lý, nhân dân làm chủ\"."
+  },
+  {
+    "id": "bank-265",
+    "bankNum": 265,
+    "chapter": "ch3",
+    "source": "bank270",
+    "topic": "Chương III · Công cuộc Đổi mới (1986–nay) (NH 270)",
+    "question": "Điền từ còn thiếu vào chỗ trống: “Đảng ta xứng đáng là lực lượng lãnh đạo Nhà nước và xã hội. Đất nước ta chưa bao giờ có được cơ đồ và vị thế như ngày nay. Đó là kết quả sự nỗ lực phấn đấu không ngừng của toàn Đảng, toàn dân, toàn quân, trong đó có sự hy sinh quên mình của ……. Chúng ta có quyền tự hào về bản chất tốt đẹp, truyền thống anh hùng và lịch sử vẻ vang của Đảng ta - Đảng của Chủ tịch Hồ Chí Minh vĩ đại, đại biểu của dân tộc Việt Nam anh hùng.” (Trích Nghị quyết Hội nghị lần thứ tư Ban Chấp hành Trung ương Đảng khoá XII)",
+    "options": [
+      "Công nhân, nông dân",
+      "Cán bộ, đảng viên",
+      "Tiểu thương, tri thức",
+      "Công nhân, viên chức"
+    ],
+    "correct": 1,
+    "ref": "Ngân hàng 270 câu ôn tập LSĐ (Câu 265/270)",
+    "explanation": "Đáp án đúng theo bộ Ngân hàng 270 câu ôn tập môn Lịch sử Đảng là: \"Cán bộ, đảng viên\"."
+  },
+  {
+    "id": "bank-266",
+    "bankNum": 266,
+    "chapter": "ch3",
+    "source": "bank270",
+    "topic": "Chương III · Quá độ & Bảo vệ Tổ quốc (1975–1986) (NH 270)",
+    "question": "Tính đến năm 1986, Đảng ta có bao nhiêu bản cương lĩnh?",
+    "options": [
+      "Một",
+      "Hai",
+      "Ba",
+      "Bốn"
+    ],
+    "correct": 2,
+    "ref": "Ngân hàng 270 câu ôn tập LSĐ (Câu 266/270 · Đã đối chiếu Giáo trình PTIT)",
+    "explanation": "Tính đến năm 1986, Đảng ta đã có 3 bản Cương lĩnh: Cương lĩnh chính trị đầu tiên (2/1930), Luận cương chính trị (10/1930) và Chính cương của Đảng Lao động Việt Nam tại Đại hội II (2/1951). Đến năm 1991 mới ban hành Cương lĩnh thứ 4 và năm 2011 bổ sung, phát triển."
+  },
+  {
+    "id": "bank-267",
+    "bankNum": 267,
+    "chapter": "ch2",
+    "source": "bank270",
+    "topic": "Chương II · Kháng chiến chống Mỹ (1954–1975) (NH 270)",
+    "question": "Cuộc hành quân Lam Sơn 719 của Mỹ - Ngụy bị đánh bại vào năm nào?",
+    "options": [
+      "1951",
+      "1961",
+      "1971",
+      "1976"
+    ],
+    "correct": 2,
+    "ref": "Ngân hàng 270 câu ôn tập LSĐ (Câu 267/270 · Đã đối chiếu Giáo trình PTIT)",
+    "explanation": "Xuân năm 1971, quân và dân Việt Nam phối hợp với quân và dân Lào chủ động đập tan cuộc hành quân quy mô lớn \"Lam Sơn 719\" của Mỹ – Ngụy ở Đường 9 – Nam Lào (Giáo trình PTIT, tr. 80)."
+  },
+  {
+    "id": "bank-268",
+    "bankNum": 268,
+    "chapter": "ch2",
+    "source": "bank270",
+    "topic": "Chương II · Kháng chiến chống Mỹ (1954–1975) (NH 270)",
+    "question": "Trong cuộc tiến công chiến lược mùa khô 1966 - 1967, Mỹ đã tiến hành bao nhiêu cuộc hành quân chiến lược?",
+    "options": [
+      "120 cuộc hành quân",
+      "500 cuộc hành quân",
+      "895 cuộc hành quân",
+      "700 cuộc hành quân"
+    ],
+    "correct": 2,
+    "ref": "Ngân hàng 270 câu ôn tập LSĐ (Câu 268/270)",
+    "explanation": "Đáp án đúng theo bộ Ngân hàng 270 câu ôn tập môn Lịch sử Đảng là: \"895 cuộc hành quân\"."
+  },
+  {
+    "id": "bank-269",
+    "bankNum": 269,
+    "chapter": "ch2",
+    "source": "bank270",
+    "topic": "Chương II · Kháng chiến chống Mỹ (1954–1975) (NH 270)",
+    "question": "Hướng tiến công chủ yếu của quân ta trong cuộc Tiến công năm 1972 là:",
+    "options": [
+      "Đông Nam Bộ",
+      "Liên khu V",
+      "Quảng Trị",
+      "Tây Nguyên"
+    ],
+    "correct": 2,
+    "ref": "Ngân hàng 270 câu ôn tập LSĐ (Câu 269/270)",
+    "explanation": "Đáp án đúng theo bộ Ngân hàng 270 câu ôn tập môn Lịch sử Đảng là: \"Quảng Trị\"."
+  },
+  {
+    "id": "bank-270",
+    "bankNum": 270,
+    "chapter": "ch2",
+    "source": "bank270",
+    "topic": "Chương II · Kháng chiến chống Mỹ (1954–1975) (NH 270)",
+    "question": "Chiến tranh phá hoại miền Bắc lần thứ hai của đế quốc Mỹ diễn ra trong khoảng thời gian nào?",
+    "options": [
+      "Từ 7/1954 đến 9/1955",
+      "Từ 8/1961 đến 1/1962",
+      "Từ 4/1972 đến 1/1973",
+      "Từ 5/1975 đến 5/1976"
+    ],
+    "correct": 2,
+    "ref": "Ngân hàng 270 câu ôn tập LSĐ (Câu 270/270)",
+    "explanation": "Đáp án đúng theo bộ Ngân hàng 270 câu ôn tập môn Lịch sử Đảng là: \"Từ 4/1972 đến 1/1973\"."
   }
 ];
