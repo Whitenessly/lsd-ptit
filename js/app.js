@@ -487,7 +487,7 @@
           '</div>' +
           '<p class="explanation-body">' +
             '<strong>Giải thích:</strong> ' + escapeHtml(q.explanation) +
-            '<button type="button" class="retry-btn" data-action="retry" data-qid="' + escapeHtml(q.id) + '">↻ Làm lại câu này</button>' +
+            '<button type="button" class="retry-btn" data-action="retry" data-qid="' + escapeHtml(q.id) + '" title="Phím tắt: R">↻ Làm lại câu này' + (isList ? '' : ' (R)') + '</button>' +
           '</p>' +
         '</div>';
     }
@@ -700,6 +700,7 @@
 
     // Keyboard shortcuts in paged mode
     document.addEventListener('keydown', function (e) {
+      if (e.ctrlKey || e.metaKey || e.altKey) return;
       var tag = (e.target && e.target.tagName) ? e.target.tagName.toLowerCase() : '';
       if (tag === 'input' || tag === 'select' || tag === 'textarea') return;
       if (state.viewType !== 'paged') return;
@@ -711,6 +712,12 @@
         dom.nextBtn.click();
       } else if (key === 'f') {
         dom.flagBtn.click();
+      } else if (key === 'r') {
+        var curQ = state.filteredQuestions[state.currentIndex];
+        if (curQ && state.userAnswers[curQ.id] !== undefined) {
+          e.preventDefault();
+          retryQuestion(curQ.id);
+        }
       } else {
         var map = { '1': 0, '2': 1, '3': 2, '4': 3, a: 0, b: 1, c: 2, d: 3 };
         if (key in map) {
